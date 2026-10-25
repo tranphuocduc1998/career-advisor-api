@@ -106,16 +106,7 @@ def compute_geo_score(
 # HELPER: Build province_unit_ids từ data đã load
 # ============================================================
 
-async def build_province_unit_ids(
-    province_id: str,
-) -> set[str]:
-    """
-    Query DB lấy tất cả administrative_unit_id
-    là con của tỉnh province_id.
-
-    Dùng bảng administrative_units với quan hệ parent_id.
-    Gọi 1 lần duy nhất mỗi request khi học sinh có chọn địa lý.
-    """
+async def build_province_unit_ids(province_id: str) -> set[str]:
     from app.db.connection import get_pool
 
     pool = await get_pool()
@@ -125,8 +116,11 @@ async def build_province_unit_ids(
             SELECT id::text AS unit_id
             FROM administrative_units
             WHERE parent_id = $1::uuid
-            AND is_active = TRUE
+              AND is_active = TRUE
+              AND deleted_at IS NULL
             """,
             province_id,
         )
-    return {row["unit_id"] for row in rows}
+    unit_ids = {row["unit_id"] for row in rows}
+    unit_ids.add(province_id)   # trường hợp campus gắn thẳng vào tỉnh
+    return unit_ids

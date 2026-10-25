@@ -174,3 +174,41 @@ GET_ELIGIBLE_MAJORS = """
     AND am.deleted_at IS NULL
 """
 
+# Lọc cấp Tỉnh/Thành: campus nằm trong tỉnh, hoặc gắn thẳng vào tỉnh
+GEO_FILTER_PROVINCE = """
+    AND (
+        c.administrative_unit_id = $2::uuid
+        OR c.administrative_unit_id IN (
+            SELECT id FROM administrative_units
+            WHERE parent_id = $2::uuid
+              AND is_active = TRUE
+              AND deleted_at IS NULL
+        )
+    )
+"""
+
+# Lọc cấp Phường/Xã (tham số vẫn tên district_id ở backend)
+GEO_FILTER_DISTRICT = """
+    AND c.administrative_unit_id = $3::uuid
+"""
+
+GET_PROVINCES_WITH_CAMPUS = """
+    SELECT DISTINCT p.id::text AS id, p.name AS name
+    FROM campus c
+    JOIN administrative_units u ON u.id = c.administrative_unit_id
+                               AND u.deleted_at IS NULL
+    JOIN administrative_units p ON p.id = u.parent_id
+                               AND p.deleted_at IS NULL
+    WHERE c.deleted_at IS NULL
+    ORDER BY p.name
+"""
+
+GET_WARDS_WITH_CAMPUS = """
+    SELECT DISTINCT u.id::text AS id, u.name AS name
+    FROM campus c
+    JOIN administrative_units u ON u.id = c.administrative_unit_id
+                               AND u.deleted_at IS NULL
+    WHERE c.deleted_at IS NULL
+      AND u.parent_id = $1::uuid
+    ORDER BY u.name
+"""

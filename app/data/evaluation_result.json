@@ -1,0 +1,29 @@
+{
+  "k": 3,
+  "baselines": {
+    "B1_Random": {
+      "precision": 0.1083,
+      "ndcg": 0.1276,
+      "combined": 0.118
+    },
+    "B2_ContentBased": {
+      "precision": 0.6667,
+      "ndcg": 0.8538,
+      "combined": 0.7602
+    },
+    "B3_HybridFixed": {
+      "precision": 0.7167,
+      "ndcg": 0.9134,
+      "combined": 0.815
+    },
+    "B4_Proposed": {
+      "precision": 0.7833,
+      "ndcg": 0.998,
+      "combined": 0.8907
+    }
+  },
+  "improvement_b4_vs_b3": {
+    "precision_pct": 9.29,
+    "ndcg_pct": 9.26
+  }
+}

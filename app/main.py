@@ -5,7 +5,7 @@ from app.models.schemas import HealthResponse
 from app.config import ALLOWED_ORIGINS
 
 # Thêm vào phần import ở đầu file
-from app.routers import baseline1, baseline2, baseline3, baseline4
+from app.routers import baseline1, baseline2, baseline3, baseline4, geo
 
 app = FastAPI(title="Career Advisor API", version="1.0.0")
 
@@ -49,3 +49,4 @@ app.include_router(baseline1.router)
 app.include_router(baseline2.router) 
 app.include_router(baseline3.router)
 app.include_router(baseline4.router)
+app.include_router(geo.router)

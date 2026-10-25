@@ -47,3 +47,16 @@ async def load_combination_subjects() -> list[dict]:
     async with pool.acquire() as conn:
         rows = await conn.fetch(queries.GET_COMBINATION_SUBJECTS)
         return [dict(row) for row in rows]
+
+async def load_provinces_with_campus() -> list[dict]:
+    pool = await get_pool()
+    async with pool.acquire() as conn:
+        rows = await conn.fetch(queries.GET_PROVINCES_WITH_CAMPUS)
+        return [dict(r) for r in rows]
+
+
+async def load_wards_with_campus(province_id: str) -> list[dict]:
+    pool = await get_pool()
+    async with pool.acquire() as conn:
+        rows = await conn.fetch(queries.GET_WARDS_WITH_CAMPUS, province_id)
+        return [dict(r) for r in rows]
