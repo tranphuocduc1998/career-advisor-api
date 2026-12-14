@@ -27,7 +27,7 @@ RIASEC_THRESHOLD = 65.0
 ADMISSION_YEAR = 2026
 
 # Số hồ sơ học sinh mẫu cần sinh
-NUM_PROFILES = 50
+NUM_PROFILES = 150
 
 # File lưu ground truth
 GROUND_TRUTH_PATH = Path("app/data/ground_truth.json")
@@ -47,31 +47,37 @@ SAMPLE_TOP_CODES = [
 ]
 
 # Các bộ điểm môn học sinh mẫu — đa dạng mức điểm
-SAMPLE_SCORE_PROFILES = [
-    # Giỏi toàn diện
-    {"MATH": 9.0, "PHYSICS": 8.5, "CHEMISTRY": 8.0,
-     "ENGLISH": 9.0, "LITERATURE": 8.0, "BIOLOGY": 8.5},
-    # Mạnh khối A
-    {"MATH": 9.5, "PHYSICS": 9.0, "CHEMISTRY": 8.5,
-     "ENGLISH": 7.0, "LITERATURE": 6.5},
-    # Mạnh khối D
-    {"MATH": 8.0, "LITERATURE": 8.5, "ENGLISH": 9.5,
-     "HISTORY": 8.0, "GEOGRAPHY": 7.5},
-    # Mạnh khối B
-    {"MATH": 8.0, "BIOLOGY": 9.0, "CHEMISTRY": 8.5,
-     "LITERATURE": 7.0, "ENGLISH": 7.5},
-    # Trung bình khá
-    {"MATH": 7.0, "PHYSICS": 7.0, "CHEMISTRY": 6.5,
-     "ENGLISH": 7.5, "LITERATURE": 7.0},
-    # Điểm vừa đủ
-    {"MATH": 6.0, "PHYSICS": 6.0, "CHEMISTRY": 5.5,
-     "ENGLISH": 6.5, "LITERATURE": 6.0, "BIOLOGY": 6.0},
-    # Mạnh Lịch sử - Địa lý
-    {"LITERATURE": 9.0, "HISTORY": 9.0, "GEOGRAPHY": 8.5,
-     "ENGLISH": 8.0, "MATH": 7.0},
-    # Mạnh Tin học
-    {"MATH": 9.0, "INFORMATICS": 9.5, "PHYSICS": 8.0,
-     "ENGLISH": 8.5, "CHEMISTRY": 7.0},
+SAMPLE_SCORE_PROFILES = [ 
+    # 1. Giỏi toàn diện (Thủ khoa các khối Tự nhiên & Xã hội)  
+    { "MATH": 9.5, "PHYSICS": 9.0, "CHEMISTRY": 8.5, "ENGLISH": 9.2, "LITERATURE": 8.5, "BIOLOGY": 8.5, "INFORMATICS": 9.0 }, 
+    # 2. Mạnh khối A00 (Toán - Lý - Hóa) -> Khối Bách khoa, Kỹ thuật, Công nghệ 
+    { "MATH": 9.5, "PHYSICS": 9.0, "CHEMISTRY": 8.8, "ENGLISH": 7.0, "LITERATURE": 6.5, "INFORMATICS": 8.5 }, 
+    # 3. Mạnh khối A01 & Tin học (Toán - Lý - Anh - Tin) -> CNTT, AI, Kỹ thuật phần mềm 
+    { "MATH": 9.2, "INFORMATICS": 9.8, "PHYSICS": 8.5, "ENGLISH": 8.8, "CHEMISTRY": 7.0, "LITERATURE": 6.5 }, 
+    # 4. Mạnh khối B00 (Toán - Hóa - Sinh) -> Y khoa, Dược học, Điều dưỡng, Xét nghiệm Y học 
+    { "MATH": 8.8, "CHEMISTRY": 9.2, "BIOLOGY": 9.5, "ENGLISH": 7.8, "LITERATURE": 7.0, "PHYSICS": 7.5 }, 
+    # 5. Mạnh khối C00 (Văn - Sử - Địa) -> Báo chí, Truyền thông, Luật, Sư phạm Xã hội 
+    { "LITERATURE": 9.2, "HISTORY": 9.0, "GEOGRAPHY": 8.8, "ENGLISH": 7.5, "MATH": 6.5, "ECONOMICS_LAW": 9.0 }, 
+    # 6. Mạnh khối D01 & Ngoại ngữ (Toán - Văn - Anh) -> Ngôn ngữ, Kinh doanh quốc tế, Marketing 
+    { "MATH": 8.2, "LITERATURE": 8.5, "ENGLISH": 9.6, "HISTORY": 7.5, "GEOGRAPHY": 7.0, "INFORMATICS": 8.0 }, 
+    # 7. Mạnh khối D07 / D09 / D10 (Toán - Hóa/Sử/Địa - Anh) -> Kinh tế, Tài chính, Kế toán, Logistics 
+    { "MATH": 9.0, "ENGLISH": 8.8, "CHEMISTRY": 8.0, "HISTORY": 8.2, "LITERATURE": 7.2, "GEOGRAPHY": 7.8 }, 
+    # 8. Khối Kinh tế - Pháp luật & Xã hội (Văn - Sử - Kinh tế Pháp luật) -> Luật Kinh tế, Quản lý nhà nước 
+    { "LITERATURE": 8.8, "ECONOMICS_LAW": 9.2, "HISTORY": 8.5, "MATH": 7.5, "ENGLISH": 8.0, "GEOGRAPHY": 7.8 }, 
+    # 9. Khối Kỹ thuật Công nghiệp (Toán - Lý - Công nghệ Công nghiệp) -> Chế tạo máy, Ô tô, Điện - Điện tử 
+    { "MATH": 8.5, "PHYSICS": 8.8, "INDUSTRIAL_TECHNOLOGY": 9.2, "INFORMATICS": 8.0, "ENGLISH": 7.2, "CHEMISTRY": 7.5 }, 
+    # 10. Khối Nông - Lâm - Thủy sản (Toán - Sinh - Công nghệ Nông nghiệp) -> Công nghệ Sinh học, Nông nghiệp 
+    { "MATH": 7.5, "BIOLOGY": 8.5, "AGRICULTURAL_TECHNOLOGY": 9.0, "CHEMISTRY": 7.8, "ENGLISH": 6.5, "LITERATURE": 6.8 },
+    # 11. Học lực Khá (Đủ điểm xét tuyển hầu hết các trường Đại học lớn) 
+    { "MATH": 7.8, "PHYSICS": 7.5, "CHEMISTRY": 7.2, "ENGLISH": 7.8, "LITERATURE": 7.2, "INFORMATICS": 7.5 }, 
+    # # 12. Học lực Trung bình khá (Điểm xét tuyển nằm trong khoảng 18 - 21 điểm) 
+    { "MATH": 6.8, "PHYSICS": 6.5, "CHEMISTRY": 6.2, "ENGLISH": 6.5, "LITERATURE": 6.8, "BIOLOGY": 6.0 }, 
+    # 13. Điểm ngưỡng bảo đảm chất lượng đầu vào (Điểm sàn 15 - 17 điểm) 
+    { "MATH": 5.5, "PHYSICS": 5.8, "CHEMISTRY": 5.2, "ENGLISH": 6.0, "LITERATURE": 5.8, "BIOLOGY": 5.5 }, 
+    # 14. Hồ sơ học lệch: Giỏi vượt trội Tự nhiên (Toán - Lý - Hóa), Xã hội ở mức trung bình 
+    { "MATH": 9.8, "PHYSICS": 9.5, "CHEMISTRY": 9.2, "ENGLISH": 6.0, "LITERATURE": 5.5, "BIOLOGY": 6.5 }, 
+    # 15. Hồ sơ học lệch: Giỏi vượt trội Ngoại ngữ & Xã hội, Tự nhiên ở mức trung bình 
+    { "LITERATURE": 9.0, "ENGLISH": 9.5, "HISTORY": 8.8, "GEOGRAPHY": 8.5, "MATH": 5.8, "BIOLOGY": 5.2 } 
 ]
 
 

@@ -1,5 +1,6 @@
 # plot_comparison.py
-
+import json, sys
+from pathlib import Path
 import matplotlib.pyplot as plt
 import matplotlib.patches as mpatches
 import numpy as np
@@ -12,9 +13,18 @@ baselines = [
     "B4\nProposed\nMethod",
 ]
 
-precision = [0.1083, 0.6667, 0.7167, 0.7833]
-ndcg      = [0.1276, 0.8538, 0.9134, 0.9980]
-combined  = [0.1180, 0.7602, 0.8150, 0.8907]
+RESULT_FILE = sys.argv[1]
+DATASET_LABEL = sys.argv[2] if len(sys.argv) > 2 else ""
+
+with open(RESULT_FILE, encoding="utf-8") as f:
+    result = json.load(f)
+
+KEYS = ["B1_Random", "B2_ContentBased", "B3_HybridFixed", "B4_Proposed"]
+precision = [result["baselines"][k]["precision"] for k in KEYS]
+ndcg      = [result["baselines"][k]["ndcg"] for k in KEYS]
+combined  = [result["baselines"][k]["combined"] for k in KEYS]
+K = result["k"]
+N = result.get("num_profiles", "?")
 
 x = np.arange(len(baselines))
 width = 0.26
@@ -27,19 +37,17 @@ COLOR_B4  = "#FFD700"   # Vàng       — Highlight B4
 
 fig, axes = plt.subplots(1, 2, figsize=(14, 6))
 fig.suptitle(
-    "So sánh hiệu quả 4 phương pháp tại K=3\n"
-    "(50 hồ sơ học sinh | Năm tuyển sinh 2026)",
-    fontsize=13,
-    fontweight="bold",
-    y=0.98,
+    f"So sánh hiệu quả 4 phương pháp tại K={K}\n"
+    f"({DATASET_LABEL}: {N} hồ sơ đánh giá | Năm tuyển sinh 2026)",
+    fontsize=13, fontweight="bold", y=1.01,
 )
 
 # ── Biểu đồ 1: Grouped Bar Chart ─────────────────────────
 ax1 = axes[0]
 
-bars_p = ax1.bar(x - width, precision, width, label="Precision@3",
+bars_p = ax1.bar(x - width, precision, width, label=f"Precision@{K}",
                  color=COLOR_P, alpha=0.85, edgecolor="white")
-bars_n = ax1.bar(x,          ndcg,      width, label="NDCG@3",
+bars_n = ax1.bar(x,          ndcg,      width, label=f"NDCG@{K}",
                  color=COLOR_N, alpha=0.85, edgecolor="white")
 bars_c = ax1.bar(x + width,  combined,  width, label="Combined",
                  color=COLOR_C, alpha=0.85, edgecolor="white")
@@ -86,9 +94,9 @@ ax1.text(3.0, 1.08, "★ B4", ha="center", fontsize=9,
 ax2 = axes[1]
 
 ax2.plot(baselines, precision, "o-", color=COLOR_P,
-         linewidth=2, markersize=7, label="Precision@3")
+         linewidth=2, markersize=7, label=f"Precision@{K}")
 ax2.plot(baselines, ndcg,      "s-", color=COLOR_N,
-         linewidth=2, markersize=7, label="NDCG@3")
+         linewidth=2, markersize=7, label=f"NDCG@{K}")
 ax2.plot(baselines, combined,  "^-", color=COLOR_C,
          linewidth=2, markersize=7, label="Combined")
 
@@ -107,9 +115,12 @@ for val, color in zip(
         fontweight="bold",
     )
 
+gain_p = (precision[3] - precision[2]) / precision[2] * 100 if precision[2] else 0
+gain_n = (ndcg[3] - ndcg[2]) / ndcg[2] * 100 if ndcg[2] else 0
+
 # Cải tiến B4 vs B3
 ax2.annotate(
-    "+9.29% P@3\n+9.26% NDCG",
+    f"{gain_p:+.2f}% P@{K}\n{gain_n:+.2f}% NDCG",
     xy=(3, combined[-1]),
     xytext=(-80, 20),
     textcoords="offset points",
@@ -127,6 +138,6 @@ ax2.grid(linestyle="--", alpha=0.5)
 ax2.spines[["top", "right"]].set_visible(False)
 
 plt.tight_layout()
-plt.savefig("figure/figure3_comparison.png", dpi=300, bbox_inches="tight")
+plt.savefig(f"figure3_{Path(RESULT_FILE).stem}.png", dpi=300, bbox_inches="tight")
 plt.show()
 print("✅ Đã lưu: figure3_comparison.png")

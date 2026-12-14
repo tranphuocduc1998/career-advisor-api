@@ -1,0 +1,4202 @@
+[
+    {
+        "student_id": "real_001",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 6.3,
+            "PHYSICS": 7.2,
+            "CHEMISTRY": 7.5,
+            "BIOLOGY": 6.8,
+            "INFORMATICS": 7.9,
+            "LITERATURE": 7.2,
+            "HISTORY": 7.1,
+            "GEOGRAPHY": 7.7,
+            "ENGLISH": 8.2
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_002",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 7.3,
+            "PHYSICS": 6.6,
+            "CHEMISTRY": 7.2,
+            "BIOLOGY": 8.4,
+            "INFORMATICS": 7.3,
+            "LITERATURE": 7.7,
+            "HISTORY": 7.5,
+            "GEOGRAPHY": 7.6,
+            "ENGLISH": 9.2
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_003",
+        "source": "real",
+        "top_code": "EIS",
+        "scores": {
+            "MATH": 8.7,
+            "PHYSICS": 8.5,
+            "CHEMISTRY": 9.2,
+            "BIOLOGY": 8.3,
+            "INFORMATICS": 7.9,
+            "LITERATURE": 7.5,
+            "HISTORY": 8.9,
+            "GEOGRAPHY": 9.4,
+            "ENGLISH": 8.9
+        },
+        "relevant_majors": [
+            "7310206",
+            "7140103",
+            "7380101",
+            "7340201",
+            "7380107",
+            "7380108"
+        ]
+    },
+    {
+        "student_id": "real_004",
+        "source": "real",
+        "top_code": "AEI",
+        "scores": {
+            "MATH": 7.8,
+            "PHYSICS": 7.7,
+            "CHEMISTRY": 7.7,
+            "BIOLOGY": 8.7,
+            "INFORMATICS": 8.3,
+            "LITERATURE": 8.0,
+            "HISTORY": 8.2,
+            "GEOGRAPHY": 7.7,
+            "ENGLISH": 8.8
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320101",
+            "7320104",
+            "7320108",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_005",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 6.0,
+            "PHYSICS": 6.6,
+            "CHEMISTRY": 7.8,
+            "BIOLOGY": 7.8,
+            "INFORMATICS": 7.7,
+            "LITERATURE": 7.0,
+            "HISTORY": 8.2,
+            "GEOGRAPHY": 8.3,
+            "ENGLISH": 9.5
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_006",
+        "source": "real",
+        "top_code": "EIA",
+        "scores": {
+            "MATH": 9.5,
+            "PHYSICS": 8.3,
+            "CHEMISTRY": 8.4,
+            "BIOLOGY": 8.4,
+            "INFORMATICS": 8.1,
+            "LITERATURE": 7.0,
+            "HISTORY": 8.3,
+            "GEOGRAPHY": 8.4,
+            "ENGLISH": 9.7
+        },
+        "relevant_majors": [
+            "7140103",
+            "7310206",
+            "7380101",
+            "7320108",
+            "7340201",
+            "7380107"
+        ]
+    },
+    {
+        "student_id": "real_007",
+        "source": "real",
+        "top_code": "AEI",
+        "scores": {
+            "MATH": 6.8,
+            "PHYSICS": 8.1,
+            "CHEMISTRY": 8.6,
+            "BIOLOGY": 8.8,
+            "INFORMATICS": 7.8,
+            "LITERATURE": 7.8,
+            "HISTORY": 8.8,
+            "GEOGRAPHY": 7.1,
+            "ENGLISH": 9.2
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320101",
+            "7320104",
+            "7320108",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_008",
+        "source": "real",
+        "top_code": "IEA",
+        "scores": {
+            "MATH": 9.1,
+            "PHYSICS": 9.1,
+            "CHEMISTRY": 9.6,
+            "BIOLOGY": 9.3,
+            "INFORMATICS": 8.7,
+            "LITERATURE": 8.2,
+            "HISTORY": 8.9,
+            "GEOGRAPHY": 8.9,
+            "ENGLISH": 9.4
+        },
+        "relevant_majors": [
+            "7140103",
+            "7310206",
+            "7380101",
+            "7210201",
+            "7310101",
+            "7310107"
+        ]
+    },
+    {
+        "student_id": "real_009",
+        "source": "real",
+        "top_code": "IEA",
+        "scores": {
+            "MATH": 8.4,
+            "PHYSICS": 8.9,
+            "CHEMISTRY": 9.8,
+            "BIOLOGY": 9.2,
+            "INFORMATICS": 9.1,
+            "LITERATURE": 8.1,
+            "HISTORY": 8.8,
+            "GEOGRAPHY": 8.5,
+            "ENGLISH": 9.5
+        },
+        "relevant_majors": [
+            "7140103",
+            "7310206",
+            "7380101",
+            "7210201",
+            "7310101",
+            "7310107"
+        ]
+    },
+    {
+        "student_id": "real_010",
+        "source": "real",
+        "top_code": "IEA",
+        "scores": {
+            "MATH": 8.9,
+            "PHYSICS": 9.3,
+            "CHEMISTRY": 9.5,
+            "BIOLOGY": 9.0,
+            "INFORMATICS": 8.6,
+            "LITERATURE": 7.5,
+            "HISTORY": 8.6,
+            "GEOGRAPHY": 8.2,
+            "ENGLISH": 8.8
+        },
+        "relevant_majors": [
+            "7140103",
+            "7310206",
+            "7380101",
+            "7210201",
+            "7310101",
+            "7310107"
+        ]
+    },
+    {
+        "student_id": "real_011",
+        "source": "real",
+        "top_code": "EIA",
+        "scores": {
+            "MATH": 7.6,
+            "PHYSICS": 8.3,
+            "CHEMISTRY": 8.8,
+            "BIOLOGY": 8.8,
+            "INFORMATICS": 8.6,
+            "LITERATURE": 7.4,
+            "HISTORY": 8.8,
+            "GEOGRAPHY": 7.9,
+            "ENGLISH": 9.1
+        },
+        "relevant_majors": [
+            "7140103",
+            "7310206",
+            "7380101",
+            "7320108",
+            "7340201",
+            "7380107"
+        ]
+    },
+    {
+        "student_id": "real_012",
+        "source": "real",
+        "top_code": "AEI",
+        "scores": {
+            "MATH": 5.5,
+            "PHYSICS": 6.4,
+            "CHEMISTRY": 7.1,
+            "BIOLOGY": 6.7,
+            "INFORMATICS": 6.6,
+            "LITERATURE": 6.3,
+            "HISTORY": 6.5,
+            "GEOGRAPHY": 6.3,
+            "ENGLISH": 8.7
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320101",
+            "7320104",
+            "7320108",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_013",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 3.7,
+            "PHYSICS": 6.1,
+            "CHEMISTRY": 6.4,
+            "BIOLOGY": 6.2,
+            "INFORMATICS": 7.1,
+            "LITERATURE": 5.3,
+            "HISTORY": 4.8,
+            "GEOGRAPHY": 7.1,
+            "ENGLISH": 8.0
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_014",
+        "source": "real",
+        "top_code": "EIA",
+        "scores": {
+            "MATH": 8.7,
+            "PHYSICS": 8.6,
+            "CHEMISTRY": 8.9,
+            "BIOLOGY": 8.8,
+            "INFORMATICS": 8.3,
+            "LITERATURE": 7.1,
+            "HISTORY": 8.3,
+            "GEOGRAPHY": 8.5,
+            "ENGLISH": 9.6
+        },
+        "relevant_majors": [
+            "7140103",
+            "7310206",
+            "7380101",
+            "7320108",
+            "7340201",
+            "7380107"
+        ]
+    },
+    {
+        "student_id": "real_015",
+        "source": "real",
+        "top_code": "EAS",
+        "scores": {
+            "MATH": 6.7,
+            "PHYSICS": 8.1,
+            "CHEMISTRY": 8.3,
+            "BIOLOGY": 8.0,
+            "INFORMATICS": 8.6,
+            "LITERATURE": 6.9,
+            "HISTORY": 8.3,
+            "GEOGRAPHY": 8.4,
+            "ENGLISH": 8.7
+        },
+        "relevant_majors": [
+            "7320108",
+            "7210205",
+            "7210208",
+            "7320104",
+            "7340115",
+            "7340120"
+        ]
+    },
+    {
+        "student_id": "real_016",
+        "source": "real",
+        "top_code": "EAI",
+        "scores": {
+            "MATH": 7.1,
+            "PHYSICS": 8.4,
+            "CHEMISTRY": 7.7,
+            "BIOLOGY": 7.6,
+            "INFORMATICS": 7.9,
+            "LITERATURE": 6.8,
+            "HISTORY": 7.6,
+            "GEOGRAPHY": 7.9,
+            "ENGLISH": 9.1
+        },
+        "relevant_majors": [
+            "7320108",
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320101",
+            "7340115"
+        ]
+    },
+    {
+        "student_id": "real_017",
+        "source": "real",
+        "top_code": "EAI",
+        "scores": {
+            "MATH": 6.2,
+            "PHYSICS": 6.7,
+            "CHEMISTRY": 7.3,
+            "BIOLOGY": 8.6,
+            "INFORMATICS": 7.6,
+            "LITERATURE": 7.0,
+            "HISTORY": 8.3,
+            "GEOGRAPHY": 6.4,
+            "ENGLISH": 8.6
+        },
+        "relevant_majors": [
+            "7320108",
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320101",
+            "7340115"
+        ]
+    },
+    {
+        "student_id": "real_018",
+        "source": "real",
+        "top_code": "EIS",
+        "scores": {
+            "MATH": 8.9,
+            "PHYSICS": 9.3,
+            "CHEMISTRY": 9.4,
+            "BIOLOGY": 9.0,
+            "INFORMATICS": 8.9,
+            "LITERATURE": 6.7,
+            "HISTORY": 9.1,
+            "GEOGRAPHY": 9.7,
+            "ENGLISH": 9.7
+        },
+        "relevant_majors": [
+            "7310206",
+            "7140103",
+            "7380101",
+            "7340201",
+            "7380107",
+            "7380108"
+        ]
+    },
+    {
+        "student_id": "real_019",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 6.2,
+            "PHYSICS": 7.3,
+            "CHEMISTRY": 7.0,
+            "BIOLOGY": 8.3,
+            "INFORMATICS": 8.2,
+            "LITERATURE": 6.9,
+            "HISTORY": 8.3,
+            "GEOGRAPHY": 7.6,
+            "ENGLISH": 8.8
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_020",
+        "source": "real",
+        "top_code": "EAI",
+        "scores": {
+            "MATH": 7.2,
+            "PHYSICS": 7.6,
+            "CHEMISTRY": 7.6,
+            "BIOLOGY": 7.6,
+            "INFORMATICS": 8.0,
+            "LITERATURE": 6.9,
+            "HISTORY": 7.7,
+            "GEOGRAPHY": 6.9,
+            "ENGLISH": 8.0
+        },
+        "relevant_majors": [
+            "7320108",
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320101",
+            "7340115"
+        ]
+    },
+    {
+        "student_id": "real_021",
+        "source": "real",
+        "top_code": "EAI",
+        "scores": {
+            "MATH": 7.2,
+            "PHYSICS": 8.0,
+            "CHEMISTRY": 7.7,
+            "BIOLOGY": 8.0,
+            "INFORMATICS": 8.6,
+            "LITERATURE": 7.0,
+            "HISTORY": 8.0,
+            "GEOGRAPHY": 7.2,
+            "ENGLISH": 8.3
+        },
+        "relevant_majors": [
+            "7320108",
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320101",
+            "7340115"
+        ]
+    },
+    {
+        "student_id": "real_022",
+        "source": "real",
+        "top_code": "EIA",
+        "scores": {
+            "MATH": 7.8,
+            "PHYSICS": 8.4,
+            "CHEMISTRY": 8.6,
+            "BIOLOGY": 9.2,
+            "INFORMATICS": 8.3,
+            "LITERATURE": 7.4,
+            "HISTORY": 8.6,
+            "GEOGRAPHY": 8.1,
+            "ENGLISH": 9.1
+        },
+        "relevant_majors": [
+            "7140103",
+            "7310206",
+            "7380101",
+            "7320108",
+            "7340201",
+            "7380107"
+        ]
+    },
+    {
+        "student_id": "real_023",
+        "source": "real",
+        "top_code": "EIS",
+        "scores": {
+            "MATH": 9.0,
+            "PHYSICS": 8.5,
+            "CHEMISTRY": 8.8,
+            "BIOLOGY": 8.7,
+            "INFORMATICS": 8.4,
+            "LITERATURE": 7.9,
+            "HISTORY": 9.0,
+            "GEOGRAPHY": 8.8,
+            "ENGLISH": 9.2
+        },
+        "relevant_majors": [
+            "7310206",
+            "7140103",
+            "7380101",
+            "7340201",
+            "7380107",
+            "7380108"
+        ]
+    },
+    {
+        "student_id": "real_024",
+        "source": "real",
+        "top_code": "EAI",
+        "scores": {
+            "MATH": 6.5,
+            "PHYSICS": 6.9,
+            "CHEMISTRY": 7.5,
+            "BIOLOGY": 7.9,
+            "INFORMATICS": 7.2,
+            "LITERATURE": 6.7,
+            "HISTORY": 7.1,
+            "GEOGRAPHY": 7.3,
+            "ENGLISH": 8.6
+        },
+        "relevant_majors": [
+            "7320108",
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320101",
+            "7340115"
+        ]
+    },
+    {
+        "student_id": "real_025",
+        "source": "real",
+        "top_code": "IES",
+        "scores": {
+            "MATH": 8.4,
+            "PHYSICS": 9.3,
+            "CHEMISTRY": 9.7,
+            "BIOLOGY": 8.8,
+            "INFORMATICS": 8.7,
+            "LITERATURE": 7.2,
+            "HISTORY": 9.0,
+            "GEOGRAPHY": 8.2,
+            "ENGLISH": 8.4
+        },
+        "relevant_majors": [
+            "7310206",
+            "7140103",
+            "7380101",
+            "7140205",
+            "7140210",
+            "7140211"
+        ]
+    },
+    {
+        "student_id": "real_026",
+        "source": "real",
+        "top_code": "EAI",
+        "scores": {
+            "MATH": 7.6,
+            "PHYSICS": 7.7,
+            "CHEMISTRY": 7.9,
+            "BIOLOGY": 8.0,
+            "INFORMATICS": 8.1,
+            "LITERATURE": 6.9,
+            "HISTORY": 7.8,
+            "GEOGRAPHY": 7.0,
+            "ENGLISH": 9.3
+        },
+        "relevant_majors": [
+            "7320108",
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320101",
+            "7340115"
+        ]
+    },
+    {
+        "student_id": "real_027",
+        "source": "real",
+        "top_code": "AEI",
+        "scores": {
+            "MATH": 6.9,
+            "PHYSICS": 7.5,
+            "CHEMISTRY": 7.4,
+            "BIOLOGY": 8.3,
+            "INFORMATICS": 8.2,
+            "LITERATURE": 7.2,
+            "HISTORY": 7.6,
+            "GEOGRAPHY": 7.7,
+            "ENGLISH": 8.7
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320101",
+            "7320104",
+            "7320108",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_028",
+        "source": "real",
+        "top_code": "EAI",
+        "scores": {
+            "MATH": 6.3,
+            "PHYSICS": 7.3,
+            "CHEMISTRY": 7.0,
+            "BIOLOGY": 7.2,
+            "INFORMATICS": 6.9,
+            "LITERATURE": 6.3,
+            "HISTORY": 6.8,
+            "GEOGRAPHY": 5.5,
+            "ENGLISH": 9.3
+        },
+        "relevant_majors": [
+            "7320108",
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320101",
+            "7340115"
+        ]
+    },
+    {
+        "student_id": "real_029",
+        "source": "real",
+        "top_code": "IEA",
+        "scores": {
+            "MATH": 8.2,
+            "PHYSICS": 7.7,
+            "CHEMISTRY": 8.9,
+            "BIOLOGY": 7.9,
+            "INFORMATICS": 7.7,
+            "LITERATURE": 6.8,
+            "HISTORY": 7.0,
+            "GEOGRAPHY": 8.2,
+            "ENGLISH": 9.2
+        },
+        "relevant_majors": [
+            "7140103",
+            "7310206",
+            "7380101",
+            "7210201",
+            "7310101",
+            "7310107"
+        ]
+    },
+    {
+        "student_id": "real_030",
+        "source": "real",
+        "top_code": "IEA",
+        "scores": {
+            "MATH": 8.4,
+            "PHYSICS": 8.5,
+            "CHEMISTRY": 9.1,
+            "BIOLOGY": 8.6,
+            "INFORMATICS": 8.4,
+            "LITERATURE": 7.1,
+            "HISTORY": 8.1,
+            "GEOGRAPHY": 7.7,
+            "ENGLISH": 8.3
+        },
+        "relevant_majors": [
+            "7140103",
+            "7310206",
+            "7380101",
+            "7210201",
+            "7310101",
+            "7310107"
+        ]
+    },
+    {
+        "student_id": "real_031",
+        "source": "real",
+        "top_code": "IEA",
+        "scores": {
+            "MATH": 8.0,
+            "PHYSICS": 8.0,
+            "CHEMISTRY": 8.9,
+            "BIOLOGY": 8.8,
+            "INFORMATICS": 8.0,
+            "LITERATURE": 7.5,
+            "HISTORY": 8.5,
+            "GEOGRAPHY": 7.2,
+            "ENGLISH": 8.6
+        },
+        "relevant_majors": [
+            "7140103",
+            "7310206",
+            "7380101",
+            "7210201",
+            "7310101",
+            "7310107"
+        ]
+    },
+    {
+        "student_id": "real_032",
+        "source": "real",
+        "top_code": "AEI",
+        "scores": {
+            "MATH": 7.3,
+            "PHYSICS": 8.4,
+            "CHEMISTRY": 8.6,
+            "BIOLOGY": 8.0,
+            "INFORMATICS": 8.2,
+            "LITERATURE": 7.4,
+            "HISTORY": 7.7,
+            "GEOGRAPHY": 7.5,
+            "ENGLISH": 8.9
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320101",
+            "7320104",
+            "7320108",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_033",
+        "source": "real",
+        "top_code": "EIS",
+        "scores": {
+            "MATH": 8.1,
+            "PHYSICS": 9.1,
+            "CHEMISTRY": 8.5,
+            "BIOLOGY": 9.2,
+            "INFORMATICS": 8.3,
+            "LITERATURE": 6.9,
+            "HISTORY": 9.0,
+            "GEOGRAPHY": 9.2,
+            "ENGLISH": 9.6
+        },
+        "relevant_majors": [
+            "7310206",
+            "7140103",
+            "7380101",
+            "7340201",
+            "7380107",
+            "7380108"
+        ]
+    },
+    {
+        "student_id": "real_034",
+        "source": "real",
+        "top_code": "EAS",
+        "scores": {
+            "MATH": 5.8,
+            "PHYSICS": 6.7,
+            "CHEMISTRY": 7.7,
+            "BIOLOGY": 7.0,
+            "INFORMATICS": 7.1,
+            "LITERATURE": 6.2,
+            "HISTORY": 7.4,
+            "GEOGRAPHY": 7.1,
+            "ENGLISH": 8.5
+        },
+        "relevant_majors": [
+            "7320108",
+            "7210205",
+            "7210208",
+            "7320104",
+            "7340115",
+            "7340120"
+        ]
+    },
+    {
+        "student_id": "real_035",
+        "source": "real",
+        "top_code": "EIA",
+        "scores": {
+            "MATH": 7.5,
+            "PHYSICS": 7.1,
+            "CHEMISTRY": 7.2,
+            "BIOLOGY": 8.2,
+            "INFORMATICS": 6.9,
+            "LITERATURE": 6.6,
+            "HISTORY": 7.4,
+            "GEOGRAPHY": 6.4,
+            "ENGLISH": 8.9
+        },
+        "relevant_majors": [
+            "7140103",
+            "7310206",
+            "7380101",
+            "7320108",
+            "7340201",
+            "7380107"
+        ]
+    },
+    {
+        "student_id": "real_036",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 4.6,
+            "PHYSICS": 5.6,
+            "CHEMISTRY": 5.4,
+            "BIOLOGY": 5.8,
+            "INFORMATICS": 6.1,
+            "LITERATURE": 6.7,
+            "HISTORY": 6.5,
+            "GEOGRAPHY": 7.0,
+            "ENGLISH": 9.1
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_037",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 5.2,
+            "PHYSICS": 6.1,
+            "CHEMISTRY": 6.3,
+            "BIOLOGY": 7.8,
+            "INFORMATICS": 7.4,
+            "LITERATURE": 6.5,
+            "HISTORY": 7.4,
+            "GEOGRAPHY": 7.2,
+            "ENGLISH": 9.2
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_038",
+        "source": "real",
+        "top_code": "EAI",
+        "scores": {
+            "MATH": 7.4,
+            "PHYSICS": 8.2,
+            "CHEMISTRY": 7.9,
+            "BIOLOGY": 8.0,
+            "INFORMATICS": 7.4,
+            "LITERATURE": 7.2,
+            "HISTORY": 8.0,
+            "GEOGRAPHY": 7.3,
+            "ENGLISH": 9.3
+        },
+        "relevant_majors": [
+            "7320108",
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320101",
+            "7340115"
+        ]
+    },
+    {
+        "student_id": "real_039",
+        "source": "real",
+        "top_code": "AEI",
+        "scores": {
+            "MATH": 6.4,
+            "PHYSICS": 7.1,
+            "CHEMISTRY": 7.8,
+            "BIOLOGY": 8.0,
+            "INFORMATICS": 8.0,
+            "LITERATURE": 7.1,
+            "HISTORY": 7.0,
+            "GEOGRAPHY": 6.4,
+            "ENGLISH": 9.7
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320101",
+            "7320104",
+            "7320108",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_040",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 6.4,
+            "PHYSICS": 6.9,
+            "CHEMISTRY": 7.4,
+            "BIOLOGY": 7.6,
+            "INFORMATICS": 8.0,
+            "LITERATURE": 7.5,
+            "HISTORY": 8.2,
+            "GEOGRAPHY": 7.5,
+            "ENGLISH": 9.0
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_041",
+        "source": "real",
+        "top_code": "EIA",
+        "scores": {
+            "MATH": 8.9,
+            "PHYSICS": 9.2,
+            "CHEMISTRY": 8.1,
+            "BIOLOGY": 9.0,
+            "INFORMATICS": 8.8,
+            "LITERATURE": 7.1,
+            "HISTORY": 8.3,
+            "GEOGRAPHY": 8.0,
+            "ENGLISH": 9.0
+        },
+        "relevant_majors": [
+            "7140103",
+            "7310206",
+            "7380101",
+            "7320108",
+            "7340201",
+            "7380107"
+        ]
+    },
+    {
+        "student_id": "real_042",
+        "source": "real",
+        "top_code": "EAS",
+        "scores": {
+            "MATH": 6.0,
+            "PHYSICS": 6.0,
+            "CHEMISTRY": 5.7,
+            "BIOLOGY": 7.1,
+            "INFORMATICS": 6.7,
+            "LITERATURE": 5.7,
+            "HISTORY": 6.5,
+            "GEOGRAPHY": 8.3,
+            "ENGLISH": 8.6
+        },
+        "relevant_majors": [
+            "7320108",
+            "7210205",
+            "7210208",
+            "7320104",
+            "7340115",
+            "7340120"
+        ]
+    },
+    {
+        "student_id": "real_043",
+        "source": "real",
+        "top_code": "EIA",
+        "scores": {
+            "MATH": 7.3,
+            "PHYSICS": 8.4,
+            "CHEMISTRY": 7.9,
+            "BIOLOGY": 7.5,
+            "INFORMATICS": 7.7,
+            "LITERATURE": 5.8,
+            "HISTORY": 7.3,
+            "GEOGRAPHY": 8.3,
+            "ENGLISH": 9.1
+        },
+        "relevant_majors": [
+            "7140103",
+            "7310206",
+            "7380101",
+            "7320108",
+            "7340201",
+            "7380107"
+        ]
+    },
+    {
+        "student_id": "real_044",
+        "source": "real",
+        "top_code": "EAI",
+        "scores": {
+            "MATH": 7.6,
+            "PHYSICS": 7.4,
+            "CHEMISTRY": 7.7,
+            "BIOLOGY": 8.2,
+            "INFORMATICS": 8.3,
+            "LITERATURE": 7.5,
+            "HISTORY": 7.9,
+            "GEOGRAPHY": 7.2,
+            "ENGLISH": 9.1
+        },
+        "relevant_majors": [
+            "7320108",
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320101",
+            "7340115"
+        ]
+    },
+    {
+        "student_id": "real_045",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 6.0,
+            "PHYSICS": 7.5,
+            "CHEMISTRY": 7.6,
+            "BIOLOGY": 8.0,
+            "INFORMATICS": 7.4,
+            "LITERATURE": 7.1,
+            "HISTORY": 7.5,
+            "GEOGRAPHY": 7.4,
+            "ENGLISH": 8.8
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_046",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 6.9,
+            "PHYSICS": 6.5,
+            "CHEMISTRY": 7.1,
+            "BIOLOGY": 8.3,
+            "INFORMATICS": 7.9,
+            "LITERATURE": 7.6,
+            "HISTORY": 7.7,
+            "GEOGRAPHY": 7.2,
+            "ENGLISH": 7.9
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_047",
+        "source": "real",
+        "top_code": "EAI",
+        "scores": {
+            "MATH": 6.7,
+            "PHYSICS": 6.6,
+            "CHEMISTRY": 6.5,
+            "BIOLOGY": 6.4,
+            "INFORMATICS": 6.1,
+            "LITERATURE": 6.3,
+            "HISTORY": 5.8,
+            "GEOGRAPHY": 6.4,
+            "ENGLISH": 8.5
+        },
+        "relevant_majors": [
+            "7320108",
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320101",
+            "7340115"
+        ]
+    },
+    {
+        "student_id": "real_048",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 5.4,
+            "PHYSICS": 5.9,
+            "CHEMISTRY": 5.8,
+            "BIOLOGY": 6.7,
+            "INFORMATICS": 6.8,
+            "LITERATURE": 6.7,
+            "HISTORY": 6.6,
+            "GEOGRAPHY": 6.1,
+            "ENGLISH": 8.9
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_049",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 4.9,
+            "PHYSICS": 5.6,
+            "CHEMISTRY": 5.5,
+            "BIOLOGY": 5.6,
+            "INFORMATICS": 6.0,
+            "LITERATURE": 6.2,
+            "HISTORY": 6.1,
+            "GEOGRAPHY": 5.6,
+            "ENGLISH": 8.5
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_050",
+        "source": "real",
+        "top_code": "EAS",
+        "scores": {
+            "MATH": 6.8,
+            "PHYSICS": 6.3,
+            "CHEMISTRY": 5.7,
+            "BIOLOGY": 7.7,
+            "INFORMATICS": 7.5,
+            "LITERATURE": 6.6,
+            "HISTORY": 7.2,
+            "GEOGRAPHY": 6.5,
+            "ENGLISH": 7.7
+        },
+        "relevant_majors": [
+            "7320108",
+            "7210205",
+            "7210208",
+            "7320104",
+            "7340115",
+            "7340120"
+        ]
+    },
+    {
+        "student_id": "real_051",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 5.0,
+            "PHYSICS": 7.0,
+            "CHEMISTRY": 5.7,
+            "BIOLOGY": 7.8,
+            "INFORMATICS": 6.2,
+            "LITERATURE": 7.4,
+            "HISTORY": 6.2,
+            "GEOGRAPHY": 6.5,
+            "ENGLISH": 9.5
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_052",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 4.9,
+            "PHYSICS": 6.3,
+            "CHEMISTRY": 5.1,
+            "BIOLOGY": 7.4,
+            "INFORMATICS": 6.0,
+            "LITERATURE": 6.7,
+            "HISTORY": 6.8,
+            "GEOGRAPHY": 6.1,
+            "ENGLISH": 9.3
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_053",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 6.1,
+            "PHYSICS": 7.5,
+            "CHEMISTRY": 6.1,
+            "BIOLOGY": 7.8,
+            "INFORMATICS": 6.4,
+            "LITERATURE": 7.4,
+            "HISTORY": 6.5,
+            "GEOGRAPHY": 6.8,
+            "ENGLISH": 9.1
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_054",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 6.3,
+            "PHYSICS": 6.5,
+            "CHEMISTRY": 4.8,
+            "BIOLOGY": 6.8,
+            "INFORMATICS": 6.0,
+            "LITERATURE": 6.7,
+            "HISTORY": 5.8,
+            "GEOGRAPHY": 5.9,
+            "ENGLISH": 9.3
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_055",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 4.6,
+            "PHYSICS": 6.6,
+            "CHEMISTRY": 5.3,
+            "BIOLOGY": 7.5,
+            "INFORMATICS": 7.0,
+            "LITERATURE": 7.3,
+            "HISTORY": 7.4,
+            "GEOGRAPHY": 7.3,
+            "ENGLISH": 8.8
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_056",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 6.0,
+            "PHYSICS": 6.3,
+            "CHEMISTRY": 6.0,
+            "BIOLOGY": 7.9,
+            "INFORMATICS": 6.6,
+            "LITERATURE": 7.2,
+            "HISTORY": 6.9,
+            "GEOGRAPHY": 6.3,
+            "ENGLISH": 9.5
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_057",
+        "source": "real",
+        "top_code": "EIA",
+        "scores": {
+            "MATH": 8.0,
+            "PHYSICS": 8.6,
+            "CHEMISTRY": 8.1,
+            "BIOLOGY": 8.7,
+            "INFORMATICS": 7.9,
+            "LITERATURE": 7.5,
+            "HISTORY": 8.1,
+            "GEOGRAPHY": 7.7,
+            "ENGLISH": 9.0
+        },
+        "relevant_majors": [
+            "7140103",
+            "7310206",
+            "7380101",
+            "7320108",
+            "7340201",
+            "7380107"
+        ]
+    },
+    {
+        "student_id": "real_058",
+        "source": "real",
+        "top_code": "EAS",
+        "scores": {
+            "MATH": 6.4,
+            "PHYSICS": 6.4,
+            "CHEMISTRY": 5.9,
+            "BIOLOGY": 7.4,
+            "INFORMATICS": 7.2,
+            "LITERATURE": 6.4,
+            "HISTORY": 7.0,
+            "GEOGRAPHY": 6.2,
+            "ENGLISH": 7.9
+        },
+        "relevant_majors": [
+            "7320108",
+            "7210205",
+            "7210208",
+            "7320104",
+            "7340115",
+            "7340120"
+        ]
+    },
+    {
+        "student_id": "real_059",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 5.9,
+            "PHYSICS": 6.9,
+            "CHEMISTRY": 5.7,
+            "BIOLOGY": 8.1,
+            "INFORMATICS": 6.8,
+            "LITERATURE": 7.7,
+            "HISTORY": 8.2,
+            "GEOGRAPHY": 7.2,
+            "ENGLISH": 9.3
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_060",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 5.5,
+            "PHYSICS": 6.3,
+            "CHEMISTRY": 6.3,
+            "BIOLOGY": 8.1,
+            "INFORMATICS": 7.3,
+            "LITERATURE": 7.8,
+            "HISTORY": 7.6,
+            "GEOGRAPHY": 6.4,
+            "ENGLISH": 8.3
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_061",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 6.3,
+            "PHYSICS": 7.5,
+            "CHEMISTRY": 6.4,
+            "BIOLOGY": 7.3,
+            "INFORMATICS": 6.2,
+            "LITERATURE": 7.2,
+            "HISTORY": 7.3,
+            "GEOGRAPHY": 6.9,
+            "ENGLISH": 7.9
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_062",
+        "source": "real",
+        "top_code": "AIE",
+        "scores": {
+            "MATH": 5.4,
+            "PHYSICS": 7.7,
+            "CHEMISTRY": 7.5,
+            "BIOLOGY": 8.5,
+            "INFORMATICS": 6.9,
+            "LITERATURE": 6.1,
+            "HISTORY": 6.6,
+            "GEOGRAPHY": 6.5,
+            "ENGLISH": 8.4
+        },
+        "relevant_majors": [
+            "7320101",
+            "7220101",
+            "7210201",
+            "7310608",
+            "7210205",
+            "7210208"
+        ]
+    },
+    {
+        "student_id": "real_063",
+        "source": "real",
+        "top_code": "EAS",
+        "scores": {
+            "MATH": 6.9,
+            "PHYSICS": 6.2,
+            "CHEMISTRY": 5.1,
+            "BIOLOGY": 7.3,
+            "INFORMATICS": 5.4,
+            "LITERATURE": 7.2,
+            "HISTORY": 6.7,
+            "GEOGRAPHY": 5.8,
+            "ENGLISH": 8.9
+        },
+        "relevant_majors": [
+            "7320108",
+            "7210205",
+            "7210208",
+            "7320104",
+            "7340115",
+            "7340120"
+        ]
+    },
+    {
+        "student_id": "real_064",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 5.8,
+            "PHYSICS": 6.2,
+            "CHEMISTRY": 6.9,
+            "BIOLOGY": 7.7,
+            "INFORMATICS": 6.6,
+            "LITERATURE": 7.6,
+            "HISTORY": 7.8,
+            "GEOGRAPHY": 6.7,
+            "ENGLISH": 8.2
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_065",
+        "source": "real",
+        "top_code": "EAI",
+        "scores": {
+            "MATH": 7.2,
+            "PHYSICS": 7.0,
+            "CHEMISTRY": 5.4,
+            "BIOLOGY": 6.8,
+            "INFORMATICS": 6.5,
+            "LITERATURE": 6.2,
+            "HISTORY": 6.0,
+            "GEOGRAPHY": 6.3,
+            "ENGLISH": 8.9
+        },
+        "relevant_majors": [
+            "7320108",
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320101",
+            "7340115"
+        ]
+    },
+    {
+        "student_id": "real_066",
+        "source": "real",
+        "top_code": "AEI",
+        "scores": {
+            "MATH": 5.6,
+            "PHYSICS": 6.9,
+            "CHEMISTRY": 6.1,
+            "BIOLOGY": 6.9,
+            "INFORMATICS": 5.3,
+            "LITERATURE": 6.2,
+            "HISTORY": 5.2,
+            "GEOGRAPHY": 6.5,
+            "ENGLISH": 7.8
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320101",
+            "7320104",
+            "7320108",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_067",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 6.5,
+            "PHYSICS": 6.2,
+            "CHEMISTRY": 5.4,
+            "BIOLOGY": 7.0,
+            "INFORMATICS": 7.4,
+            "LITERATURE": 7.3,
+            "HISTORY": 7.1,
+            "GEOGRAPHY": 7.2,
+            "ENGLISH": 9.3
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_068",
+        "source": "real",
+        "top_code": "EIA",
+        "scores": {
+            "MATH": 8.3,
+            "PHYSICS": 8.5,
+            "CHEMISTRY": 8.0,
+            "BIOLOGY": 8.7,
+            "INFORMATICS": 8.5,
+            "LITERATURE": 7.6,
+            "HISTORY": 8.4,
+            "GEOGRAPHY": 8.5,
+            "ENGLISH": 8.9
+        },
+        "relevant_majors": [
+            "7140103",
+            "7310206",
+            "7380101",
+            "7320108",
+            "7340201",
+            "7380107"
+        ]
+    },
+    {
+        "student_id": "real_069",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 4.5,
+            "PHYSICS": 5.8,
+            "CHEMISTRY": 6.9,
+            "BIOLOGY": 5.4,
+            "INFORMATICS": 7.1,
+            "LITERATURE": 7.0,
+            "HISTORY": 7.1,
+            "GEOGRAPHY": 4.4,
+            "ENGLISH": 8.9
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_070",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 5.9,
+            "PHYSICS": 7.9,
+            "CHEMISTRY": 7.9,
+            "BIOLOGY": 7.4,
+            "INFORMATICS": 7.1,
+            "LITERATURE": 7.2,
+            "HISTORY": 7.9,
+            "GEOGRAPHY": 5.9,
+            "ENGLISH": 8.4
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_071",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 4.4,
+            "PHYSICS": 4.9,
+            "CHEMISTRY": 5.6,
+            "BIOLOGY": 6.2,
+            "INFORMATICS": 5.6,
+            "LITERATURE": 6.9,
+            "HISTORY": 5.7,
+            "GEOGRAPHY": 5.4,
+            "ENGLISH": 7.3
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_072",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 6.0,
+            "PHYSICS": 7.9,
+            "CHEMISTRY": 7.6,
+            "BIOLOGY": 6.9,
+            "INFORMATICS": 8.2,
+            "LITERATURE": 6.5,
+            "HISTORY": 7.7,
+            "GEOGRAPHY": 8.2,
+            "ENGLISH": 8.3
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_073",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 3.7,
+            "PHYSICS": 5.8,
+            "CHEMISTRY": 6.2,
+            "BIOLOGY": 6.1,
+            "INFORMATICS": 6.2,
+            "LITERATURE": 6.6,
+            "HISTORY": 6.7,
+            "GEOGRAPHY": 5.6,
+            "ENGLISH": 8.2
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_074",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 4.0,
+            "PHYSICS": 6.4,
+            "CHEMISTRY": 7.3,
+            "BIOLOGY": 6.4,
+            "INFORMATICS": 5.7,
+            "LITERATURE": 7.0,
+            "HISTORY": 6.4,
+            "GEOGRAPHY": 5.9,
+            "ENGLISH": 8.0
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_075",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 5.8,
+            "PHYSICS": 7.9,
+            "CHEMISTRY": 8.0,
+            "BIOLOGY": 8.3,
+            "INFORMATICS": 7.7,
+            "LITERATURE": 7.6,
+            "HISTORY": 7.9,
+            "GEOGRAPHY": 7.0,
+            "ENGLISH": 9.2
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_076",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 4.6,
+            "PHYSICS": 7.0,
+            "CHEMISTRY": 6.6,
+            "BIOLOGY": 7.2,
+            "INFORMATICS": 7.5,
+            "LITERATURE": 6.9,
+            "HISTORY": 7.2,
+            "GEOGRAPHY": 4.9,
+            "ENGLISH": 8.1
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_077",
+        "source": "real",
+        "top_code": "AEI",
+        "scores": {
+            "MATH": 5.4,
+            "PHYSICS": 6.9,
+            "CHEMISTRY": 7.6,
+            "BIOLOGY": 6.2,
+            "INFORMATICS": 6.7,
+            "LITERATURE": 6.4,
+            "HISTORY": 6.6,
+            "GEOGRAPHY": 4.5,
+            "ENGLISH": 9.4
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320101",
+            "7320104",
+            "7320108",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_078",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 4.7,
+            "PHYSICS": 6.9,
+            "CHEMISTRY": 7.6,
+            "BIOLOGY": 8.2,
+            "INFORMATICS": 7.7,
+            "LITERATURE": 8.1,
+            "HISTORY": 8.5,
+            "GEOGRAPHY": 6.9,
+            "ENGLISH": 9.4
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_079",
+        "source": "real",
+        "top_code": "EAI",
+        "scores": {
+            "MATH": 7.7,
+            "PHYSICS": 7.4,
+            "CHEMISTRY": 8.7,
+            "BIOLOGY": 7.5,
+            "INFORMATICS": 7.8,
+            "LITERATURE": 7.7,
+            "HISTORY": 7.7,
+            "GEOGRAPHY": 6.2,
+            "ENGLISH": 8.7
+        },
+        "relevant_majors": [
+            "7320108",
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320101",
+            "7340115"
+        ]
+    },
+    {
+        "student_id": "real_080",
+        "source": "real",
+        "top_code": "AEI",
+        "scores": {
+            "MATH": 6.7,
+            "PHYSICS": 7.1,
+            "CHEMISTRY": 7.7,
+            "BIOLOGY": 7.0,
+            "INFORMATICS": 6.6,
+            "LITERATURE": 7.8,
+            "HISTORY": 6.6,
+            "GEOGRAPHY": 5.0,
+            "ENGLISH": 8.7
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320101",
+            "7320104",
+            "7320108",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_081",
+        "source": "real",
+        "top_code": "AEI",
+        "scores": {
+            "MATH": 4.9,
+            "PHYSICS": 7.1,
+            "CHEMISTRY": 8.4,
+            "BIOLOGY": 7.5,
+            "INFORMATICS": 6.8,
+            "LITERATURE": 7.2,
+            "HISTORY": 7.0,
+            "GEOGRAPHY": 6.4,
+            "ENGLISH": 8.7
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320101",
+            "7320104",
+            "7320108",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_082",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 4.4,
+            "PHYSICS": 6.0,
+            "CHEMISTRY": 6.9,
+            "BIOLOGY": 6.7,
+            "INFORMATICS": 7.0,
+            "LITERATURE": 6.5,
+            "HISTORY": 6.7,
+            "GEOGRAPHY": 4.8,
+            "ENGLISH": 8.3
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_083",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 5.3,
+            "PHYSICS": 6.2,
+            "CHEMISTRY": 7.2,
+            "BIOLOGY": 6.3,
+            "INFORMATICS": 7.9,
+            "LITERATURE": 6.6,
+            "HISTORY": 7.0,
+            "GEOGRAPHY": 6.3,
+            "ENGLISH": 9.3
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_084",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 5.4,
+            "PHYSICS": 5.2,
+            "CHEMISTRY": 6.6,
+            "BIOLOGY": 5.9,
+            "INFORMATICS": 6.1,
+            "LITERATURE": 6.6,
+            "HISTORY": 6.1,
+            "GEOGRAPHY": 6.0,
+            "ENGLISH": 9.0
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_085",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 5.1,
+            "PHYSICS": 6.2,
+            "CHEMISTRY": 6.6,
+            "BIOLOGY": 6.3,
+            "INFORMATICS": 6.6,
+            "LITERATURE": 6.6,
+            "HISTORY": 6.3,
+            "GEOGRAPHY": 6.7,
+            "ENGLISH": 8.9
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_086",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 5.6,
+            "PHYSICS": 6.6,
+            "CHEMISTRY": 8.0,
+            "BIOLOGY": 7.6,
+            "INFORMATICS": 7.4,
+            "LITERATURE": 7.2,
+            "HISTORY": 7.9,
+            "GEOGRAPHY": 6.5,
+            "ENGLISH": 9.3
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_087",
+        "source": "real",
+        "top_code": "AEI",
+        "scores": {
+            "MATH": 4.6,
+            "PHYSICS": 6.6,
+            "CHEMISTRY": 8.1,
+            "BIOLOGY": 7.4,
+            "INFORMATICS": 7.4,
+            "LITERATURE": 7.6,
+            "HISTORY": 6.0,
+            "GEOGRAPHY": 5.6,
+            "ENGLISH": 8.9
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320101",
+            "7320104",
+            "7320108",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_088",
+        "source": "real",
+        "top_code": "AEI",
+        "scores": {
+            "MATH": 6.8,
+            "PHYSICS": 7.5,
+            "CHEMISTRY": 7.6,
+            "BIOLOGY": 9.2,
+            "INFORMATICS": 7.5,
+            "LITERATURE": 8.2,
+            "HISTORY": 8.1,
+            "GEOGRAPHY": 5.8,
+            "ENGLISH": 9.4
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320101",
+            "7320104",
+            "7320108",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_089",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 5.0,
+            "PHYSICS": 7.0,
+            "CHEMISTRY": 7.2,
+            "BIOLOGY": 7.5,
+            "INFORMATICS": 7.4,
+            "LITERATURE": 6.9,
+            "HISTORY": 7.4,
+            "GEOGRAPHY": 6.9,
+            "ENGLISH": 8.7
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_090",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 5.1,
+            "PHYSICS": 6.4,
+            "CHEMISTRY": 6.8,
+            "BIOLOGY": 7.8,
+            "INFORMATICS": 7.1,
+            "LITERATURE": 7.5,
+            "HISTORY": 6.8,
+            "GEOGRAPHY": 5.2,
+            "ENGLISH": 8.1
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_091",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 4.6,
+            "PHYSICS": 6.4,
+            "CHEMISTRY": 7.3,
+            "BIOLOGY": 7.3,
+            "INFORMATICS": 6.6,
+            "LITERATURE": 6.8,
+            "HISTORY": 6.4,
+            "GEOGRAPHY": 6.5,
+            "ENGLISH": 8.5
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_092",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 4.8,
+            "PHYSICS": 5.7,
+            "CHEMISTRY": 6.5,
+            "BIOLOGY": 7.8,
+            "INFORMATICS": 7.5,
+            "LITERATURE": 7.4,
+            "HISTORY": 7.4,
+            "GEOGRAPHY": 5.2,
+            "ENGLISH": 8.6
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_093",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 5.5,
+            "PHYSICS": 7.5,
+            "CHEMISTRY": 7.5,
+            "BIOLOGY": 8.6,
+            "INFORMATICS": 7.6,
+            "LITERATURE": 8.2,
+            "HISTORY": 8.0,
+            "GEOGRAPHY": 7.7,
+            "ENGLISH": 8.2
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_094",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 5.0,
+            "PHYSICS": 7.6,
+            "CHEMISTRY": 6.1,
+            "BIOLOGY": 6.8,
+            "INFORMATICS": 7.2,
+            "LITERATURE": 6.8,
+            "HISTORY": 6.5,
+            "GEOGRAPHY": 4.6,
+            "ENGLISH": 7.6
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_095",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 6.3,
+            "PHYSICS": 7.1,
+            "CHEMISTRY": 7.4,
+            "BIOLOGY": 8.2,
+            "INFORMATICS": 7.9,
+            "LITERATURE": 7.9,
+            "HISTORY": 7.6,
+            "GEOGRAPHY": 6.8,
+            "ENGLISH": 8.3
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_096",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 4.4,
+            "PHYSICS": 5.7,
+            "CHEMISTRY": 7.2,
+            "BIOLOGY": 6.1,
+            "INFORMATICS": 6.0,
+            "LITERATURE": 6.9,
+            "HISTORY": 6.2,
+            "GEOGRAPHY": 5.4,
+            "ENGLISH": 8.5
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_097",
+        "source": "real",
+        "top_code": "EIA",
+        "scores": {
+            "MATH": 6.5,
+            "PHYSICS": 6.1,
+            "CHEMISTRY": 7.7,
+            "BIOLOGY": 7.8,
+            "INFORMATICS": 5.7,
+            "LITERATURE": 6.7,
+            "HISTORY": 7.2,
+            "GEOGRAPHY": 5.5,
+            "ENGLISH": 8.8
+        },
+        "relevant_majors": [
+            "7140103",
+            "7310206",
+            "7380101",
+            "7320108",
+            "7340201",
+            "7380107"
+        ]
+    },
+    {
+        "student_id": "real_098",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 4.4,
+            "PHYSICS": 6.4,
+            "CHEMISTRY": 7.0,
+            "BIOLOGY": 5.9,
+            "INFORMATICS": 6.7,
+            "LITERATURE": 6.9,
+            "HISTORY": 6.0,
+            "GEOGRAPHY": 4.2,
+            "ENGLISH": 8.0
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_099",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 6.1,
+            "PHYSICS": 7.7,
+            "CHEMISTRY": 7.7,
+            "BIOLOGY": 8.5,
+            "INFORMATICS": 7.5,
+            "LITERATURE": 8.4,
+            "HISTORY": 8.3,
+            "GEOGRAPHY": 7.7,
+            "ENGLISH": 9.0
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_100",
+        "source": "real",
+        "top_code": "AIS",
+        "scores": {
+            "MATH": 5.7,
+            "PHYSICS": 8.1,
+            "CHEMISTRY": 8.6,
+            "BIOLOGY": 7.8,
+            "INFORMATICS": 7.2,
+            "LITERATURE": 7.3,
+            "HISTORY": 7.7,
+            "GEOGRAPHY": 6.9,
+            "ENGLISH": 8.5
+        },
+        "relevant_majors": [
+            "7220101",
+            "7210201",
+            "7210243",
+            "7220203",
+            "7310608",
+            "7320101"
+        ]
+    },
+    {
+        "student_id": "real_101",
+        "source": "real",
+        "top_code": "AEI",
+        "scores": {
+            "MATH": 4.9,
+            "PHYSICS": 6.6,
+            "CHEMISTRY": 7.9,
+            "BIOLOGY": 7.6,
+            "INFORMATICS": 7.6,
+            "LITERATURE": 6.8,
+            "HISTORY": 7.1,
+            "GEOGRAPHY": 5.2,
+            "ENGLISH": 8.3
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320101",
+            "7320104",
+            "7320108",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_102",
+        "source": "real",
+        "top_code": "AEI",
+        "scores": {
+            "MATH": 4.9,
+            "PHYSICS": 6.8,
+            "CHEMISTRY": 7.2,
+            "BIOLOGY": 7.4,
+            "INFORMATICS": 7.7,
+            "LITERATURE": 7.2,
+            "HISTORY": 7.0,
+            "GEOGRAPHY": 4.2,
+            "ENGLISH": 8.5
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320101",
+            "7320104",
+            "7320108",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_103",
+        "source": "real",
+        "top_code": "AEI",
+        "scores": {
+            "MATH": 5.0,
+            "PHYSICS": 6.8,
+            "CHEMISTRY": 6.3,
+            "BIOLOGY": 6.8,
+            "INFORMATICS": 6.5,
+            "LITERATURE": 6.9,
+            "HISTORY": 6.1,
+            "GEOGRAPHY": 4.5,
+            "ENGLISH": 8.3
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320101",
+            "7320104",
+            "7320108",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_104",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 5.2,
+            "PHYSICS": 6.9,
+            "CHEMISTRY": 6.9,
+            "BIOLOGY": 7.9,
+            "INFORMATICS": 7.7,
+            "LITERATURE": 7.6,
+            "HISTORY": 7.2,
+            "GEOGRAPHY": 7.7,
+            "ENGLISH": 8.8
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_105",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 4.6,
+            "PHYSICS": 5.7,
+            "CHEMISTRY": 6.0,
+            "BIOLOGY": 6.4,
+            "INFORMATICS": 5.7,
+            "LITERATURE": 7.2,
+            "HISTORY": 6.2,
+            "GEOGRAPHY": 5.1,
+            "ENGLISH": 8.5
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_106",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 5.5,
+            "PHYSICS": 6.3,
+            "CHEMISTRY": 7.4,
+            "BIOLOGY": 9.2,
+            "INFORMATICS": 7.7,
+            "LITERATURE": 8.3,
+            "HISTORY": 8.2,
+            "GEOGRAPHY": 7.9,
+            "ENGLISH": 9.3
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_107",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 4.9,
+            "PHYSICS": 6.5,
+            "CHEMISTRY": 6.6,
+            "BIOLOGY": 7.4,
+            "INFORMATICS": 7.2,
+            "LITERATURE": 7.3,
+            "HISTORY": 6.8,
+            "GEOGRAPHY": 5.9,
+            "ENGLISH": 8.1
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_108",
+        "source": "real",
+        "top_code": "EAS",
+        "scores": {
+            "MATH": 6.9,
+            "PHYSICS": 6.7,
+            "CHEMISTRY": 6.9,
+            "BIOLOGY": 6.5,
+            "INFORMATICS": 6.6,
+            "LITERATURE": 7.4,
+            "HISTORY": 7.4,
+            "GEOGRAPHY": 6.0,
+            "ENGLISH": 8.3
+        },
+        "relevant_majors": [
+            "7320108",
+            "7210205",
+            "7210208",
+            "7320104",
+            "7340115",
+            "7340120"
+        ]
+    },
+    {
+        "student_id": "real_109",
+        "source": "real",
+        "top_code": "ASI",
+        "scores": {
+            "MATH": 4.9,
+            "PHYSICS": 6.7,
+            "CHEMISTRY": 6.7,
+            "BIOLOGY": 7.3,
+            "INFORMATICS": 6.5,
+            "LITERATURE": 7.1,
+            "HISTORY": 6.1,
+            "GEOGRAPHY": 6.5,
+            "ENGLISH": 7.5
+        },
+        "relevant_majors": [
+            "7210243",
+            "7220203",
+            "7140217",
+            "7140233",
+            "7220101",
+            "7220201"
+        ]
+    },
+    {
+        "student_id": "real_110",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 5.7,
+            "PHYSICS": 7.2,
+            "CHEMISTRY": 6.9,
+            "BIOLOGY": 7.8,
+            "INFORMATICS": 7.8,
+            "LITERATURE": 7.8,
+            "HISTORY": 7.4,
+            "GEOGRAPHY": 7.1,
+            "ENGLISH": 8.6
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_111",
+        "source": "real",
+        "top_code": "AIE",
+        "scores": {
+            "MATH": 6.2,
+            "PHYSICS": 7.6,
+            "CHEMISTRY": 8.1,
+            "BIOLOGY": 8.3,
+            "INFORMATICS": 7.5,
+            "LITERATURE": 7.1,
+            "HISTORY": 6.7,
+            "GEOGRAPHY": 5.8,
+            "ENGLISH": 8.6
+        },
+        "relevant_majors": [
+            "7320101",
+            "7220101",
+            "7210201",
+            "7310608",
+            "7210205",
+            "7210208"
+        ]
+    },
+    {
+        "student_id": "real_112",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 4.7,
+            "PHYSICS": 6.6,
+            "CHEMISTRY": 7.1,
+            "BIOLOGY": 8.2,
+            "INFORMATICS": 7.3,
+            "LITERATURE": 8.2,
+            "HISTORY": 7.6,
+            "GEOGRAPHY": 7.4,
+            "ENGLISH": 9.0
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_113",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 6.1,
+            "PHYSICS": 8.2,
+            "CHEMISTRY": 8.7,
+            "BIOLOGY": 9.3,
+            "INFORMATICS": 8.6,
+            "LITERATURE": 8.3,
+            "HISTORY": 8.8,
+            "GEOGRAPHY": 8.6,
+            "ENGLISH": 9.3
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_114",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 5.9,
+            "PHYSICS": 6.2,
+            "CHEMISTRY": 6.0,
+            "BIOLOGY": 8.0,
+            "INFORMATICS": 7.1,
+            "LITERATURE": 7.5,
+            "HISTORY": 7.6,
+            "GEOGRAPHY": 7.2,
+            "ENGLISH": 7.9
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_115",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 5.8,
+            "PHYSICS": 5.6,
+            "CHEMISTRY": 5.8,
+            "BIOLOGY": 7.0,
+            "INFORMATICS": 6.6,
+            "LITERATURE": 6.7,
+            "HISTORY": 5.8,
+            "GEOGRAPHY": 6.0,
+            "ENGLISH": 8.6
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_116",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 4.8,
+            "PHYSICS": 5.9,
+            "CHEMISTRY": 6.3,
+            "BIOLOGY": 6.4,
+            "INFORMATICS": 7.0,
+            "LITERATURE": 7.2,
+            "HISTORY": 6.8,
+            "GEOGRAPHY": 6.5,
+            "ENGLISH": 8.0
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_117",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 6.3,
+            "PHYSICS": 6.2,
+            "CHEMISTRY": 6.8,
+            "BIOLOGY": 7.7,
+            "INFORMATICS": 6.7,
+            "LITERATURE": 8.0,
+            "HISTORY": 6.7,
+            "GEOGRAPHY": 6.2,
+            "ENGLISH": 9.3
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_118",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 5.7,
+            "PHYSICS": 6.3,
+            "CHEMISTRY": 6.4,
+            "BIOLOGY": 5.7,
+            "INFORMATICS": 7.2,
+            "LITERATURE": 6.5,
+            "HISTORY": 6.5,
+            "GEOGRAPHY": 6.7,
+            "ENGLISH": 8.1
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_119",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 5.5,
+            "PHYSICS": 5.6,
+            "CHEMISTRY": 6.3,
+            "BIOLOGY": 6.4,
+            "INFORMATICS": 6.0,
+            "LITERATURE": 6.7,
+            "HISTORY": 6.1,
+            "GEOGRAPHY": 5.9,
+            "ENGLISH": 7.7
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_120",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 4.5,
+            "PHYSICS": 6.2,
+            "CHEMISTRY": 6.3,
+            "BIOLOGY": 7.2,
+            "INFORMATICS": 6.3,
+            "LITERATURE": 7.4,
+            "HISTORY": 7.2,
+            "GEOGRAPHY": 6.6,
+            "ENGLISH": 7.8
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_121",
+        "source": "real",
+        "top_code": "EIA",
+        "scores": {
+            "MATH": 8.0,
+            "PHYSICS": 7.1,
+            "CHEMISTRY": 7.6,
+            "BIOLOGY": 8.4,
+            "INFORMATICS": 7.5,
+            "LITERATURE": 7.3,
+            "HISTORY": 7.5,
+            "GEOGRAPHY": 7.8,
+            "ENGLISH": 9.1
+        },
+        "relevant_majors": [
+            "7140103",
+            "7310206",
+            "7380101",
+            "7320108",
+            "7340201",
+            "7380107"
+        ]
+    },
+    {
+        "student_id": "real_122",
+        "source": "real",
+        "top_code": "SAE",
+        "scores": {
+            "MATH": 5.6,
+            "PHYSICS": 6.4,
+            "CHEMISTRY": 6.9,
+            "BIOLOGY": 7.0,
+            "INFORMATICS": 6.6,
+            "LITERATURE": 6.6,
+            "HISTORY": 7.5,
+            "GEOGRAPHY": 7.8,
+            "ENGLISH": 8.3
+        },
+        "relevant_majors": [
+            "7140201",
+            "7140217",
+            "7140233",
+            "7220201",
+            "7210243",
+            "7220203"
+        ]
+    },
+    {
+        "student_id": "real_123",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 5.7,
+            "PHYSICS": 6.5,
+            "CHEMISTRY": 6.6,
+            "BIOLOGY": 7.6,
+            "INFORMATICS": 7.6,
+            "LITERATURE": 7.0,
+            "HISTORY": 7.5,
+            "GEOGRAPHY": 8.0,
+            "ENGLISH": 8.4
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_124",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 3.5,
+            "PHYSICS": 5.4,
+            "CHEMISTRY": 6.2,
+            "BIOLOGY": 6.2,
+            "INFORMATICS": 6.6,
+            "LITERATURE": 6.4,
+            "HISTORY": 6.3,
+            "GEOGRAPHY": 6.2,
+            "ENGLISH": 8.1
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_125",
+        "source": "real",
+        "top_code": "EAS",
+        "scores": {
+            "MATH": 6.5,
+            "PHYSICS": 6.7,
+            "CHEMISTRY": 6.7,
+            "BIOLOGY": 7.2,
+            "INFORMATICS": 6.7,
+            "LITERATURE": 6.6,
+            "HISTORY": 7.1,
+            "GEOGRAPHY": 7.3,
+            "ENGLISH": 8.7
+        },
+        "relevant_majors": [
+            "7320108",
+            "7210205",
+            "7210208",
+            "7320104",
+            "7340115",
+            "7340120"
+        ]
+    },
+    {
+        "student_id": "real_126",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 7.2,
+            "PHYSICS": 7.8,
+            "CHEMISTRY": 8.2,
+            "BIOLOGY": 8.7,
+            "INFORMATICS": 7.6,
+            "LITERATURE": 7.9,
+            "HISTORY": 7.7,
+            "GEOGRAPHY": 8.6,
+            "ENGLISH": 9.7
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_127",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 6.7,
+            "PHYSICS": 6.7,
+            "CHEMISTRY": 7.2,
+            "BIOLOGY": 7.7,
+            "INFORMATICS": 7.5,
+            "LITERATURE": 7.2,
+            "HISTORY": 7.3,
+            "GEOGRAPHY": 8.2,
+            "ENGLISH": 9.1
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_128",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 6.2,
+            "PHYSICS": 8.1,
+            "CHEMISTRY": 7.7,
+            "BIOLOGY": 8.0,
+            "INFORMATICS": 7.4,
+            "LITERATURE": 7.5,
+            "HISTORY": 7.3,
+            "GEOGRAPHY": 7.3,
+            "ENGLISH": 8.3
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_129",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 4.7,
+            "PHYSICS": 5.3,
+            "CHEMISTRY": 6.9,
+            "BIOLOGY": 6.6,
+            "INFORMATICS": 7.5,
+            "LITERATURE": 6.8,
+            "HISTORY": 6.2,
+            "GEOGRAPHY": 7.2,
+            "ENGLISH": 8.1
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_130",
+        "source": "real",
+        "top_code": "SAE",
+        "scores": {
+            "MATH": 6.6,
+            "PHYSICS": 6.5,
+            "CHEMISTRY": 6.7,
+            "BIOLOGY": 7.8,
+            "INFORMATICS": 7.3,
+            "LITERATURE": 7.8,
+            "HISTORY": 8.4,
+            "GEOGRAPHY": 8.1,
+            "ENGLISH": 8.4
+        },
+        "relevant_majors": [
+            "7140201",
+            "7140217",
+            "7140233",
+            "7220201",
+            "7210243",
+            "7220203"
+        ]
+    },
+    {
+        "student_id": "real_131",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 6.3,
+            "PHYSICS": 6.0,
+            "CHEMISTRY": 6.7,
+            "BIOLOGY": 8.1,
+            "INFORMATICS": 7.8,
+            "LITERATURE": 7.0,
+            "HISTORY": 7.1,
+            "GEOGRAPHY": 7.8,
+            "ENGLISH": 9.9
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_132",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 7.1,
+            "PHYSICS": 6.5,
+            "CHEMISTRY": 6.6,
+            "BIOLOGY": 7.0,
+            "INFORMATICS": 7.6,
+            "LITERATURE": 7.7,
+            "HISTORY": 7.1,
+            "GEOGRAPHY": 6.8,
+            "ENGLISH": 9.8
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_133",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 6.3,
+            "PHYSICS": 6.3,
+            "CHEMISTRY": 6.1,
+            "BIOLOGY": 7.7,
+            "INFORMATICS": 6.8,
+            "LITERATURE": 7.9,
+            "HISTORY": 7.5,
+            "GEOGRAPHY": 7.1,
+            "ENGLISH": 8.1
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_134",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 6.5,
+            "PHYSICS": 6.8,
+            "CHEMISTRY": 7.0,
+            "BIOLOGY": 6.5,
+            "INFORMATICS": 6.7,
+            "LITERATURE": 7.2,
+            "HISTORY": 6.8,
+            "GEOGRAPHY": 7.4,
+            "ENGLISH": 8.1
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_135",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 5.4,
+            "PHYSICS": 6.4,
+            "CHEMISTRY": 7.2,
+            "BIOLOGY": 7.1,
+            "INFORMATICS": 6.5,
+            "LITERATURE": 6.8,
+            "HISTORY": 6.9,
+            "GEOGRAPHY": 6.0,
+            "ENGLISH": 7.9
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_136",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 5.4,
+            "PHYSICS": 7.3,
+            "CHEMISTRY": 7.4,
+            "BIOLOGY": 7.3,
+            "INFORMATICS": 7.1,
+            "LITERATURE": 7.6,
+            "HISTORY": 7.6,
+            "GEOGRAPHY": 7.9,
+            "ENGLISH": 8.4
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_137",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 4.6,
+            "PHYSICS": 5.6,
+            "CHEMISTRY": 5.6,
+            "BIOLOGY": 6.6,
+            "INFORMATICS": 6.0,
+            "LITERATURE": 7.7,
+            "HISTORY": 7.1,
+            "GEOGRAPHY": 6.5,
+            "ENGLISH": 8.4
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_138",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 6.0,
+            "PHYSICS": 6.6,
+            "CHEMISTRY": 6.1,
+            "BIOLOGY": 7.9,
+            "INFORMATICS": 6.7,
+            "LITERATURE": 7.9,
+            "HISTORY": 8.0,
+            "GEOGRAPHY": 7.5,
+            "ENGLISH": 8.5
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_139",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 6.7,
+            "PHYSICS": 6.6,
+            "CHEMISTRY": 8.3,
+            "BIOLOGY": 8.2,
+            "INFORMATICS": 7.7,
+            "LITERATURE": 8.1,
+            "HISTORY": 7.8,
+            "GEOGRAPHY": 8.3,
+            "ENGLISH": 9.1
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_140",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 5.3,
+            "PHYSICS": 5.1,
+            "CHEMISTRY": 7.5,
+            "BIOLOGY": 6.7,
+            "INFORMATICS": 7.2,
+            "LITERATURE": 7.4,
+            "HISTORY": 6.3,
+            "GEOGRAPHY": 6.2,
+            "ENGLISH": 7.9
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_141",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 6.8,
+            "PHYSICS": 7.3,
+            "CHEMISTRY": 7.4,
+            "BIOLOGY": 8.4,
+            "INFORMATICS": 7.9,
+            "LITERATURE": 7.9,
+            "HISTORY": 8.0,
+            "GEOGRAPHY": 7.9,
+            "ENGLISH": 8.2
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_142",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 5.3,
+            "PHYSICS": 6.0,
+            "CHEMISTRY": 6.7,
+            "BIOLOGY": 7.2,
+            "INFORMATICS": 6.9,
+            "LITERATURE": 7.2,
+            "HISTORY": 6.8,
+            "GEOGRAPHY": 7.3,
+            "ENGLISH": 8.6
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_143",
+        "source": "real",
+        "top_code": "ISE",
+        "scores": {
+            "MATH": 7.8,
+            "PHYSICS": 8.7,
+            "CHEMISTRY": 9.2,
+            "BIOLOGY": 8.2,
+            "INFORMATICS": 6.1,
+            "LITERATURE": 7.9,
+            "HISTORY": 7.0,
+            "GEOGRAPHY": 8.0,
+            "ENGLISH": 7.6
+        },
+        "relevant_majors": [
+            "7140205",
+            "7140210",
+            "7140211",
+            "7140212",
+            "7310201",
+            "7310206"
+        ]
+    },
+    {
+        "student_id": "real_144",
+        "source": "real",
+        "top_code": "AEI",
+        "scores": {
+            "MATH": 7.4,
+            "PHYSICS": 6.8,
+            "CHEMISTRY": 7.3,
+            "BIOLOGY": 7.7,
+            "INFORMATICS": 7.1,
+            "LITERATURE": 7.9,
+            "HISTORY": 7.0,
+            "GEOGRAPHY": 7.0,
+            "ENGLISH": 9.3
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320101",
+            "7320104",
+            "7320108",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_145",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 5.5,
+            "PHYSICS": 6.7,
+            "CHEMISTRY": 7.6,
+            "BIOLOGY": 6.5,
+            "INFORMATICS": 6.8,
+            "LITERATURE": 7.3,
+            "HISTORY": 7.3,
+            "GEOGRAPHY": 7.5,
+            "ENGLISH": 9.1
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_146",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 5.1,
+            "PHYSICS": 6.0,
+            "CHEMISTRY": 5.3,
+            "BIOLOGY": 7.7,
+            "INFORMATICS": 7.0,
+            "LITERATURE": 7.5,
+            "HISTORY": 7.4,
+            "GEOGRAPHY": 7.3,
+            "ENGLISH": 9.0
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_147",
+        "source": "real",
+        "top_code": "SAE",
+        "scores": {
+            "MATH": 6.9,
+            "PHYSICS": 7.8,
+            "CHEMISTRY": 7.8,
+            "BIOLOGY": 8.0,
+            "INFORMATICS": 7.0,
+            "LITERATURE": 8.2,
+            "HISTORY": 8.5,
+            "GEOGRAPHY": 8.0,
+            "ENGLISH": 8.9
+        },
+        "relevant_majors": [
+            "7140201",
+            "7140217",
+            "7140233",
+            "7220201",
+            "7210243",
+            "7220203"
+        ]
+    },
+    {
+        "student_id": "real_148",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 5.9,
+            "PHYSICS": 6.1,
+            "CHEMISTRY": 6.3,
+            "BIOLOGY": 8.0,
+            "INFORMATICS": 6.8,
+            "LITERATURE": 8.1,
+            "HISTORY": 7.1,
+            "GEOGRAPHY": 6.5,
+            "ENGLISH": 9.5
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_149",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 6.0,
+            "PHYSICS": 5.3,
+            "CHEMISTRY": 6.9,
+            "BIOLOGY": 7.8,
+            "INFORMATICS": 7.1,
+            "LITERATURE": 8.1,
+            "HISTORY": 7.4,
+            "GEOGRAPHY": 8.2,
+            "ENGLISH": 8.3
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_150",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 5.6,
+            "PHYSICS": 5.9,
+            "CHEMISTRY": 7.4,
+            "BIOLOGY": 7.5,
+            "INFORMATICS": 7.4,
+            "LITERATURE": 7.6,
+            "HISTORY": 7.4,
+            "GEOGRAPHY": 7.5,
+            "ENGLISH": 9.1
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_151",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 4.8,
+            "PHYSICS": 6.6,
+            "CHEMISTRY": 7.1,
+            "BIOLOGY": 7.2,
+            "INFORMATICS": 6.9,
+            "LITERATURE": 7.8,
+            "HISTORY": 7.4,
+            "GEOGRAPHY": 8.5,
+            "ENGLISH": 8.6
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_152",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 5.2,
+            "PHYSICS": 5.6,
+            "CHEMISTRY": 5.3,
+            "BIOLOGY": 7.2,
+            "INFORMATICS": 7.1,
+            "LITERATURE": 7.6,
+            "HISTORY": 6.9,
+            "GEOGRAPHY": 7.8,
+            "ENGLISH": 8.4
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_153",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 6.0,
+            "PHYSICS": 6.9,
+            "CHEMISTRY": 6.6,
+            "BIOLOGY": 6.6,
+            "INFORMATICS": 6.6,
+            "LITERATURE": 7.7,
+            "HISTORY": 7.5,
+            "GEOGRAPHY": 5.9,
+            "ENGLISH": 8.8
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_154",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 5.5,
+            "PHYSICS": 6.2,
+            "CHEMISTRY": 7.1,
+            "BIOLOGY": 6.1,
+            "INFORMATICS": 7.0,
+            "LITERATURE": 7.0,
+            "HISTORY": 7.2,
+            "GEOGRAPHY": 7.1,
+            "ENGLISH": 7.5
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_155",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 6.1,
+            "PHYSICS": 6.3,
+            "CHEMISTRY": 5.7,
+            "BIOLOGY": 7.7,
+            "INFORMATICS": 7.1,
+            "LITERATURE": 6.7,
+            "HISTORY": 7.2,
+            "GEOGRAPHY": 5.7,
+            "ENGLISH": 7.8
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_156",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 4.0,
+            "PHYSICS": 5.5,
+            "CHEMISTRY": 6.0,
+            "BIOLOGY": 7.8,
+            "INFORMATICS": 7.6,
+            "LITERATURE": 6.9,
+            "HISTORY": 6.7,
+            "GEOGRAPHY": 8.5,
+            "ENGLISH": 7.8
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_157",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 3.0,
+            "PHYSICS": 5.4,
+            "CHEMISTRY": 4.4,
+            "BIOLOGY": 5.8,
+            "INFORMATICS": 5.9,
+            "LITERATURE": 6.3,
+            "HISTORY": 6.9,
+            "GEOGRAPHY": 5.3,
+            "ENGLISH": 6.9
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_158",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 5.2,
+            "PHYSICS": 6.1,
+            "CHEMISTRY": 6.9,
+            "BIOLOGY": 7.7,
+            "INFORMATICS": 7.1,
+            "LITERATURE": 7.5,
+            "HISTORY": 7.8,
+            "GEOGRAPHY": 7.9,
+            "ENGLISH": 8.5
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_159",
+        "source": "real",
+        "top_code": "ASE",
+        "scores": {
+            "MATH": 5.2,
+            "PHYSICS": 6.3,
+            "CHEMISTRY": 6.8,
+            "BIOLOGY": 7.4,
+            "INFORMATICS": 6.4,
+            "LITERATURE": 7.6,
+            "HISTORY": 7.0,
+            "GEOGRAPHY": 8.9,
+            "ENGLISH": 8.9
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7210243",
+            "7220203",
+            "7140201",
+            "7140217"
+        ]
+    },
+    {
+        "student_id": "real_160",
+        "source": "real",
+        "top_code": "EAI",
+        "scores": {
+            "MATH": 7.3,
+            "PHYSICS": 6.1,
+            "CHEMISTRY": 6.6,
+            "BIOLOGY": 7.0,
+            "INFORMATICS": 7.3,
+            "LITERATURE": 6.7,
+            "HISTORY": 6.5,
+            "GEOGRAPHY": 7.5,
+            "ENGLISH": 8.4
+        },
+        "relevant_majors": [
+            "7320108",
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320101",
+            "7340115"
+        ]
+    },
+    {
+        "student_id": "real_161",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 5.9,
+            "PHYSICS": 5.6,
+            "CHEMISTRY": 5.2,
+            "BIOLOGY": 7.3,
+            "INFORMATICS": 7.4,
+            "LITERATURE": 6.5,
+            "HISTORY": 6.8,
+            "GEOGRAPHY": 7.6,
+            "ENGLISH": 8.9
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_162",
+        "source": "real",
+        "top_code": "AEI",
+        "scores": {
+            "MATH": 6.6,
+            "PHYSICS": 6.0,
+            "CHEMISTRY": 6.3,
+            "BIOLOGY": 7.6,
+            "INFORMATICS": 6.6,
+            "LITERATURE": 6.4,
+            "HISTORY": 5.7,
+            "GEOGRAPHY": 7.2,
+            "ENGLISH": 8.5
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320101",
+            "7320104",
+            "7320108",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_163",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 5.1,
+            "PHYSICS": 5.4,
+            "CHEMISTRY": 5.5,
+            "BIOLOGY": 7.9,
+            "INFORMATICS": 7.5,
+            "LITERATURE": 6.2,
+            "HISTORY": 7.2,
+            "GEOGRAPHY": 7.1,
+            "ENGLISH": 8.4
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_164",
+        "source": "real",
+        "top_code": "EAI",
+        "scores": {
+            "MATH": 7.6,
+            "PHYSICS": 5.2,
+            "CHEMISTRY": 5.2,
+            "BIOLOGY": 7.0,
+            "INFORMATICS": 6.6,
+            "LITERATURE": 6.3,
+            "HISTORY": 6.2,
+            "GEOGRAPHY": 7.2,
+            "ENGLISH": 7.8
+        },
+        "relevant_majors": [
+            "7320108",
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320101",
+            "7340115"
+        ]
+    },
+    {
+        "student_id": "real_165",
+        "source": "real",
+        "top_code": "EIA",
+        "scores": {
+            "MATH": 7.1,
+            "PHYSICS": 7.5,
+            "CHEMISTRY": 8.5,
+            "BIOLOGY": 8.0,
+            "INFORMATICS": 6.9,
+            "LITERATURE": 6.5,
+            "HISTORY": 8.0,
+            "GEOGRAPHY": 7.2,
+            "ENGLISH": 9.2
+        },
+        "relevant_majors": [
+            "7140103",
+            "7310206",
+            "7380101",
+            "7320108",
+            "7340201",
+            "7380107"
+        ]
+    },
+    {
+        "student_id": "real_166",
+        "source": "real",
+        "top_code": "EAS",
+        "scores": {
+            "MATH": 7.2,
+            "PHYSICS": 4.9,
+            "CHEMISTRY": 5.0,
+            "BIOLOGY": 7.3,
+            "INFORMATICS": 7.4,
+            "LITERATURE": 6.2,
+            "HISTORY": 7.1,
+            "GEOGRAPHY": 7.4,
+            "ENGLISH": 8.4
+        },
+        "relevant_majors": [
+            "7320108",
+            "7210205",
+            "7210208",
+            "7320104",
+            "7340115",
+            "7340120"
+        ]
+    },
+    {
+        "student_id": "real_167",
+        "source": "real",
+        "top_code": "AEI",
+        "scores": {
+            "MATH": 6.4,
+            "PHYSICS": 6.4,
+            "CHEMISTRY": 6.1,
+            "BIOLOGY": 7.6,
+            "INFORMATICS": 7.1,
+            "LITERATURE": 6.2,
+            "HISTORY": 5.7,
+            "GEOGRAPHY": 7.5,
+            "ENGLISH": 8.3
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320101",
+            "7320104",
+            "7320108",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_168",
+        "source": "real",
+        "top_code": "EAI",
+        "scores": {
+            "MATH": 8.3,
+            "PHYSICS": 7.8,
+            "CHEMISTRY": 7.6,
+            "BIOLOGY": 8.3,
+            "INFORMATICS": 7.7,
+            "LITERATURE": 8.2,
+            "HISTORY": 7.9,
+            "GEOGRAPHY": 7.5,
+            "ENGLISH": 8.7
+        },
+        "relevant_majors": [
+            "7320108",
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320101",
+            "7340115"
+        ]
+    },
+    {
+        "student_id": "real_169",
+        "source": "real",
+        "top_code": "EAS",
+        "scores": {
+            "MATH": 6.6,
+            "PHYSICS": 6.6,
+            "CHEMISTRY": 7.3,
+            "BIOLOGY": 8.4,
+            "INFORMATICS": 7.3,
+            "LITERATURE": 6.8,
+            "HISTORY": 8.3,
+            "GEOGRAPHY": 7.4,
+            "ENGLISH": 9.0
+        },
+        "relevant_majors": [
+            "7320108",
+            "7210205",
+            "7210208",
+            "7320104",
+            "7340115",
+            "7340120"
+        ]
+    },
+    {
+        "student_id": "real_170",
+        "source": "real",
+        "top_code": "AES",
+        "scores": {
+            "MATH": 6.2,
+            "PHYSICS": 6.0,
+            "CHEMISTRY": 5.6,
+            "BIOLOGY": 7.0,
+            "INFORMATICS": 6.4,
+            "LITERATURE": 6.9,
+            "HISTORY": 6.1,
+            "GEOGRAPHY": 7.2,
+            "ENGLISH": 8.8
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320104",
+            "7320108",
+            "7210243",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_171",
+        "source": "real",
+        "top_code": "EIA",
+        "scores": {
+            "MATH": 7.8,
+            "PHYSICS": 8.7,
+            "CHEMISTRY": 8.6,
+            "BIOLOGY": 8.7,
+            "INFORMATICS": 7.3,
+            "LITERATURE": 7.6,
+            "HISTORY": 7.5,
+            "GEOGRAPHY": 7.8,
+            "ENGLISH": 9.7
+        },
+        "relevant_majors": [
+            "7140103",
+            "7310206",
+            "7380101",
+            "7320108",
+            "7340201",
+            "7380107"
+        ]
+    },
+    {
+        "student_id": "real_172",
+        "source": "real",
+        "top_code": "EIA",
+        "scores": {
+            "MATH": 7.3,
+            "PHYSICS": 6.9,
+            "CHEMISTRY": 7.3,
+            "BIOLOGY": 8.8,
+            "INFORMATICS": 6.8,
+            "LITERATURE": 7.3,
+            "HISTORY": 7.1,
+            "GEOGRAPHY": 8.0,
+            "ENGLISH": 8.6
+        },
+        "relevant_majors": [
+            "7140103",
+            "7310206",
+            "7380101",
+            "7320108",
+            "7340201",
+            "7380107"
+        ]
+    },
+    {
+        "student_id": "real_173",
+        "source": "real",
+        "top_code": "EAS",
+        "scores": {
+            "MATH": 6.0,
+            "PHYSICS": 6.0,
+            "CHEMISTRY": 5.8,
+            "BIOLOGY": 7.0,
+            "INFORMATICS": 6.0,
+            "LITERATURE": 5.9,
+            "HISTORY": 5.9,
+            "GEOGRAPHY": 7.6,
+            "ENGLISH": 8.5
+        },
+        "relevant_majors": [
+            "7320108",
+            "7210205",
+            "7210208",
+            "7320104",
+            "7340115",
+            "7340120"
+        ]
+    },
+    {
+        "student_id": "real_174",
+        "source": "real",
+        "top_code": "AEI",
+        "scores": {
+            "MATH": 6.7,
+            "PHYSICS": 7.4,
+            "CHEMISTRY": 7.0,
+            "BIOLOGY": 8.2,
+            "INFORMATICS": 7.0,
+            "LITERATURE": 6.5,
+            "HISTORY": 6.1,
+            "GEOGRAPHY": 7.3,
+            "ENGLISH": 8.5
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320101",
+            "7320104",
+            "7320108",
+            "7210404"
+        ]
+    },
+    {
+        "student_id": "real_175",
+        "source": "real",
+        "top_code": "AEI",
+        "scores": {
+            "MATH": 5.6,
+            "PHYSICS": 6.7,
+            "CHEMISTRY": 5.8,
+            "BIOLOGY": 7.1,
+            "INFORMATICS": 6.1,
+            "LITERATURE": 5.9,
+            "HISTORY": 5.3,
+            "GEOGRAPHY": 7.2,
+            "ENGLISH": 8.4
+        },
+        "relevant_majors": [
+            "7210205",
+            "7210208",
+            "7320101",
+            "7320104",
+            "7320108",
+            "7210404"
+        ]
+    }
+]

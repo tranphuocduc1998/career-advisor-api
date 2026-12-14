@@ -3,25 +3,64 @@
     "student_id": "student_001",
     "top_code": "RIA",
     "scores": {
-      "MATH": 8.5,
-      "PHYSICS": 8.2,
-      "CHEMISTRY": 8.3,
-      "ENGLISH": 8.9,
-      "LITERATURE": 7.8,
-      "BIOLOGY": 8.7
+      "MATH": 9.1,
+      "PHYSICS": 8.6,
+      "CHEMISTRY": 8.6,
+      "ENGLISH": 9.4,
+      "LITERATURE": 8.7,
+      "BIOLOGY": 8.2,
+      "INFORMATICS": 9.4
     },
     "relevant_majors": [
+      "7520116",
+      "7480106",
       "7520114",
+      "7520122",
+      "7510406",
+      "7520130",
+      "7580210",
+      "7520215",
+      "7520120",
       "7510301",
+      "7510401",
       "7440112",
+      "7510302",
+      "7580202",
+      "7510701",
+      "7720202",
       "7850101",
+      "7620110",
+      "7720501",
       "7510102",
+      "7520401",
+      "7620112",
+      "7510105",
+      "7510203",
+      "7520118",
+      "7480202",
+      "7720203",
+      "7520212",
+      "7520320",
+      "7620109",
+      "7420204",
+      "7520301",
+      "7510201",
       "7520216",
+      "7580205",
+      "7510202",
+      "7720601",
+      "7640101",
+      "7520207",
       "7520201",
+      "7720502",
+      "7520115",
+      "7620105",
       "7480103",
       "7580201",
+      "7440122",
       "7540101",
       "7520103",
+      "7620301",
       "7420201"
     ]
   },
@@ -29,24 +68,63 @@
     "student_id": "student_002",
     "top_code": "RIS",
     "scores": {
-      "MATH": 9.2,
-      "PHYSICS": 9.3,
-      "CHEMISTRY": 8.5,
-      "ENGLISH": 6.7,
-      "LITERATURE": 6.9
+      "MATH": 9.9,
+      "PHYSICS": 9.5,
+      "CHEMISTRY": 8.6,
+      "ENGLISH": 6.6,
+      "LITERATURE": 6.9,
+      "INFORMATICS": 8.4
     },
     "relevant_majors": [
+      "7520116",
+      "7480106",
       "7520114",
+      "7520122",
+      "7510406",
+      "7520130",
+      "7580210",
+      "7520215",
+      "7520120",
       "7510301",
+      "7510401",
       "7440112",
+      "7510302",
+      "7580202",
+      "7510701",
+      "7720202",
       "7850101",
+      "7620110",
+      "7720501",
       "7510102",
+      "7520401",
+      "7620112",
+      "7510105",
+      "7510203",
+      "7520118",
+      "7480202",
+      "7720203",
+      "7520212",
+      "7520320",
+      "7620109",
+      "7420204",
+      "7520301",
+      "7510201",
       "7520216",
+      "7580205",
+      "7510202",
+      "7720601",
+      "7640101",
+      "7520207",
       "7520201",
+      "7720502",
+      "7520115",
+      "7620105",
       "7480103",
       "7580201",
+      "7440122",
       "7540101",
       "7520103",
+      "7620301",
       "7420201"
     ]
   },
@@ -54,23 +132,65 @@
     "student_id": "student_003",
     "top_code": "RIC",
     "scores": {
-      "MATH": 7.8,
-      "LITERATURE": 9.0,
-      "ENGLISH": 9.3,
-      "HISTORY": 7.6,
-      "GEOGRAPHY": 7.5
+      "MATH": 9.3,
+      "INFORMATICS": 10.0,
+      "PHYSICS": 8.5,
+      "ENGLISH": 8.8,
+      "CHEMISTRY": 7.3,
+      "LITERATURE": 6.9
     },
     "relevant_majors": [
+      "7520116",
+      "7480106",
       "7520114",
+      "7520122",
+      "7510406",
       "7549001",
+      "7520130",
+      "7580210",
+      "7520215",
+      "7520120",
       "7510301",
+      "7510401",
+      "7440112",
+      "7510302",
+      "7580202",
+      "7510701",
+      "7720202",
       "7850101",
+      "7620110",
+      "7720501",
       "7510102",
+      "7520401",
+      "7620112",
+      "7510105",
+      "7510203",
+      "7520118",
+      "7480202",
+      "7720203",
+      "7520212",
+      "7520320",
+      "7620109",
+      "7720602",
+      "7420204",
+      "7520301",
+      "7510201",
       "7520216",
+      "7580205",
+      "7510202",
+      "7720601",
+      "7640101",
+      "7520207",
       "7520201",
+      "7720502",
+      "7520115",
+      "7620105",
       "7480103",
       "7580201",
+      "7440122",
       "7540101",
+      "7520103",
+      "7620301",
       "7420201"
     ]
   },
@@ -78,23 +198,63 @@
     "student_id": "student_004",
     "top_code": "RIE",
     "scores": {
-      "MATH": 7.7,
-      "BIOLOGY": 9.2,
-      "CHEMISTRY": 8.9,
-      "LITERATURE": 7.0,
-      "ENGLISH": 7.6
+      "MATH": 8.8,
+      "CHEMISTRY": 8.8,
+      "BIOLOGY": 9.0,
+      "ENGLISH": 7.6,
+      "LITERATURE": 7.5,
+      "PHYSICS": 7.8
     },
     "relevant_majors": [
+      "7520116",
+      "7480106",
       "7520114",
+      "7520122",
+      "7510406",
+      "7520130",
+      "7580210",
+      "7520215",
+      "7520120",
       "7510301",
+      "7510401",
       "7440112",
+      "7510302",
+      "7580202",
+      "7510701",
+      "7720202",
       "7850101",
+      "7620110",
+      "7720501",
       "7510102",
+      "7520401",
+      "7620112",
+      "7510105",
+      "7510203",
+      "7520118",
+      "7480202",
+      "7720203",
+      "7520212",
+      "7520320",
+      "7620109",
+      "7420204",
+      "7520301",
+      "7510201",
       "7520216",
+      "7580205",
+      "7510202",
+      "7720601",
+      "7640101",
+      "7520207",
       "7520201",
+      "7720502",
+      "7520115",
+      "7620105",
       "7480103",
       "7580201",
+      "7440122",
       "7540101",
+      "7520103",
+      "7620301",
       "7420201"
     ]
   },
@@ -102,21 +262,46 @@
     "student_id": "student_005",
     "top_code": "IRA",
     "scores": {
-      "MATH": 6.6,
-      "PHYSICS": 6.6,
-      "CHEMISTRY": 6.3,
-      "ENGLISH": 7.4,
-      "LITERATURE": 6.5
+      "LITERATURE": 9.6,
+      "HISTORY": 9.3,
+      "GEOGRAPHY": 8.5,
+      "ENGLISH": 7.8,
+      "MATH": 6.9,
+      "ECONOMICS_LAW": 8.9
     },
     "relevant_majors": [
+      "7480106",
+      "7520114",
+      "7510406",
+      "7580210",
+      "7520120",
       "7510301",
-      "7440112",
+      "7510302",
       "7850101",
       "7510102",
+      "7310501",
+      "7620112",
+      "7510203",
+      "7520118",
+      "7480202",
+      "7520212",
+      "7520320",
+      "7620109",
+      "7420204",
+      "7510201",
+      "7520216",
+      "7580205",
+      "7510202",
+      "7720601",
+      "7640101",
+      "7520207",
       "7520201",
+      "7520115",
       "7480103",
       "7580201",
       "7540101",
+      "7520103",
+      "7620301",
       "7420201"
     ]
   },
@@ -124,53 +309,75 @@
     "student_id": "student_006",
     "top_code": "IAS",
     "scores": {
-      "MATH": 5.6,
-      "PHYSICS": 5.6,
-      "CHEMISTRY": 5.9,
-      "ENGLISH": 6.0,
-      "LITERATURE": 6.1,
-      "BIOLOGY": 6.1
+      "MATH": 7.8,
+      "LITERATURE": 8.8,
+      "ENGLISH": 9.1,
+      "HISTORY": 7.5,
+      "GEOGRAPHY": 6.7,
+      "INFORMATICS": 7.9
     },
     "relevant_majors": [
-      "7310301"
+      "7320105",
+      "7320101",
+      "7310301",
+      "7310608",
+      "7229040",
+      "7220101"
     ]
   },
   {
     "student_id": "student_007",
     "top_code": "IAE",
     "scores": {
-      "LITERATURE": 8.8,
-      "HISTORY": 9.0,
-      "GEOGRAPHY": 8.4,
-      "ENGLISH": 8.4,
-      "MATH": 6.9
+      "MATH": 9.2,
+      "ENGLISH": 9.1,
+      "CHEMISTRY": 7.7,
+      "HISTORY": 8.2,
+      "LITERATURE": 6.8,
+      "GEOGRAPHY": 7.8
     },
-    "relevant_majors": []
+    "relevant_majors": [
+      "7320105",
+      "7320101",
+      "7310608",
+      "7220101"
+    ]
   },
   {
     "student_id": "student_008",
     "top_code": "IAC",
     "scores": {
-      "MATH": 9.0,
-      "INFORMATICS": 9.8,
-      "PHYSICS": 8.1,
-      "ENGLISH": 8.7,
-      "CHEMISTRY": 7.3
+      "LITERATURE": 9.2,
+      "ECONOMICS_LAW": 9.1,
+      "HISTORY": 8.4,
+      "MATH": 7.1,
+      "ENGLISH": 7.9,
+      "GEOGRAPHY": 7.4
     },
-    "relevant_majors": []
+    "relevant_majors": [
+      "7320105",
+      "7229010",
+      "7320101",
+      "7310608",
+      "7220101"
+    ]
   },
   {
     "student_id": "student_009",
     "top_code": "ARI",
     "scores": {
-      "MATH": 8.8,
-      "PHYSICS": 8.4,
-      "CHEMISTRY": 8.5,
-      "ENGLISH": 8.7,
-      "LITERATURE": 7.9,
-      "BIOLOGY": 8.2
+      "MATH": 8.7,
+      "PHYSICS": 9.1,
+      "INDUSTRIAL_TECHNOLOGY": 9.4,
+      "INFORMATICS": 8.2,
+      "ENGLISH": 7.1,
+      "CHEMISTRY": 7.8
     },
     "relevant_majors": [
+      "7580108",
+      "7210302",
+      "7210404",
+      "7210408",
       "7210403"
     ]
   },
@@ -178,52 +385,73 @@
     "student_id": "student_010",
     "top_code": "AIE",
     "scores": {
-      "MATH": 10.0,
-      "PHYSICS": 8.6,
-      "CHEMISTRY": 8.8,
-      "ENGLISH": 6.6,
-      "LITERATURE": 6.7
+      "MATH": 7.9,
+      "BIOLOGY": 8.4,
+      "AGRICULTURAL_TECHNOLOGY": 8.8,
+      "CHEMISTRY": 8.2,
+      "ENGLISH": 6.7,
+      "LITERATURE": 7.1
     },
-    "relevant_majors": []
+    "relevant_majors": [
+      "7320105",
+      "7310608",
+      "7220101",
+      "7229030"
+    ]
   },
   {
     "student_id": "student_011",
     "top_code": "AIS",
     "scores": {
-      "MATH": 8.1,
-      "LITERATURE": 8.3,
-      "ENGLISH": 9.2,
-      "HISTORY": 7.8,
-      "GEOGRAPHY": 7.7
+      "MATH": 7.9,
+      "PHYSICS": 7.6,
+      "CHEMISTRY": 7.7,
+      "ENGLISH": 7.6,
+      "LITERATURE": 7.5,
+      "INFORMATICS": 7.9
     },
-    "relevant_majors": []
+    "relevant_majors": [
+      "7320105",
+      "7320101",
+      "7220203",
+      "7310608",
+      "7220101"
+    ]
   },
   {
     "student_id": "student_012",
     "top_code": "AIC",
     "scores": {
-      "MATH": 7.6,
-      "BIOLOGY": 8.8,
-      "CHEMISTRY": 8.9,
-      "LITERATURE": 7.3,
-      "ENGLISH": 7.5
+      "MATH": 6.4,
+      "PHYSICS": 6.3,
+      "CHEMISTRY": 6.4,
+      "ENGLISH": 6.6,
+      "LITERATURE": 7.1,
+      "BIOLOGY": 6.1
     },
-    "relevant_majors": []
+    "relevant_majors": [
+      "7320105",
+      "7310608",
+      "7220101"
+    ]
   },
   {
     "student_id": "student_013",
     "top_code": "SIA",
     "scores": {
-      "MATH": 6.5,
-      "PHYSICS": 6.8,
-      "CHEMISTRY": 6.3,
-      "ENGLISH": 7.9,
-      "LITERATURE": 7.3
+      "MATH": 5.1,
+      "PHYSICS": 6.1,
+      "CHEMISTRY": 5.2,
+      "ENGLISH": 6.3,
+      "LITERATURE": 5.9,
+      "BIOLOGY": 5.5
     },
     "relevant_majors": [
-      "7720201",
       "7220204",
+      "7220209",
       "7310614",
+      "7310612",
+      "7310401",
       "7310613",
       "7310301",
       "7220201"
@@ -233,17 +461,40 @@
     "student_id": "student_014",
     "top_code": "SIE",
     "scores": {
-      "MATH": 5.8,
-      "PHYSICS": 5.5,
-      "CHEMISTRY": 5.2,
-      "ENGLISH": 6.7,
-      "LITERATURE": 5.6,
-      "BIOLOGY": 6.5
+      "MATH": 9.9,
+      "PHYSICS": 9.2,
+      "CHEMISTRY": 9.0,
+      "ENGLISH": 6.0,
+      "LITERATURE": 6.0,
+      "BIOLOGY": 6.3
     },
     "relevant_majors": [
+      "7140247",
+      "7140205",
+      "7720201",
+      "7220204",
+      "7220209",
       "7310614",
+      "7310612",
+      "7310630",
+      "7140213",
+      "7310401",
+      "7720401",
+      "7720110",
       "7310613",
-      "7310301"
+      "7140209",
+      "7140231",
+      "7310301",
+      "7140202",
+      "7720101",
+      "7310403",
+      "7140212",
+      "7140211",
+      "7140210",
+      "7310201",
+      "7720701",
+      "7720603",
+      "7720115"
     ]
   },
   {
@@ -251,43 +502,58 @@
     "top_code": "SAE",
     "scores": {
       "LITERATURE": 8.5,
-      "HISTORY": 9.3,
-      "GEOGRAPHY": 8.9,
-      "ENGLISH": 8.4,
-      "MATH": 6.6
+      "ENGLISH": 9.4,
+      "HISTORY": 9.2,
+      "GEOGRAPHY": 8.7,
+      "MATH": 5.9,
+      "BIOLOGY": 4.9
     },
     "relevant_majors": [
+      "7220203",
       "7140217",
-      "7220201"
+      "7220201",
+      "7140233"
     ]
   },
   {
     "student_id": "student_016",
     "top_code": "SAI",
     "scores": {
-      "MATH": 9.4,
-      "INFORMATICS": 9.3,
-      "PHYSICS": 8.0,
-      "ENGLISH": 8.8,
-      "CHEMISTRY": 6.9
+      "MATH": 9.5,
+      "PHYSICS": 9.0,
+      "CHEMISTRY": 8.4,
+      "ENGLISH": 9.0,
+      "LITERATURE": 8.0,
+      "BIOLOGY": 8.3,
+      "INFORMATICS": 8.9
     },
     "relevant_majors": [
+      "7220204",
+      "7220209",
       "7310614",
+      "7310612",
+      "7310630",
+      "7140213",
       "7310613",
+      "7140231",
       "7140202",
-      "7220201"
+      "7220203",
+      "7140217",
+      "7220201",
+      "7310403",
+      "7140233"
     ]
   },
   {
     "student_id": "student_017",
     "top_code": "EIS",
     "scores": {
-      "MATH": 9.0,
-      "PHYSICS": 8.8,
-      "CHEMISTRY": 8.0,
-      "ENGLISH": 8.8,
-      "LITERATURE": 8.3,
-      "BIOLOGY": 8.1
+      "MATH": 9.1,
+      "PHYSICS": 9.1,
+      "CHEMISTRY": 8.3,
+      "ENGLISH": 6.8,
+      "LITERATURE": 6.7,
+      "INFORMATICS": 8.7
     },
     "relevant_majors": [
       "7140103",
@@ -299,11 +565,12 @@
     "student_id": "student_018",
     "top_code": "ESA",
     "scores": {
-      "MATH": 9.2,
-      "PHYSICS": 8.6,
-      "CHEMISTRY": 8.2,
-      "ENGLISH": 6.6,
-      "LITERATURE": 6.1
+      "MATH": 9.4,
+      "INFORMATICS": 9.8,
+      "PHYSICS": 8.5,
+      "ENGLISH": 9.3,
+      "CHEMISTRY": 6.6,
+      "LITERATURE": 6.9
     },
     "relevant_majors": [
       "7320108"
@@ -313,47 +580,68 @@
     "student_id": "student_019",
     "top_code": "EAS",
     "scores": {
-      "MATH": 8.3,
-      "LITERATURE": 8.4,
-      "ENGLISH": 9.8,
-      "HISTORY": 8.1,
-      "GEOGRAPHY": 8.0
+      "MATH": 9.3,
+      "CHEMISTRY": 9.6,
+      "BIOLOGY": 9.3,
+      "ENGLISH": 7.7,
+      "LITERATURE": 7.2,
+      "PHYSICS": 7.2
     },
     "relevant_majors": [
       "7320108",
-      "7320104"
+      "7210235",
+      "7320104",
+      "7229030"
     ]
   },
   {
     "student_id": "student_020",
     "top_code": "EAI",
     "scores": {
-      "MATH": 8.2,
-      "BIOLOGY": 9.3,
-      "CHEMISTRY": 8.5,
-      "LITERATURE": 7.2,
-      "ENGLISH": 7.5
+      "LITERATURE": 9.5,
+      "HISTORY": 8.6,
+      "GEOGRAPHY": 9.2,
+      "ENGLISH": 7.2,
+      "MATH": 6.3,
+      "ECONOMICS_LAW": 8.7
     },
     "relevant_majors": [
       "7320108",
-      "7320104"
+      "7210235",
+      "7320104",
+      "7320106",
+      "7229030"
     ]
   },
   {
     "student_id": "student_021",
     "top_code": "CIS",
     "scores": {
-      "MATH": 7.0,
-      "PHYSICS": 6.9,
-      "CHEMISTRY": 7.0,
-      "ENGLISH": 7.8,
-      "LITERATURE": 6.6
+      "MATH": 8.3,
+      "LITERATURE": 8.5,
+      "ENGLISH": 9.1,
+      "HISTORY": 7.6,
+      "GEOGRAPHY": 6.7,
+      "INFORMATICS": 7.8
     },
     "relevant_majors": [
+      "7310106",
+      "7480101",
+      "7340405",
       "7310205",
+      "7480104",
+      "7460108",
+      "7229010",
+      "7480208",
       "7480201",
+      "7480107",
       "7850103",
+      "7340401",
       "7340101",
+      "7310101",
+      "7310109",
+      "7310108",
+      "7310107",
       "7340302"
     ]
   },
@@ -361,64 +649,94 @@
     "student_id": "student_022",
     "top_code": "CIA",
     "scores": {
-      "MATH": 6.5,
-      "PHYSICS": 6.3,
-      "CHEMISTRY": 5.7,
-      "ENGLISH": 6.4,
-      "LITERATURE": 5.6,
-      "BIOLOGY": 5.7
+      "MATH": 8.6,
+      "ENGLISH": 9.2,
+      "CHEMISTRY": 8.5,
+      "HISTORY": 8.3,
+      "LITERATURE": 7.5,
+      "GEOGRAPHY": 8.3
     },
     "relevant_majors": [
+      "7310106",
+      "7480101",
+      "7340405",
+      "7310205",
+      "7480104",
+      "7460108",
+      "7229010",
+      "7480208",
       "7480201",
+      "7480107",
       "7850103",
-      "7340101"
+      "7340401",
+      "7340101",
+      "7310101",
+      "7310109",
+      "7310108",
+      "7310107",
+      "7620115",
+      "7340302"
     ]
   },
   {
     "student_id": "student_023",
     "top_code": "CRS",
     "scores": {
-      "LITERATURE": 9.2,
-      "HISTORY": 9.1,
-      "GEOGRAPHY": 8.2,
-      "ENGLISH": 8.5,
-      "MATH": 7.2
+      "LITERATURE": 8.4,
+      "ECONOMICS_LAW": 9.6,
+      "HISTORY": 8.3,
+      "MATH": 7.1,
+      "ENGLISH": 8.2,
+      "GEOGRAPHY": 8.2
     },
     "relevant_majors": [
       "7549001",
-      "7510205"
+      "7510205",
+      "7480102",
+      "7210303",
+      "7580101"
     ]
   },
   {
     "student_id": "student_024",
     "top_code": "CRI",
     "scores": {
-      "MATH": 8.7,
-      "INFORMATICS": 9.0,
-      "PHYSICS": 8.2,
-      "ENGLISH": 8.2,
-      "CHEMISTRY": 6.6
+      "MATH": 8.8,
+      "PHYSICS": 8.8,
+      "INDUSTRIAL_TECHNOLOGY": 9.5,
+      "INFORMATICS": 7.9,
+      "ENGLISH": 6.9,
+      "CHEMISTRY": 7.9
     },
     "relevant_majors": [
+      "7480101",
       "7549001",
       "7510205",
+      "7480208",
       "7480201",
+      "7480102",
       "7850103",
-      "7580101"
+      "7210303",
+      "7580101",
+      "7720602"
     ]
   },
   {
     "student_id": "student_025",
     "top_code": "RAS",
     "scores": {
-      "MATH": 9.0,
-      "PHYSICS": 8.4,
+      "MATH": 7.6,
+      "BIOLOGY": 8.3,
+      "AGRICULTURAL_TECHNOLOGY": 9.1,
       "CHEMISTRY": 8.2,
-      "ENGLISH": 8.8,
-      "LITERATURE": 7.8,
-      "BIOLOGY": 8.9
+      "ENGLISH": 6.6,
+      "LITERATURE": 6.9
     },
     "relevant_majors": [
+      "7580108",
+      "7210302",
+      "7210404",
+      "7210408",
       "7210403"
     ]
   },
@@ -426,48 +744,64 @@
     "student_id": "student_026",
     "top_code": "ISC",
     "scores": {
-      "MATH": 9.4,
-      "PHYSICS": 8.5,
-      "CHEMISTRY": 8.2,
-      "ENGLISH": 7.1,
-      "LITERATURE": 6.9
+      "MATH": 7.4,
+      "PHYSICS": 7.8,
+      "CHEMISTRY": 7.1,
+      "ENGLISH": 8.2,
+      "LITERATURE": 6.8,
+      "INFORMATICS": 7.6
     },
     "relevant_majors": [
       "7720201",
       "7220204",
+      "7220209",
       "7310614",
+      "7310612",
+      "7310630",
+      "7310401",
+      "7720401",
+      "7720110",
       "7310613",
-      "7140209",
       "7310301",
-      "7140202",
+      "7720101",
       "7310403",
-      "7140101"
+      "7620115",
+      "7140210",
+      "7310201",
+      "7720701",
+      "7720603",
+      "7720115"
     ]
   },
   {
     "student_id": "student_027",
     "top_code": "AES",
     "scores": {
-      "MATH": 8.3,
-      "LITERATURE": 8.2,
-      "ENGLISH": 9.6,
-      "HISTORY": 7.6,
-      "GEOGRAPHY": 7.7
+      "MATH": 6.6,
+      "PHYSICS": 6.3,
+      "CHEMISTRY": 6.0,
+      "ENGLISH": 6.9,
+      "LITERATURE": 6.8,
+      "BIOLOGY": 5.8
     },
     "relevant_majors": [
       "7320108",
-      "7320104"
+      "7210235",
+      "7320104",
+      "7320106",
+      "7229030"
     ]
   },
   {
     "student_id": "student_028",
     "top_code": "SEC",
     "scores": {
-      "MATH": 8.4,
-      "BIOLOGY": 9.5,
-      "CHEMISTRY": 8.5,
-      "LITERATURE": 7.4,
-      "ENGLISH": 7.6
+      "MATH": 5.7,
+      "PHYSICS": 5.4,
+      "CHEMISTRY": 5.1,
+      "ENGLISH": 5.6,
+      "LITERATURE": 6.2,
+      "BIOLOGY": 5.1
     },
     "relevant_majors": [
       "7760101"
@@ -475,208 +809,893 @@
   },
   {
     "student_id": "student_029",
-    "top_code": "REI",
+    "top_code": "SCI",
     "scores": {
-      "MATH": 6.7,
-      "PHYSICS": 7.3,
-      "CHEMISTRY": 6.1,
-      "ENGLISH": 7.6,
-      "LITERATURE": 6.8
+      "MATH": 9.9,
+      "PHYSICS": 9.3,
+      "CHEMISTRY": 8.9,
+      "ENGLISH": 6.2,
+      "LITERATURE": 5.8,
+      "BIOLOGY": 6.0
     },
-    "relevant_majors": []
+    "relevant_majors": [
+      "7720301",
+      "7760103",
+      "7720401",
+      "7720110",
+      "7140209",
+      "7760101"
+    ]
   },
   {
     "student_id": "student_030",
-    "top_code": "ACS",
+    "top_code": "ESI",
     "scores": {
-      "MATH": 6.1,
-      "PHYSICS": 5.9,
-      "CHEMISTRY": 5.3,
-      "ENGLISH": 6.1,
-      "LITERATURE": 6.5,
-      "BIOLOGY": 5.8
-    },
-    "relevant_majors": [
-      "7220210"
-    ]
-  },
-  {
-    "student_id": "student_031",
-    "top_code": "ISR",
-    "scores": {
-      "LITERATURE": 9.1,
-      "HISTORY": 8.6,
-      "GEOGRAPHY": 8.8,
-      "ENGLISH": 8.5,
-      "MATH": 6.7
-    },
-    "relevant_majors": [
-      "7140218",
-      "7220204",
-      "7310614",
-      "7310401",
-      "7310613",
-      "7310301",
-      "7310403",
-      "7140101"
-    ]
-  },
-  {
-    "student_id": "student_032",
-    "top_code": "RCA",
-    "scores": {
-      "MATH": 9.3,
-      "INFORMATICS": 9.3,
-      "PHYSICS": 7.6,
-      "ENGLISH": 9.0,
-      "CHEMISTRY": 6.9
-    },
-    "relevant_majors": [
-      "7549001",
-      "7510205",
-      "7580101"
-    ]
-  },
-  {
-    "student_id": "student_033",
-    "top_code": "CRI",
-    "scores": {
-      "MATH": 8.6,
-      "PHYSICS": 8.8,
-      "CHEMISTRY": 7.9,
-      "ENGLISH": 9.5,
-      "LITERATURE": 7.7,
-      "BIOLOGY": 8.0
-    },
-    "relevant_majors": [
-      "7549001",
-      "7510205",
-      "7480201",
-      "7850103",
-      "7580101"
-    ]
-  },
-  {
-    "student_id": "student_034",
-    "top_code": "ISC",
-    "scores": {
-      "MATH": 9.1,
-      "PHYSICS": 8.5,
-      "CHEMISTRY": 8.7,
-      "ENGLISH": 7.1,
-      "LITERATURE": 6.2
-    },
-    "relevant_majors": [
-      "7720201",
-      "7220204",
-      "7310614",
-      "7310613",
-      "7140209",
-      "7310301",
-      "7140202",
-      "7310403"
-    ]
-  },
-  {
-    "student_id": "student_035",
-    "top_code": "RSI",
-    "scores": {
-      "MATH": 7.9,
-      "LITERATURE": 8.3,
-      "ENGLISH": 9.2,
-      "HISTORY": 7.8,
-      "GEOGRAPHY": 7.6
+      "LITERATURE": 8.8,
+      "ENGLISH": 9.9,
+      "HISTORY": 9.0,
+      "GEOGRAPHY": 8.2,
+      "MATH": 5.7,
+      "BIOLOGY": 5.4
     },
     "relevant_majors": []
   },
   {
-    "student_id": "student_036",
-    "top_code": "ARE",
+    "student_id": "student_031",
+    "top_code": "ARC",
     "scores": {
-      "MATH": 7.9,
-      "BIOLOGY": 8.6,
-      "CHEMISTRY": 8.3,
-      "LITERATURE": 7.0,
-      "ENGLISH": 7.8
+      "MATH": 9.4,
+      "PHYSICS": 8.6,
+      "CHEMISTRY": 8.9,
+      "ENGLISH": 9.3,
+      "LITERATURE": 8.8,
+      "BIOLOGY": 8.8,
+      "INFORMATICS": 8.5
     },
     "relevant_majors": [
-      "7320104",
+      "7580108",
+      "7210302",
+      "7210404",
+      "7210408",
       "7210403"
     ]
   },
   {
-    "student_id": "student_037",
-    "top_code": "CAI",
+    "student_id": "student_032",
+    "top_code": "AIR",
     "scores": {
-      "MATH": 7.4,
-      "PHYSICS": 7.0,
-      "CHEMISTRY": 6.1,
-      "ENGLISH": 7.5,
-      "LITERATURE": 7.4
+      "MATH": 9.5,
+      "PHYSICS": 9.1,
+      "CHEMISTRY": 9.2,
+      "ENGLISH": 7.4,
+      "LITERATURE": 6.1,
+      "INFORMATICS": 8.0
     },
     "relevant_majors": [
-      "7220210"
+      "7580108",
+      "7320105",
+      "7320101",
+      "7210408",
+      "7310608",
+      "7210403",
+      "7220101"
     ]
   },
   {
-    "student_id": "student_038",
+    "student_id": "student_033",
     "top_code": "ICR",
     "scores": {
-      "MATH": 6.2,
-      "PHYSICS": 5.6,
-      "CHEMISTRY": 5.2,
-      "ENGLISH": 6.6,
-      "LITERATURE": 5.6,
-      "BIOLOGY": 6.2
+      "MATH": 9.3,
+      "INFORMATICS": 10.0,
+      "PHYSICS": 8.0,
+      "ENGLISH": 8.5,
+      "CHEMISTRY": 6.7,
+      "LITERATURE": 6.1
     },
     "relevant_majors": [
+      "7310106",
+      "7480101",
+      "7340405",
+      "7310205",
+      "7520120",
+      "7480104",
+      "7440112",
+      "7460108",
+      "7480208",
+      "7720202",
       "7480201",
       "7850101",
+      "7480107",
+      "7620110",
       "7850103",
+      "7340401",
+      "7620112",
       "7340101",
+      "7310101",
+      "7480202",
+      "7720203",
+      "7520320",
+      "7620109",
+      "7420204",
+      "7310109",
+      "7310108",
+      "7310107",
+      "7720601",
+      "7620115",
       "7480103",
+      "7440122",
       "7540101",
+      "7340302",
+      "7620301",
       "7420201"
     ]
   },
   {
-    "student_id": "student_039",
-    "top_code": "ACI",
+    "student_id": "student_034",
+    "top_code": "ICS",
     "scores": {
-      "LITERATURE": 8.5,
-      "HISTORY": 8.8,
-      "GEOGRAPHY": 8.8,
-      "ENGLISH": 8.1,
-      "MATH": 6.6
+      "MATH": 8.5,
+      "CHEMISTRY": 9.1,
+      "BIOLOGY": 9.8,
+      "ENGLISH": 8.0,
+      "LITERATURE": 6.9,
+      "PHYSICS": 7.6
+    },
+    "relevant_majors": [
+      "7310106",
+      "7480101",
+      "7340405",
+      "7310205",
+      "7720201",
+      "7480104",
+      "7310401",
+      "7460108",
+      "7480208",
+      "7480201",
+      "7480107",
+      "7850103",
+      "7340401",
+      "7340101",
+      "7310101",
+      "7310109",
+      "7310108",
+      "7310107",
+      "7620115",
+      "7140212",
+      "7140211",
+      "7140210",
+      "7310201",
+      "7720701",
+      "7720115",
+      "7340302"
+    ]
+  },
+  {
+    "student_id": "student_035",
+    "top_code": "ICA",
+    "scores": {
+      "LITERATURE": 8.7,
+      "HISTORY": 9.1,
+      "GEOGRAPHY": 9.0,
+      "ENGLISH": 7.6,
+      "MATH": 6.1,
+      "ECONOMICS_LAW": 8.5
+    },
+    "relevant_majors": [
+      "7310106",
+      "7480101",
+      "7310205",
+      "7480104",
+      "7460108",
+      "7229010",
+      "7480208",
+      "7480201",
+      "7480107",
+      "7850103",
+      "7340401",
+      "7340101",
+      "7310101",
+      "7310109",
+      "7340302"
+    ]
+  },
+  {
+    "student_id": "student_036",
+    "top_code": "CAI",
+    "scores": {
+      "MATH": 8.5,
+      "LITERATURE": 9.0,
+      "ENGLISH": 9.1,
+      "HISTORY": 7.6,
+      "GEOGRAPHY": 6.9,
+      "INFORMATICS": 7.9
     },
     "relevant_majors": [
       "7220210"
     ]
   },
   {
-    "student_id": "student_040",
-    "top_code": "EAI",
+    "student_id": "student_037",
+    "top_code": "ASC",
     "scores": {
-      "MATH": 9.0,
-      "INFORMATICS": 9.9,
-      "PHYSICS": 7.7,
-      "ENGLISH": 8.3,
-      "CHEMISTRY": 6.8
+      "MATH": 9.4,
+      "ENGLISH": 8.8,
+      "CHEMISTRY": 7.8,
+      "HISTORY": 8.5,
+      "LITERATURE": 7.0,
+      "GEOGRAPHY": 8.1
     },
     "relevant_majors": [
-      "7320104"
+      "7220203",
+      "7140217",
+      "7220201",
+      "7140233"
+    ]
+  },
+  {
+    "student_id": "student_038",
+    "top_code": "AIE",
+    "scores": {
+      "LITERATURE": 9.0,
+      "ECONOMICS_LAW": 9.3,
+      "HISTORY": 8.1,
+      "MATH": 8.0,
+      "ENGLISH": 7.7,
+      "GEOGRAPHY": 8.2
+    },
+    "relevant_majors": [
+      "7320105",
+      "7320101",
+      "7310608",
+      "7220101",
+      "7229030"
+    ]
+  },
+  {
+    "student_id": "student_039",
+    "top_code": "EAS",
+    "scores": {
+      "MATH": 8.8,
+      "PHYSICS": 8.7,
+      "INDUSTRIAL_TECHNOLOGY": 9.4,
+      "INFORMATICS": 8.4,
+      "ENGLISH": 7.2,
+      "CHEMISTRY": 7.7
+    },
+    "relevant_majors": [
+      "7320108",
+      "7320104",
+      "7320106"
+    ]
+  },
+  {
+    "student_id": "student_040",
+    "top_code": "ASI",
+    "scores": {
+      "MATH": 7.2,
+      "BIOLOGY": 8.3,
+      "AGRICULTURAL_TECHNOLOGY": 9.2,
+      "CHEMISTRY": 8.1,
+      "ENGLISH": 6.4,
+      "LITERATURE": 6.8
+    },
+    "relevant_majors": [
+      "7220203",
+      "7220201",
+      "7220101"
     ]
   },
   {
     "student_id": "student_041",
-    "top_code": "IEA",
+    "top_code": "ICA",
+    "scores": {
+      "MATH": 7.5,
+      "PHYSICS": 7.2,
+      "CHEMISTRY": 6.8,
+      "ENGLISH": 7.9,
+      "LITERATURE": 7.1,
+      "INFORMATICS": 7.1
+    },
+    "relevant_majors": [
+      "7310106",
+      "7480101",
+      "7340405",
+      "7310205",
+      "7480104",
+      "7460108",
+      "7480208",
+      "7480201",
+      "7480107",
+      "7850103",
+      "7340401",
+      "7340101",
+      "7310101",
+      "7310109",
+      "7310108",
+      "7310107",
+      "7620115",
+      "7340302"
+    ]
+  },
+  {
+    "student_id": "student_042",
+    "top_code": "ICA",
+    "scores": {
+      "MATH": 6.5,
+      "PHYSICS": 6.2,
+      "CHEMISTRY": 6.5,
+      "ENGLISH": 6.9,
+      "LITERATURE": 7.0,
+      "BIOLOGY": 6.0
+    },
+    "relevant_majors": [
+      "7310106",
+      "7480101",
+      "7340405",
+      "7310205",
+      "7480104",
+      "7460108",
+      "7480208",
+      "7480201",
+      "7480107",
+      "7850103",
+      "7340101",
+      "7310101",
+      "7310109",
+      "7310107",
+      "7620115",
+      "7340302"
+    ]
+  },
+  {
+    "student_id": "student_043",
+    "top_code": "SEC",
+    "scores": {
+      "MATH": 5.3,
+      "PHYSICS": 5.3,
+      "CHEMISTRY": 5.3,
+      "ENGLISH": 5.8,
+      "LITERATURE": 5.9,
+      "BIOLOGY": 5.7
+    },
+    "relevant_majors": [
+      "7760101"
+    ]
+  },
+  {
+    "student_id": "student_044",
+    "top_code": "SCI",
+    "scores": {
+      "MATH": 9.9,
+      "PHYSICS": 9.0,
+      "CHEMISTRY": 8.8,
+      "ENGLISH": 5.8,
+      "LITERATURE": 5.9,
+      "BIOLOGY": 6.1
+    },
+    "relevant_majors": [
+      "7720301",
+      "7760103",
+      "7720401",
+      "7720110",
+      "7140209",
+      "7760101"
+    ]
+  },
+  {
+    "student_id": "student_045",
+    "top_code": "AIS",
+    "scores": {
+      "LITERATURE": 8.8,
+      "ENGLISH": 9.6,
+      "HISTORY": 9.0,
+      "GEOGRAPHY": 8.1,
+      "MATH": 5.9,
+      "BIOLOGY": 5.1
+    },
+    "relevant_majors": [
+      "7320105",
+      "7320101",
+      "7220203",
+      "7310608",
+      "7220101"
+    ]
+  },
+  {
+    "student_id": "student_046",
+    "top_code": "ERC",
+    "scores": {
+      "MATH": 10.0,
+      "PHYSICS": 8.8,
+      "CHEMISTRY": 8.8,
+      "ENGLISH": 9.7,
+      "LITERATURE": 8.5,
+      "BIOLOGY": 8.7,
+      "INFORMATICS": 8.6
+    },
+    "relevant_majors": [
+      "7580301",
+      "7510601",
+      "7620101",
+      "7810202",
+      "7580302"
+    ]
+  },
+  {
+    "student_id": "student_047",
+    "top_code": "ISR",
+    "scores": {
+      "MATH": 9.4,
+      "PHYSICS": 9.0,
+      "CHEMISTRY": 8.8,
+      "ENGLISH": 6.6,
+      "LITERATURE": 6.4,
+      "INFORMATICS": 8.7
+    },
+    "relevant_majors": [
+      "7140247",
+      "7720201",
+      "7220204",
+      "7220209",
+      "7310614",
+      "7310612",
+      "7310630",
+      "7310401",
+      "7720401",
+      "7720110",
+      "7310613",
+      "7140209",
+      "7720501",
+      "7140231",
+      "7310301",
+      "7140202",
+      "7720101",
+      "7310403",
+      "7640101",
+      "7140212",
+      "7140211",
+      "7140210",
+      "7310201",
+      "7720701",
+      "7720603",
+      "7720115"
+    ]
+  },
+  {
+    "student_id": "student_048",
+    "top_code": "ARC",
+    "scores": {
+      "MATH": 9.6,
+      "INFORMATICS": 9.5,
+      "PHYSICS": 8.3,
+      "ENGLISH": 8.8,
+      "CHEMISTRY": 7.3,
+      "LITERATURE": 6.9
+    },
+    "relevant_majors": [
+      "7580108",
+      "7210302",
+      "7210404",
+      "7210408",
+      "7210403"
+    ]
+  },
+  {
+    "student_id": "student_049",
+    "top_code": "ERC",
+    "scores": {
+      "MATH": 9.2,
+      "CHEMISTRY": 9.5,
+      "BIOLOGY": 9.3,
+      "ENGLISH": 7.4,
+      "LITERATURE": 7.1,
+      "PHYSICS": 7.1
+    },
+    "relevant_majors": [
+      "7580301",
+      "7510601",
+      "7620101",
+      "7810202",
+      "7580302"
+    ]
+  },
+  {
+    "student_id": "student_050",
+    "top_code": "ICS",
+    "scores": {
+      "LITERATURE": 8.9,
+      "HISTORY": 8.8,
+      "GEOGRAPHY": 9.2,
+      "ENGLISH": 7.1,
+      "MATH": 6.6,
+      "ECONOMICS_LAW": 9.4
+    },
+    "relevant_majors": [
+      "7310106",
+      "7480101",
+      "7340405",
+      "7310205",
+      "7480104",
+      "7310401",
+      "7460108",
+      "7229010",
+      "7480208",
+      "7480201",
+      "7480107",
+      "7850103",
+      "7340401",
+      "7340101",
+      "7310101",
+      "7310109",
+      "7310108",
+      "7310107",
+      "7310201",
+      "7720701",
+      "7340302"
+    ]
+  },
+  {
+    "student_id": "student_051",
+    "top_code": "IRE",
+    "scores": {
+      "MATH": 7.9,
+      "LITERATURE": 8.7,
+      "ENGLISH": 9.3,
+      "HISTORY": 7.2,
+      "GEOGRAPHY": 7.3,
+      "INFORMATICS": 7.6
+    },
+    "relevant_majors": [
+      "7480106",
+      "7520114",
+      "7510406",
+      "7580210",
+      "7520120",
+      "7510301",
+      "7510302",
+      "7850101",
+      "7510102",
+      "7310501",
+      "7620112",
+      "7510203",
+      "7520118",
+      "7480202",
+      "7520212",
+      "7520320",
+      "7620109",
+      "7420204",
+      "7510201",
+      "7520216",
+      "7580205",
+      "7510202",
+      "7720601",
+      "7640101",
+      "7520207",
+      "7520201",
+      "7520115",
+      "7480103",
+      "7580201",
+      "7540101",
+      "7520103",
+      "7620301",
+      "7420201"
+    ]
+  },
+  {
+    "student_id": "student_052",
+    "top_code": "SIA",
+    "scores": {
+      "MATH": 8.5,
+      "ENGLISH": 8.7,
+      "CHEMISTRY": 8.0,
+      "HISTORY": 8.4,
+      "LITERATURE": 7.7,
+      "GEOGRAPHY": 8.0
+    },
+    "relevant_majors": [
+      "7140247",
+      "7140204",
+      "7140218",
+      "7720201",
+      "7220204",
+      "7220209",
+      "7310614",
+      "7310612",
+      "7310630",
+      "7310401",
+      "7720401",
+      "7720110",
+      "7310613",
+      "7140231",
+      "7310301",
+      "7140202",
+      "7720101",
+      "7140217",
+      "7220201",
+      "7310403",
+      "7229040",
+      "7140233",
+      "7140212",
+      "7140249",
+      "7140210",
+      "7310201",
+      "7720701",
+      "7720603",
+      "7720115",
+      "7140101"
+    ]
+  },
+  {
+    "student_id": "student_053",
+    "top_code": "ISR",
+    "scores": {
+      "LITERATURE": 8.6,
+      "ECONOMICS_LAW": 9.0,
+      "HISTORY": 8.4,
+      "MATH": 7.6,
+      "ENGLISH": 8.1,
+      "GEOGRAPHY": 8.1
+    },
+    "relevant_majors": [
+      "7140204",
+      "7140205",
+      "7140218",
+      "7220204",
+      "7220209",
+      "7310614",
+      "7310612",
+      "7310630",
+      "7310613",
+      "7140231",
+      "7310301",
+      "7140202",
+      "7310403",
+      "7640101",
+      "7229040",
+      "7140249",
+      "7310201",
+      "7720701",
+      "7140101"
+    ]
+  },
+  {
+    "student_id": "student_054",
+    "top_code": "RCA",
     "scores": {
       "MATH": 8.6,
-      "PHYSICS": 8.2,
-      "CHEMISTRY": 7.9,
-      "ENGLISH": 9.1,
-      "LITERATURE": 8.5,
-      "BIOLOGY": 9.0
+      "PHYSICS": 9.0,
+      "INDUSTRIAL_TECHNOLOGY": 9.4,
+      "INFORMATICS": 7.7,
+      "ENGLISH": 7.5,
+      "CHEMISTRY": 7.7
+    },
+    "relevant_majors": [
+      "7549001",
+      "7510205",
+      "7480102",
+      "7210303",
+      "7580101",
+      "7720602"
+    ]
+  },
+  {
+    "student_id": "student_055",
+    "top_code": "REI",
+    "scores": {
+      "MATH": 7.1,
+      "BIOLOGY": 8.7,
+      "AGRICULTURAL_TECHNOLOGY": 9.3,
+      "CHEMISTRY": 8.0,
+      "ENGLISH": 6.6,
+      "LITERATURE": 7.3
+    },
+    "relevant_majors": [
+      "7620101"
+    ]
+  },
+  {
+    "student_id": "student_056",
+    "top_code": "SCR",
+    "scores": {
+      "MATH": 7.8,
+      "PHYSICS": 7.3,
+      "CHEMISTRY": 7.1,
+      "ENGLISH": 7.5,
+      "LITERATURE": 7.4,
+      "INFORMATICS": 8.0
+    },
+    "relevant_majors": [
+      "7720301",
+      "7760103",
+      "7760101"
+    ]
+  },
+  {
+    "student_id": "student_057",
+    "top_code": "ARC",
+    "scores": {
+      "MATH": 6.8,
+      "PHYSICS": 6.4,
+      "CHEMISTRY": 6.6,
+      "ENGLISH": 6.6,
+      "LITERATURE": 7.1,
+      "BIOLOGY": 5.8
+    },
+    "relevant_majors": [
+      "7580108",
+      "7210302",
+      "7210404",
+      "7210408",
+      "7210403"
+    ]
+  },
+  {
+    "student_id": "student_058",
+    "top_code": "ASI",
+    "scores": {
+      "MATH": 5.7,
+      "PHYSICS": 5.8,
+      "CHEMISTRY": 4.9,
+      "ENGLISH": 5.9,
+      "LITERATURE": 5.9,
+      "BIOLOGY": 5.2
+    },
+    "relevant_majors": [
+      "7220203",
+      "7220201",
+      "7220101"
+    ]
+  },
+  {
+    "student_id": "student_059",
+    "top_code": "SIR",
+    "scores": {
+      "MATH": 10.0,
+      "PHYSICS": 9.2,
+      "CHEMISTRY": 9.2,
+      "ENGLISH": 6.4,
+      "LITERATURE": 5.7,
+      "BIOLOGY": 6.8
+    },
+    "relevant_majors": [
+      "7140247",
+      "7140205",
+      "7720302",
+      "7720201",
+      "7220204",
+      "7220209",
+      "7310614",
+      "7310612",
+      "7310630",
+      "7140213",
+      "7310401",
+      "7720401",
+      "7720110",
+      "7310613",
+      "7140209",
+      "7140231",
+      "7310301",
+      "7140202",
+      "7720101",
+      "7310403",
+      "7140212",
+      "7140211",
+      "7140210",
+      "7310201",
+      "7720701",
+      "7720603",
+      "7720115"
+    ]
+  },
+  {
+    "student_id": "student_060",
+    "top_code": "IRC",
+    "scores": {
+      "LITERATURE": 9.4,
+      "ENGLISH": 9.9,
+      "HISTORY": 8.5,
+      "GEOGRAPHY": 8.4,
+      "MATH": 5.8,
+      "BIOLOGY": 5.4
+    },
+    "relevant_majors": [
+      "7480106",
+      "7520114",
+      "7510406",
+      "7580210",
+      "7520120",
+      "7510301",
+      "7480104",
+      "7510302",
+      "7460108",
+      "7850101",
+      "7480107",
+      "7510102",
+      "7310501",
+      "7620112",
+      "7510203",
+      "7520118",
+      "7480202",
+      "7520212",
+      "7520320",
+      "7620109",
+      "7420204",
+      "7510201",
+      "7520216",
+      "7580205",
+      "7510202",
+      "7720601",
+      "7640101",
+      "7520207",
+      "7520201",
+      "7520115",
+      "7480103",
+      "7580201",
+      "7540101",
+      "7520103",
+      "7620301",
+      "7420201"
+    ]
+  },
+  {
+    "student_id": "student_061",
+    "top_code": "CAE",
+    "scores": {
+      "MATH": 9.5,
+      "PHYSICS": 9.3,
+      "CHEMISTRY": 8.5,
+      "ENGLISH": 8.9,
+      "LITERATURE": 8.3,
+      "BIOLOGY": 8.4,
+      "INFORMATICS": 8.9
+    },
+    "relevant_majors": [
+      "7220210"
+    ]
+  },
+  {
+    "student_id": "student_062",
+    "top_code": "IAR",
+    "scores": {
+      "MATH": 9.7,
+      "PHYSICS": 8.8,
+      "CHEMISTRY": 8.7,
+      "ENGLISH": 7.0,
+      "LITERATURE": 6.1,
+      "INFORMATICS": 8.8
+    },
+    "relevant_majors": [
+      "7320105",
+      "7320101",
+      "7310608",
+      "7220101"
+    ]
+  },
+  {
+    "student_id": "student_063",
+    "top_code": "CAI",
+    "scores": {
+      "MATH": 9.1,
+      "INFORMATICS": 10.0,
+      "PHYSICS": 8.6,
+      "ENGLISH": 8.9,
+      "CHEMISTRY": 7.2,
+      "LITERATURE": 6.4
+    },
+    "relevant_majors": [
+      "7220210"
+    ]
+  },
+  {
+    "student_id": "student_064",
+    "top_code": "IER",
+    "scores": {
+      "MATH": 8.7,
+      "CHEMISTRY": 9.4,
+      "BIOLOGY": 9.2,
+      "ENGLISH": 8.2,
+      "LITERATURE": 7.5,
+      "PHYSICS": 7.3
     },
     "relevant_majors": [
       "7140103",
@@ -685,153 +1704,2066 @@
     ]
   },
   {
-    "student_id": "student_042",
-    "top_code": "IRE",
+    "student_id": "student_065",
+    "top_code": "SCI",
     "scores": {
-      "MATH": 9.1,
-      "PHYSICS": 8.5,
-      "CHEMISTRY": 8.5,
-      "ENGLISH": 6.6,
-      "LITERATURE": 6.6
+      "LITERATURE": 8.9,
+      "HISTORY": 9.0,
+      "GEOGRAPHY": 9.0,
+      "ENGLISH": 7.1,
+      "MATH": 6.8,
+      "ECONOMICS_LAW": 9.2
     },
     "relevant_majors": [
+      "7720301",
+      "7760103",
+      "7760101",
+      "7140249",
+      "7140101"
+    ]
+  },
+  {
+    "student_id": "student_066",
+    "top_code": "EAR",
+    "scores": {
+      "MATH": 8.2,
+      "LITERATURE": 8.3,
+      "ENGLISH": 9.8,
+      "HISTORY": 7.7,
+      "GEOGRAPHY": 7.3,
+      "INFORMATICS": 7.8
+    },
+    "relevant_majors": [
+      "7320108",
+      "7210235",
+      "7320104",
+      "7320106",
+      "7229030"
+    ]
+  },
+  {
+    "student_id": "student_067",
+    "top_code": "ECI",
+    "scores": {
+      "MATH": 9.4,
+      "ENGLISH": 8.3,
+      "CHEMISTRY": 8.2,
+      "HISTORY": 7.8,
+      "LITERATURE": 7.2,
+      "GEOGRAPHY": 7.8
+    },
+    "relevant_majors": [
+      "7380107",
+      "7810103",
+      "7580301",
+      "7380108",
+      "7340116",
+      "7510601",
+      "7380102",
+      "7340120",
+      "7340404",
+      "7340406",
+      "7510605",
+      "7340205",
+      "7720802",
+      "7810101",
+      "7340301",
+      "7810202",
+      "7340201",
+      "7340115",
+      "7810201",
+      "7310110",
+      "7140248",
+      "7340122",
+      "7340121",
+      "7580302"
+    ]
+  },
+  {
+    "student_id": "student_068",
+    "top_code": "IRS",
+    "scores": {
+      "LITERATURE": 8.6,
+      "ECONOMICS_LAW": 9.4,
+      "HISTORY": 8.8,
+      "MATH": 7.2,
+      "ENGLISH": 7.7,
+      "GEOGRAPHY": 7.9
+    },
+    "relevant_majors": [
+      "7480106",
       "7520114",
+      "7510406",
+      "7580210",
+      "7520120",
       "7510301",
-      "7440112",
+      "7510302",
       "7850101",
       "7510102",
+      "7310501",
+      "7620112",
+      "7510203",
+      "7520118",
+      "7480202",
+      "7520212",
+      "7520320",
+      "7620109",
+      "7420204",
+      "7510201",
       "7520216",
+      "7580205",
+      "7510202",
+      "7720601",
+      "7640101",
+      "7520207",
       "7520201",
+      "7520115",
       "7480103",
       "7580201",
       "7540101",
       "7520103",
+      "7620301",
       "7420201"
     ]
   },
   {
-    "student_id": "student_043",
-    "top_code": "RCA",
+    "student_id": "student_069",
+    "top_code": "CEI",
     "scores": {
-      "MATH": 8.1,
-      "LITERATURE": 8.5,
-      "ENGLISH": 9.7,
-      "HISTORY": 8.0,
-      "GEOGRAPHY": 7.6
+      "MATH": 8.3,
+      "PHYSICS": 8.9,
+      "INDUSTRIAL_TECHNOLOGY": 9.6,
+      "INFORMATICS": 8.4,
+      "ENGLISH": 7.5,
+      "CHEMISTRY": 7.7
     },
     "relevant_majors": [
-      "7549001",
-      "7510205"
+      "7380107",
+      "7810103",
+      "7580301",
+      "7310205",
+      "7380108",
+      "7340116",
+      "7510601",
+      "7380102",
+      "7340120",
+      "7340404",
+      "7340406",
+      "7510605",
+      "7340205",
+      "7720802",
+      "7810101",
+      "7340301",
+      "7810202",
+      "7340201",
+      "7340401",
+      "7340101",
+      "7340115",
+      "7810201",
+      "7310110",
+      "7340122",
+      "7340121",
+      "7580302",
+      "7340302"
     ]
   },
   {
-    "student_id": "student_044",
-    "top_code": "ICE",
+    "student_id": "student_070",
+    "top_code": "ERI",
     "scores": {
-      "MATH": 8.0,
-      "BIOLOGY": 8.7,
-      "CHEMISTRY": 9.0,
-      "LITERATURE": 7.4,
-      "ENGLISH": 7.6
+      "MATH": 7.7,
+      "BIOLOGY": 8.6,
+      "AGRICULTURAL_TECHNOLOGY": 8.9,
+      "CHEMISTRY": 7.9,
+      "ENGLISH": 6.7,
+      "LITERATURE": 6.7
     },
     "relevant_majors": [
-      "7310205",
-      "7140103",
+      "7620101"
+    ]
+  },
+  {
+    "student_id": "student_071",
+    "top_code": "CRI",
+    "scores": {
+      "MATH": 7.8,
+      "PHYSICS": 7.4,
+      "CHEMISTRY": 7.3,
+      "ENGLISH": 7.5,
+      "LITERATURE": 7.5,
+      "INFORMATICS": 7.4
+    },
+    "relevant_majors": [
+      "7480101",
+      "7549001",
+      "7510205",
+      "7480208",
       "7480201",
+      "7480102",
+      "7850103",
+      "7210303",
+      "7580101",
+      "7720602"
+    ]
+  },
+  {
+    "student_id": "student_072",
+    "top_code": "RAI",
+    "scores": {
+      "MATH": 6.4,
+      "PHYSICS": 6.9,
+      "CHEMISTRY": 6.4,
+      "ENGLISH": 6.2,
+      "LITERATURE": 7.0,
+      "BIOLOGY": 5.7
+    },
+    "relevant_majors": [
+      "7580108",
+      "7210302",
+      "7210404",
+      "7210408",
+      "7210403"
+    ]
+  },
+  {
+    "student_id": "student_073",
+    "top_code": "RSA",
+    "scores": {
+      "MATH": 5.4,
+      "PHYSICS": 6.2,
+      "CHEMISTRY": 5.3,
+      "ENGLISH": 6.4,
+      "LITERATURE": 5.8,
+      "BIOLOGY": 5.1
+    },
+    "relevant_majors": [
+      "7720302"
+    ]
+  },
+  {
+    "student_id": "student_074",
+    "top_code": "RES",
+    "scores": {
+      "MATH": 9.6,
+      "PHYSICS": 9.4,
+      "CHEMISTRY": 9.3,
+      "ENGLISH": 5.8,
+      "LITERATURE": 5.0,
+      "BIOLOGY": 6.4
+    },
+    "relevant_majors": [
+      "7620101"
+    ]
+  },
+  {
+    "student_id": "student_075",
+    "top_code": "IRS",
+    "scores": {
+      "LITERATURE": 9.2,
+      "ENGLISH": 9.9,
+      "HISTORY": 8.5,
+      "GEOGRAPHY": 8.6,
+      "MATH": 6.1,
+      "BIOLOGY": 5.1
+    },
+    "relevant_majors": [
+      "7480106",
+      "7520114",
+      "7510406",
+      "7580210",
+      "7520120",
+      "7510301",
+      "7510302",
+      "7850101",
+      "7510102",
+      "7310501",
+      "7620112",
+      "7510203",
+      "7520118",
+      "7480202",
+      "7520212",
+      "7520320",
+      "7620109",
+      "7420204",
+      "7510201",
+      "7520216",
+      "7580205",
+      "7510202",
+      "7720601",
+      "7640101",
+      "7520207",
+      "7520201",
+      "7520115",
+      "7480103",
+      "7580201",
+      "7540101",
+      "7520103",
+      "7620301",
+      "7420201"
+    ]
+  },
+  {
+    "student_id": "student_076",
+    "top_code": "SAR",
+    "scores": {
+      "MATH": 9.7,
+      "PHYSICS": 8.6,
+      "CHEMISTRY": 8.4,
+      "ENGLISH": 9.6,
+      "LITERATURE": 8.8,
+      "BIOLOGY": 9.0,
+      "INFORMATICS": 9.3
+    },
+    "relevant_majors": [
+      "7220203",
+      "7140217",
+      "7220201",
+      "7140233"
+    ]
+  },
+  {
+    "student_id": "student_077",
+    "top_code": "ARI",
+    "scores": {
+      "MATH": 9.2,
+      "PHYSICS": 8.6,
+      "CHEMISTRY": 8.3,
+      "ENGLISH": 6.8,
+      "LITERATURE": 6.9,
+      "INFORMATICS": 8.4
+    },
+    "relevant_majors": [
+      "7580108",
+      "7210302",
+      "7210404",
+      "7210408",
+      "7210403"
+    ]
+  },
+  {
+    "student_id": "student_078",
+    "top_code": "ESC",
+    "scores": {
+      "MATH": 9.4,
+      "INFORMATICS": 10.0,
+      "PHYSICS": 8.4,
+      "ENGLISH": 8.5,
+      "CHEMISTRY": 7.3,
+      "LITERATURE": 7.0
+    },
+    "relevant_majors": [
+      "7810103",
+      "7340116",
+      "7340120",
+      "7340404",
+      "7340406",
+      "7720802",
+      "7810101",
+      "7810201",
+      "7340121"
+    ]
+  },
+  {
+    "student_id": "student_079",
+    "top_code": "IAR",
+    "scores": {
+      "MATH": 9.1,
+      "CHEMISTRY": 9.3,
+      "BIOLOGY": 9.1,
+      "ENGLISH": 7.9,
+      "LITERATURE": 6.5,
+      "PHYSICS": 7.7
+    },
+    "relevant_majors": [
+      "7320105",
+      "7320101",
+      "7310608",
+      "7220101"
+    ]
+  },
+  {
+    "student_id": "student_080",
+    "top_code": "SEI",
+    "scores": {
+      "LITERATURE": 8.7,
+      "HISTORY": 9.3,
+      "GEOGRAPHY": 8.6,
+      "ENGLISH": 7.9,
+      "MATH": 6.7,
+      "ECONOMICS_LAW": 9.1
+    },
+    "relevant_majors": [
+      "7140204",
+      "7140205"
+    ]
+  },
+  {
+    "student_id": "student_081",
+    "top_code": "ISA",
+    "scores": {
+      "MATH": 8.4,
+      "LITERATURE": 9.0,
+      "ENGLISH": 9.7,
+      "HISTORY": 7.8,
+      "GEOGRAPHY": 6.7,
+      "INFORMATICS": 8.1
+    },
+    "relevant_majors": [
+      "7140204",
+      "7140218",
+      "7220204",
+      "7220209",
+      "7310614",
+      "7310612",
+      "7310630",
+      "7310401",
+      "7310613",
+      "7140209",
+      "7140231",
+      "7310301",
+      "7140202",
+      "7310608",
+      "7310403",
+      "7229040",
+      "7140249",
+      "7140210",
+      "7310201",
+      "7720701",
+      "7140101"
+    ]
+  },
+  {
+    "student_id": "student_082",
+    "top_code": "CAI",
+    "scores": {
+      "MATH": 9.4,
+      "ENGLISH": 8.3,
+      "CHEMISTRY": 8.2,
+      "HISTORY": 8.3,
+      "LITERATURE": 7.6,
+      "GEOGRAPHY": 8.0
+    },
+    "relevant_majors": [
+      "7220210"
+    ]
+  },
+  {
+    "student_id": "student_083",
+    "top_code": "RCE",
+    "scores": {
+      "LITERATURE": 8.7,
+      "ECONOMICS_LAW": 8.9,
+      "HISTORY": 8.5,
+      "MATH": 7.4,
+      "ENGLISH": 7.6,
+      "GEOGRAPHY": 8.1
+    },
+    "relevant_majors": [
+      "7549001",
+      "7510205",
+      "7480102",
+      "7210303",
+      "7580101"
+    ]
+  },
+  {
+    "student_id": "student_084",
+    "top_code": "ECS",
+    "scores": {
+      "MATH": 9.0,
+      "PHYSICS": 9.1,
+      "INDUSTRIAL_TECHNOLOGY": 9.3,
+      "INFORMATICS": 8.0,
+      "ENGLISH": 7.1,
+      "CHEMISTRY": 7.3
+    },
+    "relevant_majors": [
+      "7380107",
+      "7810103",
+      "7580301",
+      "7380108",
+      "7340116",
+      "7510601",
+      "7380102",
+      "7340120",
+      "7340404",
+      "7340406",
+      "7510605",
+      "7340205",
+      "7720802",
+      "7810101",
+      "7340301",
+      "7810202",
+      "7340201",
+      "7340115",
+      "7810201",
+      "7310110",
+      "7340122",
+      "7340121",
+      "7580302"
+    ]
+  },
+  {
+    "student_id": "student_085",
+    "top_code": "CRI",
+    "scores": {
+      "MATH": 7.2,
+      "BIOLOGY": 8.4,
+      "AGRICULTURAL_TECHNOLOGY": 9.3,
+      "CHEMISTRY": 8.1,
+      "ENGLISH": 6.9,
+      "LITERATURE": 6.6
+    },
+    "relevant_majors": [
+      "7480101",
+      "7549001",
+      "7480208",
+      "7480201",
+      "7480102",
+      "7850103",
+      "7210303",
+      "7580101",
+      "7720602"
+    ]
+  },
+  {
+    "student_id": "student_086",
+    "top_code": "AIE",
+    "scores": {
+      "MATH": 7.9,
+      "PHYSICS": 7.0,
+      "CHEMISTRY": 7.7,
+      "ENGLISH": 7.5,
+      "LITERATURE": 7.0,
+      "INFORMATICS": 7.0
+    },
+    "relevant_majors": [
+      "7320105",
+      "7320101",
+      "7310608",
+      "7220101",
+      "7229030"
+    ]
+  },
+  {
+    "student_id": "student_087",
+    "top_code": "ARI",
+    "scores": {
+      "MATH": 7.1,
+      "PHYSICS": 7.0,
+      "CHEMISTRY": 6.6,
+      "ENGLISH": 6.4,
+      "LITERATURE": 7.0,
+      "BIOLOGY": 6.4
+    },
+    "relevant_majors": [
+      "7580108",
+      "7210302",
+      "7210404",
+      "7210408",
+      "7210403"
+    ]
+  },
+  {
+    "student_id": "student_088",
+    "top_code": "RAC",
+    "scores": {
+      "MATH": 5.9,
+      "PHYSICS": 6.0,
+      "CHEMISTRY": 5.2,
+      "ENGLISH": 6.3,
+      "LITERATURE": 5.4,
+      "BIOLOGY": 5.9
+    },
+    "relevant_majors": [
+      "7580108",
+      "7210302",
+      "7210404",
+      "7210408",
+      "7210303",
+      "7210403"
+    ]
+  },
+  {
+    "student_id": "student_089",
+    "top_code": "SCI",
+    "scores": {
+      "MATH": 9.7,
+      "PHYSICS": 9.6,
+      "CHEMISTRY": 9.4,
+      "ENGLISH": 6.4,
+      "LITERATURE": 5.4,
+      "BIOLOGY": 6.8
+    },
+    "relevant_majors": [
+      "7720301",
+      "7760103",
+      "7720401",
+      "7720110",
+      "7140209",
+      "7760101"
+    ]
+  },
+  {
+    "student_id": "student_090",
+    "top_code": "RIE",
+    "scores": {
+      "LITERATURE": 9.4,
+      "ENGLISH": 9.9,
+      "HISTORY": 9.0,
+      "GEOGRAPHY": 8.1,
+      "MATH": 5.6,
+      "BIOLOGY": 5.6
+    },
+    "relevant_majors": [
+      "7480106",
+      "7520114",
+      "7510406",
+      "7580210",
+      "7520120",
+      "7510301",
+      "7510302",
+      "7850101",
+      "7510102",
+      "7310501",
+      "7620112",
+      "7510203",
+      "7520118",
+      "7480202",
+      "7520212",
+      "7520320",
+      "7620109",
+      "7420204",
+      "7510201",
+      "7520216",
+      "7580205",
+      "7510202",
+      "7720601",
+      "7640101",
+      "7520207",
+      "7520201",
+      "7520115",
+      "7480103",
+      "7580201",
+      "7540101",
+      "7520103",
+      "7620301",
+      "7420201"
+    ]
+  },
+  {
+    "student_id": "student_091",
+    "top_code": "CRA",
+    "scores": {
+      "MATH": 9.4,
+      "PHYSICS": 8.9,
+      "CHEMISTRY": 8.3,
+      "ENGLISH": 9.2,
+      "LITERATURE": 8.8,
+      "BIOLOGY": 8.7,
+      "INFORMATICS": 8.9
+    },
+    "relevant_majors": [
+      "7549001",
+      "7510205",
+      "7480102",
+      "7210303",
+      "7580101",
+      "7720602"
+    ]
+  },
+  {
+    "student_id": "student_092",
+    "top_code": "IRA",
+    "scores": {
+      "MATH": 9.2,
+      "PHYSICS": 8.6,
+      "CHEMISTRY": 8.5,
+      "ENGLISH": 7.2,
+      "LITERATURE": 6.2,
+      "INFORMATICS": 8.2
+    },
+    "relevant_majors": [
+      "7520116",
+      "7480106",
+      "7520114",
+      "7520122",
+      "7510406",
+      "7520130",
+      "7580210",
+      "7520215",
+      "7520120",
+      "7510301",
+      "7510401",
+      "7440112",
+      "7510302",
+      "7580202",
+      "7510701",
+      "7720202",
+      "7850101",
+      "7620110",
+      "7720501",
+      "7510102",
+      "7520401",
+      "7620112",
+      "7510105",
+      "7510203",
+      "7520118",
+      "7480202",
+      "7720203",
+      "7520212",
+      "7520320",
+      "7620109",
+      "7420204",
+      "7520301",
+      "7510201",
+      "7520216",
+      "7580205",
+      "7510202",
+      "7720601",
+      "7640101",
+      "7520207",
+      "7520201",
+      "7720502",
+      "7520115",
+      "7620105",
+      "7480103",
+      "7580201",
+      "7440122",
+      "7540101",
+      "7520103",
+      "7620301",
+      "7420201"
+    ]
+  },
+  {
+    "student_id": "student_093",
+    "top_code": "RSI",
+    "scores": {
+      "MATH": 9.2,
+      "INFORMATICS": 9.9,
+      "PHYSICS": 8.6,
+      "ENGLISH": 8.9,
+      "CHEMISTRY": 7.3,
+      "LITERATURE": 6.4
+    },
+    "relevant_majors": [
+      "7720302"
+    ]
+  },
+  {
+    "student_id": "student_094",
+    "top_code": "CIA",
+    "scores": {
+      "MATH": 9.1,
+      "CHEMISTRY": 9.4,
+      "BIOLOGY": 9.8,
+      "ENGLISH": 7.8,
+      "LITERATURE": 7.1,
+      "PHYSICS": 7.6
+    },
+    "relevant_majors": [
+      "7310106",
+      "7480101",
+      "7340405",
+      "7310205",
+      "7480104",
+      "7460108",
+      "7480208",
+      "7480201",
+      "7480107",
+      "7850103",
+      "7340401",
+      "7340101",
+      "7310101",
+      "7310109",
+      "7310108",
+      "7310107",
+      "7620115",
+      "7340302"
+    ]
+  },
+  {
+    "student_id": "student_095",
+    "top_code": "RCI",
+    "scores": {
+      "LITERATURE": 8.7,
+      "HISTORY": 8.7,
+      "GEOGRAPHY": 8.8,
+      "ENGLISH": 7.7,
+      "MATH": 6.1,
+      "ECONOMICS_LAW": 9.0
+    },
+    "relevant_majors": [
+      "7480106",
+      "7520114",
+      "7510406",
+      "7549001",
+      "7580210",
+      "7510301",
+      "7510205",
+      "7510302",
+      "7510102",
+      "7480102",
+      "7210303",
+      "7580101",
+      "7510203",
+      "7520118",
+      "7520212",
+      "7510201",
+      "7520216",
+      "7580205",
+      "7510202",
+      "7520207",
+      "7520201",
+      "7520115",
+      "7580201",
+      "7520103"
+    ]
+  },
+  {
+    "student_id": "student_096",
+    "top_code": "IAR",
+    "scores": {
+      "MATH": 8.3,
+      "LITERATURE": 8.7,
+      "ENGLISH": 9.3,
+      "HISTORY": 7.4,
+      "GEOGRAPHY": 7.1,
+      "INFORMATICS": 7.9
+    },
+    "relevant_majors": [
+      "7320105",
+      "7320101",
+      "7310608",
+      "7220101"
+    ]
+  },
+  {
+    "student_id": "student_097",
+    "top_code": "SEC",
+    "scores": {
+      "MATH": 9.2,
+      "ENGLISH": 8.8,
+      "CHEMISTRY": 7.9,
+      "HISTORY": 8.1,
+      "LITERATURE": 7.5,
+      "GEOGRAPHY": 7.6
+    },
+    "relevant_majors": [
+      "7760103",
+      "7760101"
+    ]
+  },
+  {
+    "student_id": "student_098",
+    "top_code": "CRI",
+    "scores": {
+      "LITERATURE": 8.9,
+      "ECONOMICS_LAW": 9.5,
+      "HISTORY": 8.2,
+      "MATH": 7.4,
+      "ENGLISH": 8.5,
+      "GEOGRAPHY": 7.7
+    },
+    "relevant_majors": [
+      "7480101",
+      "7549001",
+      "7510205",
+      "7480208",
+      "7480201",
+      "7480102",
+      "7850103",
+      "7210303",
+      "7580101"
+    ]
+  },
+  {
+    "student_id": "student_099",
+    "top_code": "IRC",
+    "scores": {
+      "MATH": 8.5,
+      "PHYSICS": 8.4,
+      "INDUSTRIAL_TECHNOLOGY": 9.7,
+      "INFORMATICS": 8.2,
+      "ENGLISH": 7.2,
+      "CHEMISTRY": 7.6
+    },
+    "relevant_majors": [
+      "7520116",
+      "7480106",
+      "7520114",
+      "7520122",
+      "7510406",
+      "7520130",
+      "7580210",
+      "7520215",
+      "7520120",
+      "7510301",
+      "7480104",
+      "7510401",
+      "7440112",
+      "7510302",
+      "7580202",
+      "7510701",
+      "7460108",
+      "7720202",
+      "7850101",
+      "7480107",
+      "7620110",
+      "7720501",
+      "7510102",
+      "7520401",
+      "7620112",
+      "7510105",
+      "7510203",
+      "7520118",
+      "7480202",
+      "7720203",
+      "7520212",
+      "7520320",
+      "7620109",
+      "7420204",
+      "7520301",
+      "7510201",
+      "7520216",
+      "7580205",
+      "7510202",
+      "7720601",
+      "7640101",
+      "7520207",
+      "7520201",
+      "7720502",
+      "7520115",
+      "7620105",
+      "7480103",
+      "7580201",
+      "7440122",
+      "7540101",
+      "7520103",
+      "7620301",
+      "7420201"
+    ]
+  },
+  {
+    "student_id": "student_100",
+    "top_code": "EIC",
+    "scores": {
+      "MATH": 7.7,
+      "BIOLOGY": 8.2,
+      "AGRICULTURAL_TECHNOLOGY": 9.1,
+      "CHEMISTRY": 8.0,
+      "ENGLISH": 6.7,
+      "LITERATURE": 6.9
+    },
+    "relevant_majors": [
+      "7380107",
+      "7380108",
+      "7140103",
+      "7340201",
+      "7310206",
+      "7310110",
+      "7380101"
+    ]
+  },
+  {
+    "student_id": "student_101",
+    "top_code": "SAI",
+    "scores": {
+      "MATH": 8.0,
+      "PHYSICS": 7.2,
+      "CHEMISTRY": 7.5,
+      "ENGLISH": 7.4,
+      "LITERATURE": 7.5,
+      "INFORMATICS": 7.2
+    },
+    "relevant_majors": [
+      "7220204",
+      "7220209",
+      "7310614",
+      "7310612",
+      "7310630",
+      "7310613",
+      "7220203",
+      "7220201",
+      "7310403",
+      "7140233"
+    ]
+  },
+  {
+    "student_id": "student_102",
+    "top_code": "CIE",
+    "scores": {
+      "MATH": 6.8,
+      "PHYSICS": 6.3,
+      "CHEMISTRY": 5.7,
+      "ENGLISH": 6.4,
+      "LITERATURE": 7.3,
+      "BIOLOGY": 6.4
+    },
+    "relevant_majors": [
+      "7310106",
+      "7480101",
+      "7340405",
+      "7310205",
+      "7480104",
+      "7380102",
+      "7460108",
+      "7480208",
+      "7480201",
+      "7510605",
+      "7340205",
+      "7480107",
+      "7340301",
       "7850103",
       "7340101",
+      "7310101",
+      "7310109",
+      "7310107",
+      "7620115",
+      "7340122",
+      "7340302"
+    ]
+  },
+  {
+    "student_id": "student_103",
+    "top_code": "ECR",
+    "scores": {
+      "MATH": 6.0,
+      "PHYSICS": 5.7,
+      "CHEMISTRY": 5.7,
+      "ENGLISH": 5.7,
+      "LITERATURE": 5.5,
+      "BIOLOGY": 5.4
+    },
+    "relevant_majors": [
+      "7810103",
+      "7340116",
+      "7340120",
+      "7340404",
+      "7340406",
+      "7340205",
+      "7720802",
+      "7340301",
+      "7810202",
+      "7340201",
+      "7340115",
+      "7810201",
+      "7310110",
+      "7340122",
+      "7340121",
+      "7580302"
+    ]
+  },
+  {
+    "student_id": "student_104",
+    "top_code": "SCI",
+    "scores": {
+      "MATH": 9.7,
+      "PHYSICS": 10.0,
+      "CHEMISTRY": 8.9,
+      "ENGLISH": 5.6,
+      "LITERATURE": 6.0,
+      "BIOLOGY": 6.6
+    },
+    "relevant_majors": [
+      "7720301",
+      "7760103",
+      "7720401",
+      "7720110",
+      "7140209",
+      "7760101"
+    ]
+  },
+  {
+    "student_id": "student_105",
+    "top_code": "ASC",
+    "scores": {
+      "LITERATURE": 9.3,
+      "ENGLISH": 9.7,
+      "HISTORY": 8.4,
+      "GEOGRAPHY": 8.1,
+      "MATH": 5.4,
+      "BIOLOGY": 5.0
+    },
+    "relevant_majors": [
+      "7220203",
+      "7140217",
+      "7220201",
+      "7140233"
+    ]
+  },
+  {
+    "student_id": "student_106",
+    "top_code": "REA",
+    "scores": {
+      "MATH": 9.8,
+      "PHYSICS": 9.5,
+      "CHEMISTRY": 8.8,
+      "ENGLISH": 8.8,
+      "LITERATURE": 9.0,
+      "BIOLOGY": 8.8,
+      "INFORMATICS": 9.4
+    },
+    "relevant_majors": [
+      "7620101"
+    ]
+  },
+  {
+    "student_id": "student_107",
+    "top_code": "ISA",
+    "scores": {
+      "MATH": 9.9,
+      "PHYSICS": 8.5,
+      "CHEMISTRY": 8.5,
+      "ENGLISH": 6.8,
+      "LITERATURE": 6.0,
+      "INFORMATICS": 8.3
+    },
+    "relevant_majors": [
+      "7140247",
+      "7720201",
+      "7220204",
+      "7220209",
+      "7310614",
+      "7310612",
+      "7310630",
+      "7310401",
+      "7720401",
+      "7720110",
+      "7310613",
+      "7140209",
+      "7140231",
+      "7310301",
+      "7140202",
+      "7720101",
+      "7310608",
+      "7310403",
+      "7140212",
+      "7140211",
+      "7140210",
+      "7310201",
+      "7720701",
+      "7720603",
+      "7720115"
+    ]
+  },
+  {
+    "student_id": "student_108",
+    "top_code": "ICE",
+    "scores": {
+      "MATH": 9.6,
+      "INFORMATICS": 9.4,
+      "PHYSICS": 8.1,
+      "ENGLISH": 9.3,
+      "CHEMISTRY": 6.9,
+      "LITERATURE": 6.3
+    },
+    "relevant_majors": [
+      "7310106",
+      "7480101",
+      "7340405",
+      "7310205",
+      "7480104",
+      "7140103",
+      "7460108",
+      "7480208",
+      "7480201",
+      "7480107",
+      "7850103",
+      "7340401",
+      "7340101",
+      "7310101",
+      "7310109",
+      "7310108",
+      "7310107",
+      "7620115",
       "7380101",
       "7340302"
     ]
   },
   {
-    "student_id": "student_045",
-    "top_code": "SRC",
+    "student_id": "student_109",
+    "top_code": "ESI",
     "scores": {
-      "MATH": 7.3,
-      "PHYSICS": 7.3,
-      "CHEMISTRY": 6.6,
-      "ENGLISH": 7.3,
-      "LITERATURE": 6.8
-    },
-    "relevant_majors": []
-  },
-  {
-    "student_id": "student_046",
-    "top_code": "ISC",
-    "scores": {
-      "MATH": 6.4,
-      "PHYSICS": 5.7,
-      "CHEMISTRY": 5.5,
-      "ENGLISH": 6.5,
-      "LITERATURE": 5.7,
-      "BIOLOGY": 5.7
-    },
-    "relevant_majors": [
-      "7310614",
-      "7310613",
-      "7310301"
-    ]
-  },
-  {
-    "student_id": "student_047",
-    "top_code": "ISR",
-    "scores": {
-      "LITERATURE": 8.9,
-      "HISTORY": 8.6,
-      "GEOGRAPHY": 8.0,
+      "MATH": 8.5,
+      "CHEMISTRY": 9.1,
+      "BIOLOGY": 9.2,
       "ENGLISH": 8.0,
-      "MATH": 6.9
-    },
-    "relevant_majors": [
-      "7140218",
-      "7220204",
-      "7310614",
-      "7310401",
-      "7310613",
-      "7310301",
-      "7310403",
-      "7140101"
-    ]
-  },
-  {
-    "student_id": "student_048",
-    "top_code": "RSC",
-    "scores": {
-      "MATH": 9.1,
-      "INFORMATICS": 9.2,
-      "PHYSICS": 7.6,
-      "ENGLISH": 8.4,
-      "CHEMISTRY": 7.4
+      "LITERATURE": 7.0,
+      "PHYSICS": 7.7
     },
     "relevant_majors": []
   },
   {
-    "student_id": "student_049",
-    "top_code": "SAE",
+    "student_id": "student_110",
+    "top_code": "ICS",
+    "scores": {
+      "LITERATURE": 9.0,
+      "HISTORY": 9.3,
+      "GEOGRAPHY": 8.6,
+      "ENGLISH": 7.4,
+      "MATH": 6.9,
+      "ECONOMICS_LAW": 8.9
+    },
+    "relevant_majors": [
+      "7310106",
+      "7480101",
+      "7310205",
+      "7480104",
+      "7310401",
+      "7460108",
+      "7229010",
+      "7480208",
+      "7480201",
+      "7480107",
+      "7850103",
+      "7340401",
+      "7340101",
+      "7310101",
+      "7310109",
+      "7310201",
+      "7720701",
+      "7340302"
+    ]
+  },
+  {
+    "student_id": "student_111",
+    "top_code": "ESI",
+    "scores": {
+      "MATH": 8.4,
+      "LITERATURE": 8.3,
+      "ENGLISH": 9.5,
+      "HISTORY": 7.9,
+      "GEOGRAPHY": 6.6,
+      "INFORMATICS": 7.5
+    },
+    "relevant_majors": []
+  },
+  {
+    "student_id": "student_112",
+    "top_code": "ERA",
     "scores": {
       "MATH": 8.6,
-      "PHYSICS": 8.3,
-      "CHEMISTRY": 7.8,
-      "ENGLISH": 9.4,
+      "ENGLISH": 8.4,
+      "CHEMISTRY": 8.1,
+      "HISTORY": 8.0,
       "LITERATURE": 7.5,
-      "BIOLOGY": 8.6
+      "GEOGRAPHY": 8.1
     },
     "relevant_majors": [
+      "7620101"
+    ]
+  },
+  {
+    "student_id": "student_113",
+    "top_code": "SEI",
+    "scores": {
+      "LITERATURE": 8.6,
+      "ECONOMICS_LAW": 9.3,
+      "HISTORY": 8.1,
+      "MATH": 7.9,
+      "ENGLISH": 8.2,
+      "GEOGRAPHY": 7.8
+    },
+    "relevant_majors": [
+      "7140204"
+    ]
+  },
+  {
+    "student_id": "student_114",
+    "top_code": "IES",
+    "scores": {
+      "MATH": 8.4,
+      "PHYSICS": 9.1,
+      "INDUSTRIAL_TECHNOLOGY": 8.8,
+      "INFORMATICS": 7.7,
+      "ENGLISH": 7.5,
+      "CHEMISTRY": 7.2
+    },
+    "relevant_majors": [
+      "7140103",
+      "7310206",
+      "7380101"
+    ]
+  },
+  {
+    "student_id": "student_115",
+    "top_code": "RES",
+    "scores": {
+      "MATH": 7.8,
+      "BIOLOGY": 8.6,
+      "AGRICULTURAL_TECHNOLOGY": 8.9,
+      "CHEMISTRY": 7.8,
+      "ENGLISH": 6.9,
+      "LITERATURE": 7.2
+    },
+    "relevant_majors": [
+      "7620101"
+    ]
+  },
+  {
+    "student_id": "student_116",
+    "top_code": "IEA",
+    "scores": {
+      "MATH": 7.8,
+      "PHYSICS": 7.9,
+      "CHEMISTRY": 7.1,
+      "ENGLISH": 7.9,
+      "LITERATURE": 7.3,
+      "INFORMATICS": 7.2
+    },
+    "relevant_majors": [
+      "7140103",
+      "7310206",
+      "7380101"
+    ]
+  },
+  {
+    "student_id": "student_117",
+    "top_code": "ESI",
+    "scores": {
+      "MATH": 7.2,
+      "PHYSICS": 6.8,
+      "CHEMISTRY": 6.4,
+      "ENGLISH": 6.5,
+      "LITERATURE": 6.8,
+      "BIOLOGY": 6.0
+    },
+    "relevant_majors": []
+  },
+  {
+    "student_id": "student_118",
+    "top_code": "SER",
+    "scores": {
+      "MATH": 5.9,
+      "PHYSICS": 5.8,
+      "CHEMISTRY": 5.3,
+      "ENGLISH": 5.9,
+      "LITERATURE": 6.1,
+      "BIOLOGY": 5.3
+    },
+    "relevant_majors": []
+  },
+  {
+    "student_id": "student_119",
+    "top_code": "CEA",
+    "scores": {
+      "MATH": 10.0,
+      "PHYSICS": 9.4,
+      "CHEMISTRY": 8.9,
+      "ENGLISH": 5.8,
+      "LITERATURE": 5.2,
+      "BIOLOGY": 6.5
+    },
+    "relevant_majors": [
+      "7380107",
+      "7810103",
+      "7580301",
+      "7380108",
+      "7340116",
+      "7510601",
+      "7380102",
+      "7340120",
+      "7340404",
+      "7340406",
+      "7510605",
+      "7340205",
+      "7720802",
+      "7810101",
+      "7340301",
+      "7810202",
+      "7340201",
+      "7340115",
+      "7810201",
+      "7310110",
+      "7340122",
+      "7340121",
+      "7580302"
+    ]
+  },
+  {
+    "student_id": "student_120",
+    "top_code": "RIC",
+    "scores": {
+      "LITERATURE": 8.9,
+      "ENGLISH": 9.1,
+      "HISTORY": 8.3,
+      "GEOGRAPHY": 8.0,
+      "MATH": 6.0,
+      "BIOLOGY": 5.5
+    },
+    "relevant_majors": [
+      "7480106",
+      "7520114",
+      "7510406",
+      "7549001",
+      "7580210",
+      "7520120",
+      "7510301",
+      "7510302",
+      "7850101",
+      "7510102",
+      "7310501",
+      "7620112",
+      "7510203",
+      "7520118",
+      "7480202",
+      "7520212",
+      "7520320",
+      "7620109",
+      "7720602",
+      "7420204",
+      "7510201",
+      "7520216",
+      "7580205",
+      "7510202",
+      "7720601",
+      "7640101",
+      "7520207",
+      "7520201",
+      "7520115",
+      "7480103",
+      "7580201",
+      "7540101",
+      "7520103",
+      "7620301",
+      "7420201"
+    ]
+  },
+  {
+    "student_id": "student_121",
+    "top_code": "SCR",
+    "scores": {
+      "MATH": 10.0,
+      "PHYSICS": 9.5,
+      "CHEMISTRY": 8.3,
+      "ENGLISH": 8.8,
+      "LITERATURE": 8.3,
+      "BIOLOGY": 8.9,
+      "INFORMATICS": 9.3
+    },
+    "relevant_majors": [
+      "7720301",
+      "7760103",
+      "7760101"
+    ]
+  },
+  {
+    "student_id": "student_122",
+    "top_code": "EAC",
+    "scores": {
+      "MATH": 9.6,
+      "PHYSICS": 9.0,
+      "CHEMISTRY": 8.7,
+      "ENGLISH": 7.0,
+      "LITERATURE": 6.3,
+      "INFORMATICS": 8.5
+    },
+    "relevant_majors": [
+      "7320108",
+      "7210235",
+      "7320104",
+      "7340115",
+      "7320106",
+      "7229030"
+    ]
+  },
+  {
+    "student_id": "student_123",
+    "top_code": "ASC",
+    "scores": {
+      "MATH": 9.4,
+      "INFORMATICS": 10.0,
+      "PHYSICS": 8.8,
+      "ENGLISH": 9.0,
+      "CHEMISTRY": 6.9,
+      "LITERATURE": 6.1
+    },
+    "relevant_majors": [
+      "7220203",
       "7140217",
+      "7220201",
+      "7140233"
+    ]
+  },
+  {
+    "student_id": "student_124",
+    "top_code": "SCR",
+    "scores": {
+      "MATH": 8.3,
+      "CHEMISTRY": 9.4,
+      "BIOLOGY": 9.4,
+      "ENGLISH": 7.4,
+      "LITERATURE": 6.7,
+      "PHYSICS": 7.0
+    },
+    "relevant_majors": [
+      "7720301",
+      "7760103",
+      "7760101"
+    ]
+  },
+  {
+    "student_id": "student_125",
+    "top_code": "CEA",
+    "scores": {
+      "LITERATURE": 9.5,
+      "HISTORY": 9.2,
+      "GEOGRAPHY": 9.1,
+      "ENGLISH": 7.8,
+      "MATH": 6.6,
+      "ECONOMICS_LAW": 9.1
+    },
+    "relevant_majors": [
+      "7380107",
+      "7810103",
+      "7380108",
+      "7340116",
+      "7510601",
+      "7380102",
+      "7340120",
+      "7340404",
+      "7340406",
+      "7510605",
+      "7340205",
+      "7720802",
+      "7810101",
+      "7340301",
+      "7810202",
+      "7340201",
+      "7340115",
+      "7810201",
+      "7310110",
+      "7140248",
+      "7340122",
+      "7340121",
+      "7580302"
+    ]
+  },
+  {
+    "student_id": "student_126",
+    "top_code": "CAE",
+    "scores": {
+      "MATH": 8.3,
+      "LITERATURE": 8.8,
+      "ENGLISH": 10.0,
+      "HISTORY": 7.0,
+      "GEOGRAPHY": 6.8,
+      "INFORMATICS": 8.2
+    },
+    "relevant_majors": [
+      "7220210"
+    ]
+  },
+  {
+    "student_id": "student_127",
+    "top_code": "CSI",
+    "scores": {
+      "MATH": 8.5,
+      "ENGLISH": 9.1,
+      "CHEMISTRY": 8.1,
+      "HISTORY": 8.7,
+      "LITERATURE": 7.4,
+      "GEOGRAPHY": 7.5
+    },
+    "relevant_majors": [
+      "7720301",
+      "7760103",
+      "7760101"
+    ]
+  },
+  {
+    "student_id": "student_128",
+    "top_code": "ERC",
+    "scores": {
+      "LITERATURE": 8.4,
+      "ECONOMICS_LAW": 9.5,
+      "HISTORY": 8.0,
+      "MATH": 7.3,
+      "ENGLISH": 8.1,
+      "GEOGRAPHY": 8.0
+    },
+    "relevant_majors": [
+      "7510601",
+      "7620101",
+      "7810202",
+      "7580302"
+    ]
+  },
+  {
+    "student_id": "student_129",
+    "top_code": "ESA",
+    "scores": {
+      "MATH": 8.6,
+      "PHYSICS": 8.7,
+      "INDUSTRIAL_TECHNOLOGY": 8.7,
+      "INFORMATICS": 8.1,
+      "ENGLISH": 6.9,
+      "CHEMISTRY": 7.1
+    },
+    "relevant_majors": [
+      "7320108"
+    ]
+  },
+  {
+    "student_id": "student_130",
+    "top_code": "CIA",
+    "scores": {
+      "MATH": 7.8,
+      "BIOLOGY": 8.4,
+      "AGRICULTURAL_TECHNOLOGY": 8.6,
+      "CHEMISTRY": 8.1,
+      "ENGLISH": 6.5,
+      "LITERATURE": 6.9
+    },
+    "relevant_majors": [
+      "7310106",
+      "7480101",
+      "7340405",
+      "7310205",
+      "7480104",
+      "7460108",
+      "7480208",
+      "7480201",
+      "7480107",
+      "7850103",
+      "7340101",
+      "7310101",
+      "7310109",
+      "7310108",
+      "7310107",
+      "7620115",
+      "7340302"
+    ]
+  },
+  {
+    "student_id": "student_131",
+    "top_code": "RSA",
+    "scores": {
+      "MATH": 8.2,
+      "PHYSICS": 7.2,
+      "CHEMISTRY": 7.5,
+      "ENGLISH": 7.7,
+      "LITERATURE": 7.7,
+      "INFORMATICS": 7.1
+    },
+    "relevant_majors": [
+      "7720302"
+    ]
+  },
+  {
+    "student_id": "student_132",
+    "top_code": "SCI",
+    "scores": {
+      "MATH": 6.4,
+      "PHYSICS": 6.9,
+      "CHEMISTRY": 6.4,
+      "ENGLISH": 6.6,
+      "LITERATURE": 7.2,
+      "BIOLOGY": 6.3
+    },
+    "relevant_majors": [
+      "7720301",
+      "7760101"
+    ]
+  },
+  {
+    "student_id": "student_133",
+    "top_code": "ESA",
+    "scores": {
+      "MATH": 5.8,
+      "PHYSICS": 5.6,
+      "CHEMISTRY": 5.0,
+      "ENGLISH": 5.9,
+      "LITERATURE": 6.2,
+      "BIOLOGY": 5.3
+    },
+    "relevant_majors": [
+      "7320108"
+    ]
+  },
+  {
+    "student_id": "student_134",
+    "top_code": "ARS",
+    "scores": {
+      "MATH": 10.0,
+      "PHYSICS": 9.7,
+      "CHEMISTRY": 9.6,
+      "ENGLISH": 5.8,
+      "LITERATURE": 5.3,
+      "BIOLOGY": 6.9
+    },
+    "relevant_majors": [
+      "7580108",
+      "7210302",
+      "7210404",
+      "7210408",
+      "7210403"
+    ]
+  },
+  {
+    "student_id": "student_135",
+    "top_code": "RSC",
+    "scores": {
+      "LITERATURE": 9.2,
+      "ENGLISH": 9.8,
+      "HISTORY": 8.9,
+      "GEOGRAPHY": 8.2,
+      "MATH": 5.6,
+      "BIOLOGY": 5.1
+    },
+    "relevant_majors": [
+      "7720302"
+    ]
+  },
+  {
+    "student_id": "student_136",
+    "top_code": "AIC",
+    "scores": {
+      "MATH": 9.9,
+      "PHYSICS": 8.5,
+      "CHEMISTRY": 9.0,
+      "ENGLISH": 9.2,
+      "LITERATURE": 8.4,
+      "BIOLOGY": 8.2,
+      "INFORMATICS": 8.8
+    },
+    "relevant_majors": [
+      "7320105",
+      "7320101",
+      "7310608",
+      "7220101"
+    ]
+  },
+  {
+    "student_id": "student_137",
+    "top_code": "RAS",
+    "scores": {
+      "MATH": 9.7,
+      "PHYSICS": 8.5,
+      "CHEMISTRY": 9.2,
+      "ENGLISH": 7.0,
+      "LITERATURE": 6.0,
+      "INFORMATICS": 8.3
+    },
+    "relevant_majors": [
+      "7580108",
+      "7210302",
+      "7210404",
+      "7210408",
+      "7210403"
+    ]
+  },
+  {
+    "student_id": "student_138",
+    "top_code": "SCE",
+    "scores": {
+      "MATH": 9.3,
+      "INFORMATICS": 9.4,
+      "PHYSICS": 8.8,
+      "ENGLISH": 8.6,
+      "CHEMISTRY": 6.8,
+      "LITERATURE": 6.0
+    },
+    "relevant_majors": [
+      "7720301",
+      "7760103",
+      "7760101"
+    ]
+  },
+  {
+    "student_id": "student_139",
+    "top_code": "AER",
+    "scores": {
+      "MATH": 9.1,
+      "CHEMISTRY": 9.5,
+      "BIOLOGY": 9.8,
+      "ENGLISH": 7.4,
+      "LITERATURE": 7.4,
+      "PHYSICS": 7.2
+    },
+    "relevant_majors": [
+      "7210404",
+      "7320108",
+      "7210235",
+      "7320104",
+      "7229030"
+    ]
+  },
+  {
+    "student_id": "student_140",
+    "top_code": "REC",
+    "scores": {
+      "LITERATURE": 9.3,
+      "HISTORY": 8.8,
+      "GEOGRAPHY": 8.8,
+      "ENGLISH": 7.4,
+      "MATH": 6.4,
+      "ECONOMICS_LAW": 9.3
+    },
+    "relevant_majors": [
+      "7620101",
+      "7510205"
+    ]
+  },
+  {
+    "student_id": "student_141",
+    "top_code": "AES",
+    "scores": {
+      "MATH": 8.5,
+      "LITERATURE": 8.5,
+      "ENGLISH": 9.2,
+      "HISTORY": 7.1,
+      "GEOGRAPHY": 6.9,
+      "INFORMATICS": 7.8
+    },
+    "relevant_majors": [
+      "7320108",
+      "7210235",
+      "7320104",
+      "7320106",
+      "7229030"
+    ]
+  },
+  {
+    "student_id": "student_142",
+    "top_code": "ASC",
+    "scores": {
+      "MATH": 9.3,
+      "ENGLISH": 9.0,
+      "CHEMISTRY": 8.1,
+      "HISTORY": 8.3,
+      "LITERATURE": 7.5,
+      "GEOGRAPHY": 7.6
+    },
+    "relevant_majors": [
+      "7220203",
+      "7140217",
+      "7220201",
+      "7140233"
+    ]
+  },
+  {
+    "student_id": "student_143",
+    "top_code": "CRI",
+    "scores": {
+      "LITERATURE": 8.4,
+      "ECONOMICS_LAW": 9.5,
+      "HISTORY": 8.5,
+      "MATH": 7.7,
+      "ENGLISH": 8.4,
+      "GEOGRAPHY": 7.5
+    },
+    "relevant_majors": [
+      "7480101",
+      "7549001",
+      "7510205",
+      "7480208",
+      "7480201",
+      "7480102",
+      "7850103",
+      "7210303",
+      "7580101"
+    ]
+  },
+  {
+    "student_id": "student_144",
+    "top_code": "RSC",
+    "scores": {
+      "MATH": 8.2,
+      "PHYSICS": 8.6,
+      "INDUSTRIAL_TECHNOLOGY": 9.5,
+      "INFORMATICS": 7.8,
+      "ENGLISH": 7.6,
+      "CHEMISTRY": 7.2
+    },
+    "relevant_majors": [
+      "7720302"
+    ]
+  },
+  {
+    "student_id": "student_145",
+    "top_code": "ASC",
+    "scores": {
+      "MATH": 7.4,
+      "BIOLOGY": 8.3,
+      "AGRICULTURAL_TECHNOLOGY": 8.7,
+      "CHEMISTRY": 7.8,
+      "ENGLISH": 6.7,
+      "LITERATURE": 6.8
+    },
+    "relevant_majors": [
+      "7220203",
       "7220201"
     ]
   },
   {
-    "student_id": "student_050",
-    "top_code": "RSC",
+    "student_id": "student_146",
+    "top_code": "AER",
     "scores": {
-      "MATH": 9.0,
-      "PHYSICS": 9.4,
-      "CHEMISTRY": 8.2,
-      "ENGLISH": 6.9,
-      "LITERATURE": 6.5
+      "MATH": 8.1,
+      "PHYSICS": 7.0,
+      "CHEMISTRY": 7.6,
+      "ENGLISH": 7.4,
+      "LITERATURE": 6.9,
+      "INFORMATICS": 7.1
     },
-    "relevant_majors": []
+    "relevant_majors": [
+      "7210404",
+      "7320108",
+      "7210235",
+      "7320104",
+      "7229030"
+    ]
+  },
+  {
+    "student_id": "student_147",
+    "top_code": "EAS",
+    "scores": {
+      "MATH": 7.1,
+      "PHYSICS": 6.1,
+      "CHEMISTRY": 6.7,
+      "ENGLISH": 6.0,
+      "LITERATURE": 7.0,
+      "BIOLOGY": 6.2
+    },
+    "relevant_majors": [
+      "7320108",
+      "7210235",
+      "7320104",
+      "7320106",
+      "7229030"
+    ]
+  },
+  {
+    "student_id": "student_148",
+    "top_code": "CIE",
+    "scores": {
+      "MATH": 5.2,
+      "PHYSICS": 5.6,
+      "CHEMISTRY": 5.2,
+      "ENGLISH": 5.7,
+      "LITERATURE": 5.5,
+      "BIOLOGY": 5.4
+    },
+    "relevant_majors": [
+      "7310106",
+      "7480101",
+      "7480104",
+      "7480208",
+      "7480201",
+      "7510605",
+      "7340205",
+      "7480107",
+      "7340301",
+      "7850103",
+      "7340101",
+      "7310101",
+      "7310109",
+      "7340122",
+      "7340302"
+    ]
+  },
+  {
+    "student_id": "student_149",
+    "top_code": "IRE",
+    "scores": {
+      "MATH": 9.6,
+      "PHYSICS": 9.5,
+      "CHEMISTRY": 9.6,
+      "ENGLISH": 6.1,
+      "LITERATURE": 6.0,
+      "BIOLOGY": 7.0
+    },
+    "relevant_majors": [
+      "7520116",
+      "7480106",
+      "7520114",
+      "7520122",
+      "7510406",
+      "7520130",
+      "7580210",
+      "7520215",
+      "7520120",
+      "7510301",
+      "7510401",
+      "7440112",
+      "7510302",
+      "7580202",
+      "7510701",
+      "7720202",
+      "7850101",
+      "7620110",
+      "7720501",
+      "7510102",
+      "7520401",
+      "7620112",
+      "7510105",
+      "7510203",
+      "7520118",
+      "7480202",
+      "7720203",
+      "7520212",
+      "7520320",
+      "7620109",
+      "7420204",
+      "7520301",
+      "7510201",
+      "7520216",
+      "7580205",
+      "7510202",
+      "7720601",
+      "7640101",
+      "7520207",
+      "7520201",
+      "7720502",
+      "7520115",
+      "7620105",
+      "7480103",
+      "7580201",
+      "7440122",
+      "7540101",
+      "7520103",
+      "7620301",
+      "7420201"
+    ]
+  },
+  {
+    "student_id": "student_150",
+    "top_code": "CEA",
+    "scores": {
+      "LITERATURE": 9.1,
+      "ENGLISH": 9.8,
+      "HISTORY": 8.4,
+      "GEOGRAPHY": 8.5,
+      "MATH": 5.5,
+      "BIOLOGY": 5.2
+    },
+    "relevant_majors": [
+      "7380107",
+      "7810103",
+      "7380108",
+      "7340116",
+      "7510601",
+      "7380102",
+      "7340120",
+      "7340404",
+      "7340406",
+      "7510605",
+      "7340205",
+      "7720802",
+      "7810101",
+      "7340301",
+      "7810202",
+      "7340201",
+      "7340115",
+      "7810201",
+      "7310110",
+      "7140248",
+      "7340122",
+      "7340121",
+      "7580302"
+    ]
   }
 ]

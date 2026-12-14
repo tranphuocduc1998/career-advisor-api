@@ -5,10 +5,10 @@
     "gamma": 0.1,
     "delta": 0.1,
     "k": 3,
-    "mean_precision": 0.7833,
-    "mean_ndcg": 0.998,
-    "mean_combined": 0.8907,
-    "num_profiles": 40
+    "mean_precision": 0.8667,
+    "mean_ndcg": 0.974,
+    "mean_combined": 0.9204,
+    "num_profiles": 145
   },
   "top_results": [
     {
@@ -17,10 +17,10 @@
       "gamma": 0.1,
       "delta": 0.1,
       "k": 3,
-      "mean_precision": 0.7833,
-      "mean_ndcg": 0.998,
-      "mean_combined": 0.8907,
-      "num_profiles": 40
+      "mean_precision": 0.8667,
+      "mean_ndcg": 0.974,
+      "mean_combined": 0.9204,
+      "num_profiles": 145
     },
     {
       "alpha": 0.6,
@@ -28,10 +28,21 @@
       "gamma": 0.1,
       "delta": 0.1,
       "k": 3,
-      "mean_precision": 0.775,
-      "mean_ndcg": 0.9791,
-      "mean_combined": 0.877,
-      "num_profiles": 40
+      "mean_precision": 0.8575,
+      "mean_ndcg": 0.9634,
+      "mean_combined": 0.9104,
+      "num_profiles": 145
+    },
+    {
+      "alpha": 0.5,
+      "beta": 0.3,
+      "gamma": 0.1,
+      "delta": 0.1,
+      "k": 3,
+      "mean_precision": 0.8437,
+      "mean_ndcg": 0.945,
+      "mean_combined": 0.8943,
+      "num_profiles": 145
     },
     {
       "alpha": 0.5,
@@ -39,21 +50,10 @@
       "gamma": 0.1,
       "delta": 0.2,
       "k": 3,
-      "mean_precision": 0.7667,
-      "mean_ndcg": 0.9732,
-      "mean_combined": 0.8699,
-      "num_profiles": 40
-    },
-    {
-      "alpha": 0.5,
-      "beta": 0.3,
-      "gamma": 0.1,
-      "delta": 0.1,
-      "k": 3,
-      "mean_precision": 0.7667,
-      "mean_ndcg": 0.9732,
-      "mean_combined": 0.8699,
-      "num_profiles": 40
+      "mean_precision": 0.8414,
+      "mean_ndcg": 0.9433,
+      "mean_combined": 0.8924,
+      "num_profiles": 145
     },
     {
       "alpha": 0.4,
@@ -61,43 +61,10 @@
       "gamma": 0.1,
       "delta": 0.2,
       "k": 3,
-      "mean_precision": 0.75,
-      "mean_ndcg": 0.9544,
-      "mean_combined": 0.8522,
-      "num_profiles": 40
-    },
-    {
-      "alpha": 0.4,
-      "beta": 0.4,
-      "gamma": 0.1,
-      "delta": 0.1,
-      "k": 3,
-      "mean_precision": 0.75,
-      "mean_ndcg": 0.9544,
-      "mean_combined": 0.8522,
-      "num_profiles": 40
-    },
-    {
-      "alpha": 0.3,
-      "beta": 0.3,
-      "gamma": 0.1,
-      "delta": 0.3,
-      "k": 3,
-      "mean_precision": 0.7333,
-      "mean_ndcg": 0.9322,
-      "mean_combined": 0.8328,
-      "num_profiles": 40
-    },
-    {
-      "alpha": 0.5,
-      "beta": 0.2,
-      "gamma": 0.2,
-      "delta": 0.1,
-      "k": 3,
-      "mean_precision": 0.7333,
-      "mean_ndcg": 0.9322,
-      "mean_combined": 0.8328,
-      "num_profiles": 40
+      "mean_precision": 0.8276,
+      "mean_ndcg": 0.9295,
+      "mean_combined": 0.8786,
+      "num_profiles": 145
     },
     {
       "alpha": 0.6,
@@ -105,10 +72,10 @@
       "gamma": 0.2,
       "delta": 0.1,
       "k": 3,
-      "mean_precision": 0.7333,
-      "mean_ndcg": 0.9322,
-      "mean_combined": 0.8328,
-      "num_profiles": 40
+      "mean_precision": 0.823,
+      "mean_ndcg": 0.9235,
+      "mean_combined": 0.8733,
+      "num_profiles": 145
     },
     {
       "alpha": 0.7,
@@ -116,10 +83,43 @@
       "gamma": 0.1,
       "delta": 0.1,
       "k": 5,
-      "mean_precision": 0.635,
-      "mean_ndcg": 0.998,
-      "mean_combined": 0.8165,
-      "num_profiles": 40
+      "mean_precision": 0.7779,
+      "mean_ndcg": 0.9679,
+      "mean_combined": 0.8729,
+      "num_profiles": 145
+    },
+    {
+      "alpha": 0.4,
+      "beta": 0.4,
+      "gamma": 0.1,
+      "delta": 0.1,
+      "k": 3,
+      "mean_precision": 0.823,
+      "mean_ndcg": 0.9207,
+      "mean_combined": 0.8719,
+      "num_profiles": 145
+    },
+    {
+      "alpha": 0.5,
+      "beta": 0.2,
+      "gamma": 0.2,
+      "delta": 0.1,
+      "k": 3,
+      "mean_precision": 0.8161,
+      "mean_ndcg": 0.9146,
+      "mean_combined": 0.8654,
+      "num_profiles": 145
+    },
+    {
+      "alpha": 0.3,
+      "beta": 0.3,
+      "gamma": 0.1,
+      "delta": 0.3,
+      "k": 3,
+      "mean_precision": 0.8161,
+      "mean_ndcg": 0.9104,
+      "mean_combined": 0.8633,
+      "num_profiles": 145
     }
   ],
   "all_results_count": 92,
@@ -140,7 +140,7 @@
       10
     ],
     "admission_year": 2026,
-    "num_profiles": 50,
-    "num_majors": 52
+    "num_profiles": 150,
+    "num_majors": 186
   }
 }
